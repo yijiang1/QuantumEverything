@@ -24,9 +24,9 @@ export function AnalysesList() {
         </p>
       </div>
 
-      <div className="bg-white border border-gray-200 rounded-xl p-4 text-sm text-gray-600">
+      <div className="bg-surface border border-gray-200 rounded-xl p-4 text-sm text-gray-600">
         New analyses are added by running the{' '}
-        <a href={ANALYZE_WORKFLOW_URL} target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:underline inline-flex items-center gap-0.5">
+        <a href={ANALYZE_WORKFLOW_URL} target="_blank" rel="noopener noreferrer" className="text-brand-700 hover:underline inline-flex items-center gap-0.5">
           Analyze a topic workflow <ExternalLink className="w-3 h-3" />
         </a>{' '}
         on GitHub. It researches the topic and saves the report here.
@@ -47,7 +47,7 @@ export function AnalysesList() {
             <Link
               key={a.slug}
               to={`/analyses/${a.slug}`}
-              className="bg-white border border-gray-200 rounded-xl p-4 hover:border-teal-300 transition-colors flex flex-col gap-2"
+              className="bg-surface border border-gray-200 rounded-xl p-4 hover:border-brand-300 transition-colors flex flex-col gap-2"
             >
               <div className="flex items-start justify-between gap-2">
                 <h3 className="font-medium text-gray-900 capitalize">{a.topic}</h3>

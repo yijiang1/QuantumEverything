@@ -15,11 +15,11 @@ function ListedTable({ title, note, rows }: { title: string; note: string; rows:
         <h2 className="text-base font-semibold text-gray-900">{title}</h2>
         <p className="text-xs text-gray-500">{note}</p>
       </div>
-      <div className="bg-white border border-gray-200 rounded-xl divide-y divide-gray-100">
+      <div className="bg-surface border border-gray-200 rounded-xl divide-y divide-gray-100">
         {rows.map(c => (
           <div key={c.slug} className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 px-3 py-2.5">
             <div className="min-w-0">
-              <Link to={`/companies/${c.slug}`} className="text-sm text-gray-900 hover:text-teal-700">{c.name}</Link>
+              <Link to={`/companies/${c.slug}`} className="text-sm text-gray-900 hover:text-brand-700">{c.name}</Link>
               <div className="text-xs text-gray-400">
                 <span className="font-mono">{c.ticker}</span>
                 {c.exchange ? ` · ${c.exchange}` : ''}
@@ -30,7 +30,7 @@ function ListedTable({ title, note, rows }: { title: string; note: string; rows:
               href={quoteUrl(c.ticker, c.exchange)}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-sm text-teal-700 hover:text-teal-800 flex items-center gap-1 shrink-0"
+              className="text-sm text-brand-700 hover:text-brand-800 flex items-center gap-1 shrink-0"
             >
               Live quote <ExternalLink className="w-3.5 h-3.5" />
             </a>

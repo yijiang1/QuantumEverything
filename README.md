@@ -55,6 +55,10 @@ The FastAPI server in `backend/app` still runs, but the site no longer uses it. 
 
 The site doesn't host share prices. Yahoo Finance refuses requests from GitHub's servers, Stooq now needs an API key, and the free plans of other price feeds don't allow their data on a public website. The Stocks page lists every company in the directory that has a `ticker` and links each one to its live quote on Yahoo Finance. None of it is investment advice.
 
+### Look and theme
+
+The site opens in a dark "quantum" theme (deep navy, cyan and violet), with a light theme one tap away in the header; the choice is remembered in the browser. Every color class reads from CSS variables in `frontend/src/index.css`, wired up in `frontend/tailwind.config.js`, so both themes share the same markup. The logo and the home page's animated Bloch sphere (one qubit's state drawn as an arrow on a sphere) are in `frontend/src/components/Quantum.tsx`; the sphere holds still when the system asks for reduced motion.
+
 ## Setting up GitHub Pages
 
 1. Pages needs a public repository on a free GitHub plan (private repositories need GitHub Pro or a paid organization plan).

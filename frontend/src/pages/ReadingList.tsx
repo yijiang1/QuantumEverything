@@ -11,7 +11,7 @@ export default function ReadingList() {
         <h1 className="text-2xl font-bold text-gray-900">Reading List</h1>
         <p className="text-gray-500 text-sm">
           Hand-picked papers worth reading. Edit{' '}
-          <a href={`${REPO_URL}/blob/main/frontend/public/data/reading_list.json`} target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:underline">
+          <a href={`${REPO_URL}/blob/main/frontend/public/data/reading_list.json`} target="_blank" rel="noopener noreferrer" className="text-brand-700 hover:underline">
             reading_list.json
           </a>{' '}
           to add one.
@@ -41,7 +41,7 @@ export default function ReadingList() {
                   {item.tags && item.tags.length > 0 && (
                     <div className="flex flex-wrap gap-1.5 mt-2">
                       {item.tags.map(t => (
-                        <span key={t} className="text-xs px-2 py-0.5 rounded-full bg-teal-50 text-teal-700">{t}</span>
+                        <span key={t} className="text-xs px-2 py-0.5 rounded-full bg-brand-50 text-brand-700">{t}</span>
                       ))}
                     </div>
                   )}
@@ -49,7 +49,7 @@ export default function ReadingList() {
                 {item.url && <ExternalLink className="w-4 h-4 text-gray-300 shrink-0 mt-1" />}
               </>
             )
-            const cls = 'flex items-start gap-4 bg-white border border-gray-200 rounded-xl p-4'
+            const cls = 'flex items-start gap-4 bg-surface border border-gray-200 rounded-xl p-4'
             return item.url ? (
               <a key={i} href={item.url} target="_blank" rel="noopener noreferrer" className={`${cls} hover:border-gray-300`}>{body}</a>
             ) : (

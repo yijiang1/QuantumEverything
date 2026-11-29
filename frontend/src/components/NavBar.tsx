@@ -2,10 +2,12 @@ import { useCallback, useEffect, useMemo, useRef, useState, type ComponentType }
 import { createPortal } from 'react-dom'
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom'
 import {
-  Atom, Banknote, BookOpen, Building2, CalendarDays, ChevronDown, Cpu, FileText, GraduationCap, Landmark,
-  LayoutGrid, LineChart, MapPin, Menu, Newspaper, Search, Sparkles, TrendingUp, X,
+  Banknote, BookOpen, Building2, CalendarDays, ChevronDown, Cpu, FileText, GraduationCap, Landmark,
+  LayoutGrid, LineChart, MapPin, Menu, Moon, Newspaper, Search, Sparkles, Sun, TrendingUp, X,
 } from 'lucide-react'
 import { loadData, type CompanyRecord } from '../lib/data'
+import { useTheme } from '../lib/theme'
+import { QuantumMark } from './Quantum'
 
 type Icon = ComponentType<{ className?: string }>
 interface Page { to: string; label: string; icon: Icon; blurb: string; end?: boolean }
@@ -119,17 +121,17 @@ function SiteSearch({ onGo, autoFocus = false }: { onGo?: () => void; autoFocus?
         role="combobox"
         aria-expanded={open && hits.length > 0}
         aria-controls="site-search-results"
-        className="w-full bg-gray-100 border border-transparent rounded-lg pl-9 pr-3 h-10 text-sm text-gray-900 placeholder:text-gray-500 focus:outline-none focus:bg-white focus:border-teal-500"
+        className="w-full bg-gray-100 border border-transparent rounded-lg pl-9 pr-3 h-10 text-sm text-gray-900 placeholder:text-gray-500 focus:outline-none focus:bg-surface focus:border-brand-500"
       />
       {open && q.trim() && (
-        <ul id="site-search-results" role="listbox" className="absolute left-0 right-0 mt-1 bg-white border border-gray-200 rounded-xl shadow-lg py-1 z-30 max-h-80 overflow-y-auto">
+        <ul id="site-search-results" role="listbox" className="absolute left-0 right-0 mt-1 bg-surface border border-gray-200 rounded-xl shadow-lg py-1 z-30 max-h-80 overflow-y-auto">
           {hits.length === 0 && <li className="px-3 py-2 text-sm text-gray-500">No matches</li>}
           {hits.map((h, i) => (
             <li key={h.to} role="option" aria-selected={i === active}>
               <button
                 onMouseEnter={() => setActive(i)}
                 onClick={() => go(h)}
-                className={`w-full text-left px-3 py-2 min-h-11 flex items-center justify-between gap-3 ${i === active ? 'bg-teal-50' : ''}`}
+                className={`w-full text-left px-3 py-2 min-h-11 flex items-center justify-between gap-3 ${i === active ? 'bg-brand-50' : ''}`}
               >
                 <span className="text-sm text-gray-900 truncate">{h.label}</span>
                 <span className="text-xs text-gray-500 shrink-0">{h.sub}</span>
@@ -155,7 +157,7 @@ function GroupMenu({ group, open, setOpen }: { group: Group; open: boolean; setO
         aria-expanded={open}
         aria-controls={id}
         className={`flex items-center gap-1 px-3 h-10 rounded-lg text-sm font-medium transition-colors ${
-          current ? 'text-teal-700 bg-teal-50' : 'text-gray-600 hover:text-gray-900 hover:bg-gray-100'
+          current ? 'text-brand-700 bg-brand-50' : 'text-gray-600 hover:text-gray-900 hover:bg-gray-100'
         }`}
       >
         {group.label}
@@ -163,20 +165,20 @@ function GroupMenu({ group, open, setOpen }: { group: Group; open: boolean; setO
       </button>
       {open && (
         <div id={id} className="absolute left-0 top-full pt-1 z-30">
-          <div className="w-72 bg-white border border-gray-200 rounded-xl shadow-lg p-1.5">
+          <div className="w-72 bg-surface border border-gray-200 rounded-xl shadow-lg p-1.5">
             {group.pages.map(p => (
               <NavLink
                 key={p.to}
                 to={p.to}
                 end={p.end}
                 onClick={() => setOpen(false)}
-                className={({ isActive }) => `flex items-start gap-3 rounded-lg px-3 py-2 ${isActive ? 'bg-teal-50' : 'hover:bg-gray-50'}`}
+                className={({ isActive }) => `flex items-start gap-3 rounded-lg px-3 py-2 ${isActive ? 'bg-brand-50' : 'hover:bg-gray-50'}`}
               >
                 {({ isActive }) => (
                   <>
-                    <p.icon className={`w-4 h-4 mt-0.5 shrink-0 ${isActive ? 'text-teal-600' : 'text-gray-400'}`} />
+                    <p.icon className={`w-4 h-4 mt-0.5 shrink-0 ${isActive ? 'text-brand-600' : 'text-gray-400'}`} />
                     <span>
-                      <span className={`block text-sm ${isActive ? 'text-teal-700 font-medium' : 'text-gray-900'}`}>{p.label}</span>
+                      <span className={`block text-sm ${isActive ? 'text-brand-700 font-medium' : 'text-gray-900'}`}>{p.label}</span>
                       <span className="block text-xs text-gray-500">{p.blurb}</span>
                     </span>
                   </>
@@ -209,17 +211,17 @@ function MobileMenu({ onClose }: { onClose: () => void }) {
         to={p.to}
         onClick={onClose}
         aria-current={active ? 'page' : undefined}
-        className={`flex items-center gap-3 rounded-lg px-3 min-h-12 ${active ? 'bg-teal-50 text-teal-700 font-medium' : 'text-gray-800 active:bg-gray-100'}`}
+        className={`flex items-center gap-3 rounded-lg px-3 min-h-12 ${active ? 'bg-brand-50 text-brand-700 font-medium' : 'text-gray-800 active:bg-gray-100'}`}
       >
-        <p.icon className={`w-5 h-5 shrink-0 ${active ? 'text-teal-600' : 'text-gray-400'}`} />
+        <p.icon className={`w-5 h-5 shrink-0 ${active ? 'text-brand-600' : 'text-gray-400'}`} />
         <span className="text-[15px]">{p.label}</span>
       </Link>
     )
   }
   return (
     <div className="lg:hidden fixed inset-0 z-40" role="dialog" aria-modal="true" aria-label="Site menu">
-      <div className="absolute inset-0 bg-gray-900/30" onClick={onClose} />
-      <div className="absolute inset-y-0 right-0 w-[min(22rem,88vw)] bg-white shadow-xl flex flex-col">
+      <div className="absolute inset-0 bg-black/50" onClick={onClose} />
+      <div className="absolute inset-y-0 right-0 w-[min(22rem,88vw)] bg-surface shadow-xl flex flex-col">
         <div className="flex items-center justify-between px-4 h-14 border-b border-gray-200 shrink-0">
           <span className="font-semibold text-gray-900">Menu</span>
           <button onClick={onClose} aria-label="Close menu" className="w-11 h-11 -mr-2 flex items-center justify-center rounded-lg text-gray-600 hover:bg-gray-100">
@@ -238,6 +240,23 @@ function MobileMenu({ onClose }: { onClose: () => void }) {
         </div>
       </div>
     </div>
+  )
+}
+
+// ── Theme toggle ──────────────────────────────────────────────────────────────
+
+function ThemeToggle() {
+  const [theme, toggle] = useTheme()
+  const dark = theme === 'dark'
+  return (
+    <button
+      onClick={toggle}
+      aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'}
+      title={dark ? 'Light theme' : 'Dark theme'}
+      className="w-11 h-11 flex items-center justify-center rounded-lg text-gray-600 hover:text-gray-900 hover:bg-gray-100"
+    >
+      {dark ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
+    </button>
   )
 }
 
@@ -262,18 +281,18 @@ export default function NavBar() {
   const current = ALL_PAGES.find(p => isIn(pathname, p))
 
   return (
-    <header ref={bar} className="sticky top-0 z-20 bg-white/90 backdrop-blur border-b border-gray-200">
+    <header ref={bar} className="sticky top-0 z-20 bg-surface/75 backdrop-blur">
       <div className="max-w-[88rem] mx-auto px-4 sm:px-6 h-14 flex items-center gap-2 lg:gap-4">
         <Link to="/" className="flex items-center gap-2 shrink-0 min-h-11 pr-2" aria-label="Quantum Everything home">
-          <Atom className="w-6 h-6 text-teal-600" />
-          <span className="font-semibold text-gray-900">Quantum Everything</span>
+          <QuantumMark className="w-7 h-7" />
+          <span className="font-semibold tracking-tight text-gray-900">Quantum <span className="text-quantum">Everything</span></span>
         </Link>
 
         <nav className="hidden lg:flex items-center gap-1" aria-label="Main">
           <NavLink
             to="/"
             end
-            className={({ isActive }) => `px-3 h-10 flex items-center rounded-lg text-sm font-medium ${isActive ? 'text-teal-700 bg-teal-50' : 'text-gray-600 hover:text-gray-900 hover:bg-gray-100'}`}
+            className={({ isActive }) => `px-3 h-10 flex items-center rounded-lg text-sm font-medium ${isActive ? 'text-brand-700 bg-brand-50' : 'text-gray-600 hover:text-gray-900 hover:bg-gray-100'}`}
           >
             Overview
           </NavLink>
@@ -282,14 +301,16 @@ export default function NavBar() {
           ))}
         </nav>
 
-        <div className="hidden lg:block ml-auto w-72">
-          <SiteSearch />
+        <div className="hidden lg:flex items-center gap-1 ml-auto">
+          <div className="w-72"><SiteSearch /></div>
+          <ThemeToggle />
         </div>
 
         <div className="lg:hidden ml-auto flex items-center gap-1 min-w-0">
           {current && current !== HOME && (
             <span className="hidden sm:block text-sm text-gray-500 truncate">{current.label}</span>
           )}
+          <ThemeToggle />
           <button
             onClick={() => setDrawer(true)}
             aria-label="Open menu"
@@ -300,6 +321,7 @@ export default function NavBar() {
           </button>
         </div>
       </div>
+      <div className="quantum-rule" aria-hidden="true" />
       {/* portal: the header's backdrop blur would otherwise trap the fixed drawer inside it */}
       {drawer && createPortal(<MobileMenu onClose={closeDrawer} />, document.body)}
     </header>

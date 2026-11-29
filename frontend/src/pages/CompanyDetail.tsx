@@ -21,7 +21,7 @@ import {
 
 function QuoteCard({ ticker, exchange }: { ticker: string; exchange: string }) {
   return (
-    <section className="bg-white border border-gray-200 rounded-xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3">
+    <section className="bg-surface border border-gray-200 rounded-xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3">
       <div className="min-w-0">
         <h2 className="text-sm font-medium text-gray-500">Share price</h2>
         <p className="text-sm text-gray-900">
@@ -30,10 +30,10 @@ function QuoteCard({ ticker, exchange }: { ticker: string; exchange: string }) {
       </div>
       <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm">
         <a href={quoteUrl(ticker, exchange)} target="_blank" rel="noopener noreferrer"
-           className="text-teal-700 hover:text-teal-800 flex items-center gap-1">
+           className="text-brand-700 hover:text-brand-800 flex items-center gap-1">
           Live quote <ExternalLink className="w-3.5 h-3.5" />
         </a>
-        <Link to="/stocks" className="text-teal-700 hover:text-teal-800 flex items-center gap-1">
+        <Link to="/stocks" className="text-brand-700 hover:text-brand-800 flex items-center gap-1">
           All listed companies <ArrowRight className="w-3.5 h-3.5" />
         </Link>
       </div>
@@ -51,10 +51,10 @@ function PolicyCard({ company, policy }: { company: CompanyRecord; policy: Polic
   ].sort((a, b) => b.date.localeCompare(a.date))
   if (!programs.length && !mentions.length) return null
   return (
-    <section className="bg-white border border-gray-200 rounded-xl p-4 sm:p-5 space-y-3">
+    <section className="bg-surface border border-gray-200 rounded-xl p-4 sm:p-5 space-y-3">
       <div className="flex items-center justify-between gap-2">
         <h2 className="text-sm font-medium text-gray-500">Government policy</h2>
-        <Link to="/policy" className="text-sm text-teal-700 hover:text-teal-800 flex items-center gap-1">
+        <Link to="/policy" className="text-sm text-brand-700 hover:text-brand-800 flex items-center gap-1">
           All policy <ArrowRight className="w-3.5 h-3.5" />
         </Link>
       </div>
@@ -69,7 +69,7 @@ function PolicyCard({ company, policy }: { company: CompanyRecord; policy: Polic
         <div className="space-y-1">
           <div className="text-xs text-gray-400">Named in</div>
           {mentions.slice(0, 5).map(m => (
-            <a key={m.id} href={m.url} target="_blank" rel="noopener noreferrer" className="block text-sm text-gray-800 hover:text-teal-700">
+            <a key={m.id} href={m.url} target="_blank" rel="noopener noreferrer" className="block text-sm text-gray-800 hover:text-brand-700">
               {m.title} {m.date && <span className="text-xs text-gray-400">· {formatDay(m.date)}</span>}
             </a>
           ))}
@@ -95,7 +95,7 @@ function CompanyExtras({ slug, deals, hardware, jobs, names }: {
   const header = (title: string, to: string, label: string) => (
     <div className="flex items-center justify-between gap-2">
       <h2 className="text-sm font-medium text-gray-500">{title}</h2>
-      <Link to={to} className="text-sm text-teal-700 hover:text-teal-800 flex items-center gap-1">
+      <Link to={to} className="text-sm text-brand-700 hover:text-brand-800 flex items-center gap-1">
         {label} <ArrowRight className="w-3.5 h-3.5" />
       </Link>
     </div>
@@ -103,7 +103,7 @@ function CompanyExtras({ slug, deals, hardware, jobs, names }: {
   return (
     <>
       {own.length > 0 && (
-        <section className="bg-white border border-gray-200 rounded-xl p-4 sm:p-5 space-y-2">
+        <section className="bg-surface border border-gray-200 rounded-xl p-4 sm:p-5 space-y-2">
           {header('Funding and deals', '/funding', 'All deals')}
           <div className="divide-y divide-gray-100 -mx-3">
             {own.map(d => <DealRow key={d.id} d={d} names={names} showCompany={d.company !== slug} />)}
@@ -111,7 +111,7 @@ function CompanyExtras({ slug, deals, hardware, jobs, names }: {
         </section>
       )}
       {(machines.length > 0 || milestones.length > 0) && (
-        <section className="bg-white border border-gray-200 rounded-xl p-4 sm:p-5 space-y-3">
+        <section className="bg-surface border border-gray-200 rounded-xl p-4 sm:p-5 space-y-3">
           {header('Hardware', '/hardware', 'Hardware tracker')}
           {machines.length > 0 && (
             <div className="overflow-x-auto">
@@ -141,14 +141,14 @@ function CompanyExtras({ slug, deals, hardware, jobs, names }: {
         </section>
       )}
       {(openRoles > 0 || board?.careers_url) && (
-        <section className="bg-white border border-gray-200 rounded-xl p-4 sm:p-5 flex items-center justify-between gap-3">
+        <section className="bg-surface border border-gray-200 rounded-xl p-4 sm:p-5 flex items-center justify-between gap-3">
           <div>
             <h2 className="text-sm font-medium text-gray-500">Jobs</h2>
             <p className="text-sm text-gray-900">{openRoles > 0 ? `${openRoles} open role${openRoles === 1 ? '' : 's'}` : 'Open roles are listed on the careers page.'}</p>
           </div>
           {openRoles > 0
-            ? <Link to={`/events?company=${slug}`} className="text-sm text-teal-700 hover:text-teal-800 flex items-center gap-1">See roles <ArrowRight className="w-3.5 h-3.5" /></Link>
-            : <a href={board!.careers_url} target="_blank" rel="noopener noreferrer" className="text-sm text-teal-700 hover:text-teal-800">Careers page</a>}
+            ? <Link to={`/events?company=${slug}`} className="text-sm text-brand-700 hover:text-brand-800 flex items-center gap-1">See roles <ArrowRight className="w-3.5 h-3.5" /></Link>
+            : <a href={board!.careers_url} target="_blank" rel="noopener noreferrer" className="text-sm text-brand-700 hover:text-brand-800">Careers page</a>}
         </section>
       )}
     </>
@@ -231,7 +231,7 @@ export default function CompanyDetail() {
       {back}
 
       {/* Header */}
-      <div className="bg-white border border-gray-200 rounded-xl p-5 space-y-4">
+      <div className="bg-surface border border-gray-200 rounded-xl p-5 space-y-4">
         <div className="flex items-start justify-between gap-4">
           <div className="min-w-0">
             <div className="flex items-center gap-2 flex-wrap">
@@ -252,7 +252,7 @@ export default function CompanyDetail() {
               href={company.website}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-1 text-sm text-teal-700 hover:text-teal-800 shrink-0"
+              className="flex items-center gap-1 text-sm text-brand-700 hover:text-brand-800 shrink-0"
             >
               Website <ExternalLink className="w-3.5 h-3.5" />
             </a>
@@ -274,7 +274,7 @@ export default function CompanyDetail() {
               <Link
                 key={r.slug}
                 to={`/companies/${r.slug}`}
-                className="px-2.5 py-1 rounded-lg bg-gray-100 text-gray-700 hover:bg-teal-50 hover:text-teal-700"
+                className="px-2.5 py-1 rounded-lg bg-gray-100 text-gray-700 hover:bg-brand-50 hover:text-brand-700"
               >
                 {r.relation === 'parent' ? 'Parent: ' : 'Owns: '}{r.name}
               </Link>
@@ -288,10 +288,10 @@ export default function CompanyDetail() {
       {all && <PolicyCard company={company} policy={all[3]} />}
 
       {all && all[4].some(f => f.companies.includes(company!.slug)) && (
-        <section className="bg-white border border-gray-200 rounded-xl p-4 sm:p-5 space-y-2">
+        <section className="bg-surface border border-gray-200 rounded-xl p-4 sm:p-5 space-y-2">
           <div className="flex items-center justify-between gap-2">
             <h2 className="text-sm font-medium text-gray-500">Facilities</h2>
-            <Link to="/facilities" className="text-sm text-teal-700 hover:text-teal-800 flex items-center gap-1">
+            <Link to="/facilities" className="text-sm text-brand-700 hover:text-brand-800 flex items-center gap-1">
               All facilities <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>
@@ -319,7 +319,7 @@ export default function CompanyDetail() {
               onClick={() => setTab(key)}
               className={`flex items-center gap-1.5 px-3 py-2 text-sm -mb-px border-b-2 transition-colors ${
                 tab === key
-                  ? 'border-teal-600 text-teal-700'
+                  ? 'border-brand-600 text-brand-700'
                   : 'border-transparent text-gray-500 hover:text-gray-800'
               }`}
             >

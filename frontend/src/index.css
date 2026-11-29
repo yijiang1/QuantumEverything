@@ -2,6 +2,372 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ── Theme ─────────────────────────────────────────────────────────────────
+   Every color class reads from these variables (see tailwind.config.js).
+   The dark "quantum" theme is the default; the toggle in the header switches
+   to light and remembers the choice. Generated from Tailwind's palettes: in
+   dark mode each hue's pale tints become deep tints over the card surface and
+   its dark text shades become light ones. */
+:root {
+  --gray-50: 248 250 252;
+  --gray-100: 241 245 249;
+  --gray-200: 226 232 240;
+  --gray-300: 203 213 225;
+  --gray-400: 148 163 184;
+  --gray-500: 100 116 139;
+  --gray-600: 71 85 105;
+  --gray-700: 51 65 85;
+  --gray-800: 30 41 59;
+  --gray-900: 15 23 42;
+  --gray-950: 2 6 23;
+  --brand-50: 236 254 255;
+  --brand-100: 207 250 254;
+  --brand-200: 165 243 252;
+  --brand-300: 103 232 249;
+  --brand-400: 34 211 238;
+  --brand-500: 6 182 212;
+  --brand-600: 8 145 178;
+  --brand-700: 14 116 144;
+  --brand-800: 21 94 117;
+  --brand-900: 22 78 99;
+  --brand-950: 8 51 68;
+  --cyan-50: 236 254 255;
+  --cyan-100: 207 250 254;
+  --cyan-200: 165 243 252;
+  --cyan-300: 103 232 249;
+  --cyan-400: 34 211 238;
+  --cyan-500: 6 182 212;
+  --cyan-600: 8 145 178;
+  --cyan-700: 14 116 144;
+  --cyan-800: 21 94 117;
+  --cyan-900: 22 78 99;
+  --cyan-950: 8 51 68;
+  --indigo-50: 238 242 255;
+  --indigo-100: 224 231 255;
+  --indigo-200: 199 210 254;
+  --indigo-300: 165 180 252;
+  --indigo-400: 129 140 248;
+  --indigo-500: 99 102 241;
+  --indigo-600: 79 70 229;
+  --indigo-700: 67 56 202;
+  --indigo-800: 55 48 163;
+  --indigo-900: 49 46 129;
+  --indigo-950: 30 27 75;
+  --blue-50: 239 246 255;
+  --blue-100: 219 234 254;
+  --blue-200: 191 219 254;
+  --blue-300: 147 197 253;
+  --blue-400: 96 165 250;
+  --blue-500: 59 130 246;
+  --blue-600: 37 99 235;
+  --blue-700: 29 78 216;
+  --blue-800: 30 64 175;
+  --blue-900: 30 58 138;
+  --blue-950: 23 37 84;
+  --amber-50: 255 251 235;
+  --amber-100: 254 243 199;
+  --amber-200: 253 230 138;
+  --amber-300: 252 211 77;
+  --amber-400: 251 191 36;
+  --amber-500: 245 158 11;
+  --amber-600: 217 119 6;
+  --amber-700: 180 83 9;
+  --amber-800: 146 64 14;
+  --amber-900: 120 53 15;
+  --amber-950: 69 26 3;
+  --emerald-50: 236 253 245;
+  --emerald-100: 209 250 229;
+  --emerald-200: 167 243 208;
+  --emerald-300: 110 231 183;
+  --emerald-400: 52 211 153;
+  --emerald-500: 16 185 129;
+  --emerald-600: 5 150 105;
+  --emerald-700: 4 120 87;
+  --emerald-800: 6 95 70;
+  --emerald-900: 6 78 59;
+  --emerald-950: 2 44 34;
+  --rose-50: 255 241 242;
+  --rose-100: 255 228 230;
+  --rose-200: 254 205 211;
+  --rose-300: 253 164 175;
+  --rose-400: 251 113 133;
+  --rose-500: 244 63 94;
+  --rose-600: 225 29 72;
+  --rose-700: 190 18 60;
+  --rose-800: 159 18 57;
+  --rose-900: 136 19 55;
+  --rose-950: 76 5 25;
+  --yellow-50: 254 252 232;
+  --yellow-100: 254 249 195;
+  --yellow-200: 254 240 138;
+  --yellow-300: 253 224 71;
+  --yellow-400: 250 204 21;
+  --yellow-500: 234 179 8;
+  --yellow-600: 202 138 4;
+  --yellow-700: 161 98 7;
+  --yellow-800: 133 77 14;
+  --yellow-900: 113 63 18;
+  --yellow-950: 66 32 6;
+  --orange-50: 255 247 237;
+  --orange-100: 255 237 213;
+  --orange-200: 254 215 170;
+  --orange-300: 253 186 116;
+  --orange-400: 251 146 60;
+  --orange-500: 249 115 22;
+  --orange-600: 234 88 12;
+  --orange-700: 194 65 12;
+  --orange-800: 154 52 18;
+  --orange-900: 124 45 18;
+  --orange-950: 67 20 7;
+  --violet-50: 245 243 255;
+  --violet-100: 237 233 254;
+  --violet-200: 221 214 254;
+  --violet-300: 196 181 253;
+  --violet-400: 167 139 250;
+  --violet-500: 139 92 246;
+  --violet-600: 124 58 237;
+  --violet-700: 109 40 217;
+  --violet-800: 91 33 182;
+  --violet-900: 76 29 149;
+  --violet-950: 46 16 101;
+  --red-50: 254 242 242;
+  --red-100: 254 226 226;
+  --red-200: 254 202 202;
+  --red-300: 252 165 165;
+  --red-400: 248 113 113;
+  --red-500: 239 68 68;
+  --red-600: 220 38 38;
+  --red-700: 185 28 28;
+  --red-800: 153 27 27;
+  --red-900: 127 29 29;
+  --red-950: 69 10 10;
+  --green-50: 240 253 244;
+  --green-100: 220 252 231;
+  --green-200: 187 247 208;
+  --green-300: 134 239 172;
+  --green-400: 74 222 128;
+  --green-500: 34 197 94;
+  --green-600: 22 163 74;
+  --green-700: 21 128 61;
+  --green-800: 22 101 52;
+  --green-900: 20 83 45;
+  --green-950: 5 46 22;
+  --page: 245 247 252;
+  --surface: 255 255 255;
+  --brand-solid: 14 116 144;
+  --brand-solid-hover: 21 94 117;
+  --on-brand: 255 255 255;
+  --glow: 165 243 252;
+}
+
+html.dark {
+  --gray-50: 18 24 52;
+  --gray-100: 24 32 64;
+  --gray-200: 37 45 80;
+  --gray-300: 53 62 102;
+  --gray-400: 120 129 169;
+  --gray-500: 149 158 195;
+  --gray-600: 172 180 212;
+  --gray-700: 198 204 229;
+  --gray-800: 220 224 241;
+  --gray-900: 236 239 250;
+  --gray-950: 246 248 255;
+  --brand-50: 13 42 71;
+  --brand-100: 12 55 84;
+  --brand-200: 11 78 107;
+  --brand-300: 10 109 138;
+  --brand-400: 34 211 238;
+  --brand-500: 34 211 238;
+  --brand-600: 34 211 238;
+  --brand-700: 103 232 249;
+  --brand-800: 165 243 252;
+  --brand-900: 207 250 254;
+  --brand-950: 236 254 255;
+  --cyan-50: 13 42 71;
+  --cyan-100: 12 55 84;
+  --cyan-200: 11 78 107;
+  --cyan-300: 10 109 138;
+  --cyan-400: 34 211 238;
+  --cyan-500: 34 211 238;
+  --cyan-600: 34 211 238;
+  --cyan-700: 103 232 249;
+  --cyan-800: 165 243 252;
+  --cyan-900: 207 250 254;
+  --cyan-950: 236 254 255;
+  --indigo-50: 26 31 75;
+  --indigo-100: 33 37 90;
+  --indigo-200: 45 49 117;
+  --indigo-300: 61 65 154;
+  --indigo-400: 129 140 248;
+  --indigo-500: 129 140 248;
+  --indigo-600: 129 140 248;
+  --indigo-700: 165 180 252;
+  --indigo-800: 199 210 254;
+  --indigo-900: 224 231 255;
+  --indigo-950: 238 242 255;
+  --blue-50: 20 35 76;
+  --blue-100: 24 43 92;
+  --blue-200: 30 59 119;
+  --blue-300: 39 80 157;
+  --blue-400: 96 165 250;
+  --blue-500: 96 165 250;
+  --blue-600: 96 165 250;
+  --blue-700: 147 197 253;
+  --blue-800: 191 219 254;
+  --blue-900: 219 234 254;
+  --blue-950: 239 246 255;
+  --amber-50: 46 38 43;
+  --amber-100: 65 50 40;
+  --amber-200: 97 69 35;
+  --amber-300: 141 95 28;
+  --amber-400: 251 191 36;
+  --amber-500: 251 191 36;
+  --amber-600: 251 191 36;
+  --amber-700: 252 211 77;
+  --amber-800: 253 230 138;
+  --amber-900: 254 243 199;
+  --amber-950: 255 251 235;
+  --emerald-50: 14 42 59;
+  --emerald-100: 14 56 66;
+  --emerald-200: 15 79 77;
+  --emerald-300: 15 110 93;
+  --emerald-400: 52 211 153;
+  --emerald-500: 52 211 153;
+  --emerald-600: 52 211 153;
+  --emerald-700: 110 231 183;
+  --emerald-800: 167 243 208;
+  --emerald-900: 209 250 229;
+  --emerald-950: 236 253 245;
+  --rose-50: 46 25 54;
+  --rose-100: 65 29 58;
+  --rose-200: 97 35 65;
+  --rose-300: 141 43 73;
+  --rose-400: 251 113 133;
+  --rose-500: 251 113 133;
+  --rose-600: 251 113 133;
+  --rose-700: 253 164 175;
+  --rose-800: 254 205 211;
+  --rose-900: 255 228 230;
+  --rose-950: 255 241 242;
+  --yellow-50: 45 41 42;
+  --yellow-100: 62 54 39;
+  --yellow-200: 93 77 34;
+  --yellow-300: 135 107 26;
+  --yellow-400: 250 204 21;
+  --yellow-500: 250 204 21;
+  --yellow-600: 250 204 21;
+  --yellow-700: 253 224 71;
+  --yellow-800: 254 240 138;
+  --yellow-900: 254 249 195;
+  --yellow-950: 254 252 232;
+  --orange-50: 47 32 44;
+  --orange-100: 66 40 42;
+  --orange-200: 99 54 39;
+  --orange-300: 143 72 34;
+  --orange-400: 251 146 60;
+  --orange-500: 251 146 60;
+  --orange-600: 251 146 60;
+  --orange-700: 253 186 116;
+  --orange-800: 254 215 170;
+  --orange-900: 255 237 213;
+  --orange-950: 255 247 237;
+  --violet-50: 32 29 76;
+  --violet-100: 42 35 92;
+  --violet-200: 59 45 119;
+  --violet-300: 83 59 157;
+  --violet-400: 167 139 250;
+  --violet-500: 167 139 250;
+  --violet-600: 167 139 250;
+  --violet-700: 196 181 253;
+  --violet-800: 221 214 254;
+  --violet-900: 237 233 254;
+  --violet-950: 245 243 255;
+  --red-50: 46 26 51;
+  --red-100: 64 30 52;
+  --red-200: 95 37 55;
+  --red-300: 138 46 59;
+  --red-400: 248 113 113;
+  --red-500: 248 113 113;
+  --red-600: 248 113 113;
+  --red-700: 252 165 165;
+  --red-800: 254 202 202;
+  --red-900: 254 226 226;
+  --red-950: 254 242 242;
+  --green-50: 17 44 54;
+  --green-100: 18 58 58;
+  --green-200: 21 83 65;
+  --green-300: 25 117 73;
+  --green-400: 74 222 128;
+  --green-500: 74 222 128;
+  --green-600: 74 222 128;
+  --green-700: 134 239 172;
+  --green-800: 187 247 208;
+  --green-900: 220 252 231;
+  --green-950: 240 253 244;
+  --page: 6 9 24;
+  --surface: 14 19 48;
+  --brand-solid: 34 211 238;
+  --brand-solid-hover: 103 232 249;
+  --on-brand: 4 17 28;
+  --glow: 34 211 238;
+}
+
+/* Chart colors. The dark steps are the same eight hues stepped for the dark
+   surface (validated: lightness band, chroma floor, CVD and contrast). */
+:root {
+  color-scheme: light;
+  --series-1: #257de0; --series-2: #f47230; --series-3: #00b894; --series-4: #f2a600;
+  --series-5: #ee7fac; --series-6: #008a17; --series-7: #6a4ce2; --series-8: #ec4647;
+  --chart-grid: #e7e7e7; --chart-axis: #c2c2c2; --chart-tick: #666666; --chart-bar: #0e7490;
+}
+html.dark {
+  color-scheme: dark;
+  --series-1: #338ced; --series-2: #e76624; --series-3: #00a888; --series-4: #d28e05;
+  --series-5: #e24d8b; --series-6: #0aac23; --series-7: #9887ef; --series-8: #eb6263;
+  --chart-grid: #222a4a; --chart-axis: #3a4370; --chart-tick: #9aa3c6; --chart-bar: #22d3ee;
+}
+
+body { background: rgb(var(--page)); }
+
+/* A faint lattice and two soft glows behind every page, like an interference
+   pattern. One fixed layer, painted once, nothing animated. */
+.quantum-backdrop {
+  position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  background:
+    radial-gradient(60rem 40rem at 8% -10%, rgb(34 211 238 / 0.10), transparent 60%),
+    radial-gradient(50rem 36rem at 100% 0%, rgb(139 92 246 / 0.12), transparent 60%),
+    radial-gradient(circle at center, rgb(var(--gray-300) / 0.35) 1px, transparent 1.5px) 0 0 / 28px 28px;
+  mask-image: linear-gradient(to bottom, black, transparent 85%);
+  -webkit-mask-image: linear-gradient(to bottom, black, transparent 85%);
+}
+html:not(.dark) .quantum-backdrop {
+  background:
+    radial-gradient(60rem 40rem at 8% -10%, rgb(34 211 238 / 0.10), transparent 60%),
+    radial-gradient(50rem 36rem at 100% 0%, rgb(139 92 246 / 0.08), transparent 60%),
+    radial-gradient(circle at center, rgb(var(--gray-300) / 0.6) 1px, transparent 1.5px) 0 0 / 28px 28px;
+}
+
+/* Cards pick up a faint top highlight in the dark theme */
+html.dark .bg-surface.border { box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.03); }
+
+/* Gradient text for the wordmark and hero title */
+.text-quantum {
+  background: linear-gradient(100deg, #22d3ee 0%, #818cf8 55%, #c084fc 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+html:not(.dark) .text-quantum { background-image: linear-gradient(100deg, #0e7490 0%, #4f46e5 55%, #7c3aed 100%); }
+
+/* A cyan-to-violet hairline under the header */
+.quantum-rule { background: linear-gradient(90deg, transparent, #22d3ee 25%, #8b5cf6 75%, transparent); height: 1px; opacity: 0.6; }
+
+/* The map's tiles are light; invert them for the dark theme. Popups stay light. */
+html.dark .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.9) saturate(0.6); }
+html.dark .leaflet-container { background: #0b1022; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+
 html { -webkit-text-size-adjust: 100%; }
 
 /* Long names, URLs and source titles wrap inside their card instead of spilling out of it */
@@ -23,6 +389,6 @@ body { overflow-wrap: break-word; }
 .prose ul { @apply list-disc list-inside text-gray-700 mb-3 space-y-1; }
 .prose ol { @apply list-decimal list-inside text-gray-700 mb-3 space-y-1; }
 .prose strong { @apply text-gray-900 font-semibold; }
-.prose code { @apply bg-gray-100 text-teal-700 px-1 py-0.5 rounded text-sm; }
-.prose a { @apply text-teal-600 hover:text-teal-700 underline; }
-.prose blockquote { @apply border-l-2 border-teal-400 pl-4 text-gray-500 italic; }
+.prose code { @apply bg-gray-100 text-brand-700 px-1 py-0.5 rounded text-sm; }
+.prose a { @apply text-brand-600 hover:text-brand-700 underline; }
+.prose blockquote { @apply border-l-2 border-brand-400 pl-4 text-gray-500 italic; }

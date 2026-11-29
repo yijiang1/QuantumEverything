@@ -8,12 +8,13 @@ import {
   formatMonthOrDay,
 } from '../lib/data'
 import { formatDay } from '../lib/format'
+import { BlochSphere } from '../components/Quantum'
 
 function Stat({ to, icon: Icon, value, label }: { to: string; icon: typeof FileText; value: number | string; label: string }) {
   return (
-    <Link to={to} className="bg-white border border-gray-200 rounded-xl p-4 hover:border-teal-300 transition-colors">
-      <Icon className="w-4 h-4 text-teal-600 mb-2" />
-      <div className="text-2xl font-bold text-gray-900 tabular-nums">{value}</div>
+    <Link to={to} className="group bg-surface border border-gray-200 rounded-xl p-4 hover:border-brand-300 hover:shadow-[0_0_24px_-8px_rgb(var(--glow)/0.45)] transition">
+      <Icon className="w-4 h-4 text-brand-600 mb-2" />
+      <div className="text-2xl font-bold text-gray-900 tabular-nums font-mono tracking-tight">{value}</div>
       <div className="text-xs text-gray-500">{label}</div>
     </Link>
   )
@@ -23,8 +24,11 @@ function Section({ title, to, children }: { title: string; to: string; children:
   return (
     <section className="space-y-3">
       <div className="flex items-center justify-between">
-        <h2 className="text-base font-semibold text-gray-900">{title}</h2>
-        <Link to={to} className="text-sm text-teal-700 hover:text-teal-800 flex items-center gap-1">
+        <h2 className="flex items-center gap-2 text-base font-semibold text-gray-900">
+          <span className="w-1 h-4 rounded-full bg-gradient-to-b from-[#22d3ee] to-[#8b5cf6]" aria-hidden="true" />
+          {title}
+        </h2>
+        <Link to={to} className="text-sm text-brand-700 hover:text-brand-800 flex items-center gap-1">
           See all <ArrowRight className="w-3.5 h-3.5" />
         </Link>
       </div>
@@ -72,13 +76,19 @@ export default function Overview() {
 
   return (
     <div className="space-y-8">
-      <div>
-        <h1 className="text-2xl font-bold text-gray-900">Quantum Everything</h1>
-        <p className="text-gray-600 mt-1 max-w-2xl">
-          One place to follow quantum computing: new research, the companies building it, and the news around them.
-        </p>
-        <p className="text-xs text-gray-400 mt-2">Data updated {formatDate(meta.generated_at)}</p>
-      </div>
+      <section className="relative overflow-hidden rounded-2xl border border-gray-200 bg-surface/80 px-5 py-6 sm:px-8 sm:py-8 grid grid-cols-[minmax(0,1fr)_5.5rem] sm:grid-cols-[minmax(0,1fr)_12rem] lg:grid-cols-[minmax(0,1fr)_15rem] items-center gap-4 sm:gap-8 animate-fade-up">
+        <div className="min-w-0">
+          <p className="font-mono text-xs sm:text-sm text-brand-700 tracking-wide" aria-hidden="true">|ψ⟩ = α|0⟩ + β|1⟩</p>
+          <h1 className="mt-2 text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-gray-900">
+            Quantum <span className="text-quantum">Everything</span>
+          </h1>
+          <p className="text-gray-600 mt-3 max-w-2xl sm:text-lg">
+            One place to follow quantum computing: new research, the companies building it, and the news around them.
+          </p>
+          <p className="text-xs text-gray-400 mt-3">Data updated {formatDate(meta.generated_at)}</p>
+        </div>
+        <BlochSphere className="w-full h-auto self-start sm:self-center" />
+      </section>
 
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 *:min-w-0">
         <Stat to="/papers" icon={FileText} value={meta.counts.papers} label="papers tracked" />
@@ -94,7 +104,7 @@ export default function Overview() {
               <Link
                 key={c.slug}
                 to={`/companies/${c.slug}`}
-                className="flex flex-wrap items-center gap-x-2 max-w-full bg-white border border-gray-200 rounded-lg px-3 py-1.5 text-sm hover:border-teal-300"
+                className="flex flex-wrap items-center gap-x-2 max-w-full bg-surface border border-gray-200 rounded-lg px-3 py-1.5 text-sm hover:border-brand-300"
               >
                 <span className="text-gray-900">{c.name}</span>
                 <span className="text-xs text-gray-400 tabular-nums">
@@ -108,7 +118,7 @@ export default function Overview() {
 
       {deals.length > 0 && (
         <Section title="Latest deals" to="/funding">
-          <div className="bg-white border border-gray-200 rounded-xl divide-y divide-gray-100">
+          <div className="bg-surface border border-gray-200 rounded-xl divide-y divide-gray-100">
             {deals.slice(0, 5).map(d => (
               <Link key={d.id} to={`/companies/${d.company}`} className="flex flex-col sm:flex-row sm:items-baseline gap-0.5 sm:gap-3 px-3 py-2 hover:bg-gray-50">
                 <span className="text-xs text-gray-400 sm:w-24 shrink-0 tabular-nums">{formatMonthOrDay(d.date)}</span>
@@ -122,7 +132,7 @@ export default function Overview() {
 
       {events.length > 0 && (
         <Section title="Upcoming events" to="/events">
-          <div className="bg-white border border-gray-200 rounded-xl divide-y divide-gray-100">
+          <div className="bg-surface border border-gray-200 rounded-xl divide-y divide-gray-100">
             {events.slice(0, 4).map(e => (
               <a key={e.id} href={e.url || e.source_url} target="_blank" rel="noopener noreferrer" className="flex flex-col sm:flex-row sm:items-baseline gap-0.5 sm:gap-3 px-3 py-2 hover:bg-gray-50">
                 <span className="text-xs text-gray-400 sm:w-24 shrink-0 tabular-nums">{formatDay(e.start)}</span>
@@ -136,7 +146,7 @@ export default function Overview() {
 
       {policyItems.length > 0 && (
         <Section title="Latest in policy" to="/policy">
-          <div className="bg-white border border-gray-200 rounded-xl divide-y divide-gray-100">
+          <div className="bg-surface border border-gray-200 rounded-xl divide-y divide-gray-100">
             {policyItems.map(item => (
               <a key={item.id} href={item.url} target="_blank" rel="noopener noreferrer" className="flex flex-col sm:flex-row sm:items-baseline gap-0.5 sm:gap-3 px-3 py-2 hover:bg-gray-50">
                 <span className="text-xs text-gray-400 sm:w-24 shrink-0 tabular-nums">{item.date ? formatDay(item.date) : ""}</span>
@@ -164,8 +174,8 @@ export default function Overview() {
         <Section title="Opportunity analyses" to="/analyses">
           <div className="flex flex-wrap gap-2">
             {analyses.slice(0, 6).map(a => (
-              <Link key={a.slug} to={`/analyses/${a.slug}`} className="flex items-center gap-2 bg-white border border-gray-200 rounded-lg px-3 py-1.5 text-sm hover:border-teal-300">
-                <Atom className="w-3.5 h-3.5 text-teal-600" />
+              <Link key={a.slug} to={`/analyses/${a.slug}`} className="flex items-center gap-2 bg-surface border border-gray-200 rounded-lg px-3 py-1.5 text-sm hover:border-brand-300">
+                <Atom className="w-3.5 h-3.5 text-brand-600" />
                 <span className="capitalize text-gray-900">{a.topic}</span>
                 <span className="text-xs text-gray-400">{a.opportunity_level}</span>
               </Link>

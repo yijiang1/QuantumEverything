@@ -34,11 +34,12 @@ export default function App() {
     // Hash routing: GitHub Pages serves static files only, so every URL must
     // resolve to index.html. Paths live after the # (e.g. #/companies/ionq).
     <HashRouter>
-      <div className="min-h-screen bg-gray-50 text-gray-900 overflow-x-clip">
+      <div className="min-h-screen bg-page text-gray-900 overflow-x-clip">
         <ScrollToTop />
+        <div className="quantum-backdrop" aria-hidden="true" />
         <NavBar />
 
-        <main className="max-w-[88rem] mx-auto px-4 sm:px-6 py-6 sm:py-8">
+        <main className="relative z-[1] max-w-[88rem] mx-auto px-4 sm:px-6 py-6 sm:py-8">
           <PageBoundary>
           <Routes>
             <Route path="/" element={<Overview />} />
@@ -62,7 +63,7 @@ export default function App() {
           </PageBoundary>
         </main>
 
-        <footer className="max-w-[88rem] mx-auto px-4 sm:px-6 pb-8 text-xs text-gray-400">
+        <footer className="relative z-[1] max-w-[88rem] mx-auto px-4 sm:px-6 pb-8 text-xs text-gray-400">
           Papers from arXiv and OpenAlex. News from public RSS feeds. Policy from govinfo.gov and the Federal Register. Jobs from companies' public job boards. Deals, hardware, events, learning resources and historical trends are curated with sources. Company profiles are a curated list and may be incomplete. Stock quotes link to Yahoo Finance and are not investment advice.
         </footer>
       </div>

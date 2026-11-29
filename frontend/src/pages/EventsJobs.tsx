@@ -25,7 +25,7 @@ function Events({ events }: { events: EventItem[] }) {
     return [...m.entries()]
   }, [shown])
   if (!events.length) {
-    return <p className="text-sm text-gray-500 bg-white border border-gray-200 rounded-xl p-6 text-center">No upcoming events listed.</p>
+    return <p className="text-sm text-gray-500 bg-surface border border-gray-200 rounded-xl p-6 text-center">No upcoming events listed.</p>
   }
   return (
     <div className="space-y-3">
@@ -35,7 +35,7 @@ function Events({ events }: { events: EventItem[] }) {
             key={k || 'all'}
             onClick={() => setKind(k)}
             aria-pressed={kind === k}
-            className={`text-xs px-2.5 py-1 rounded-full border ${kind === k ? 'bg-teal-600 border-teal-600 text-white' : 'bg-white border-gray-200 text-gray-600 hover:border-teal-300'}`}
+            className={`text-xs px-2.5 py-1 rounded-full border ${kind === k ? 'bg-brand-solid border-brand-solid text-on-brand' : 'bg-surface border-gray-200 text-gray-600 hover:border-brand-300'}`}
           >
             {k ? KIND_LABEL[k as EventItem['kind']] : 'All'} <span className="opacity-70">{k ? events.filter(e => e.kind === k).length : events.length}</span>
           </button>
@@ -46,12 +46,12 @@ function Events({ events }: { events: EventItem[] }) {
           <h3 className="text-xs font-semibold text-gray-500 uppercase tracking-wider">
             {new Date(`${month}-15T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' })}
           </h3>
-          <div className="bg-white border border-gray-200 rounded-xl divide-y divide-gray-100">
+          <div className="bg-surface border border-gray-200 rounded-xl divide-y divide-gray-100">
             {list.map(e => (
               <div key={e.id} className="p-3 sm:flex gap-4">
                 <div className="text-xs text-gray-500 sm:w-36 shrink-0 pt-0.5 tabular-nums">{dateRange(e)}</div>
                 <div className="min-w-0 flex-1 space-y-0.5">
-                  <a href={e.url || e.source_url} target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-gray-900 hover:text-teal-700 inline-flex items-center gap-1">
+                  <a href={e.url || e.source_url} target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-gray-900 hover:text-brand-700 inline-flex items-center gap-1">
                     {e.name} <ExternalLink className="w-3 h-3 text-gray-400" />
                   </a>
                   <div className="text-xs text-gray-500 flex flex-wrap items-center gap-x-2">
@@ -87,7 +87,7 @@ function Jobs({ data, names, company, setCompany }: {
   const linksOnly = data.boards
     .filter(b => b.careers_url && !data.jobs.some(j => j.company === b.company))
     .sort((a, b) => (names.get(a.company) ?? a.company).localeCompare(names.get(b.company) ?? b.company))
-  const selectClass = 'bg-gray-100 border border-gray-300 rounded-lg px-3 py-1.5 text-sm text-gray-900 focus:outline-none focus:border-teal-500'
+  const selectClass = 'bg-gray-100 border border-gray-300 rounded-lg px-3 py-1.5 text-sm text-gray-900 focus:outline-none focus:border-brand-500'
 
   return (
     <div className="space-y-4">
@@ -103,17 +103,17 @@ function Jobs({ data, names, company, setCompany }: {
               {withJobs.map(s => <option key={s} value={s}>{names.get(s) ?? s}</option>)}
             </select>
             <label className="flex items-center gap-1.5 text-sm text-gray-600 px-2 cursor-pointer select-none">
-              <input type="checkbox" checked={remote} onChange={e => setRemote(e.target.checked)} className="accent-teal-600" /> Remote
+              <input type="checkbox" checked={remote} onChange={e => setRemote(e.target.checked)} className="accent-brand-600" /> Remote
             </label>
             <span className="text-xs text-gray-400 ml-auto">{shown.length} of {data.jobs.length} roles</span>
           </div>
-          <div className="bg-white border border-gray-200 rounded-xl divide-y divide-gray-100">
+          <div className="bg-surface border border-gray-200 rounded-xl divide-y divide-gray-100">
             {shown.slice(0, limit).map(j => (
               <div key={j.id} className="p-3 sm:flex gap-4 items-start">
                 <div className="min-w-0 flex-1">
-                  <a href={j.url} target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-gray-900 hover:text-teal-700">{j.title}</a>
+                  <a href={j.url} target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-gray-900 hover:text-brand-700">{j.title}</a>
                   <div className="text-xs text-gray-500">
-                    <Link to={`/companies/${j.company}`} className="hover:text-teal-700">{names.get(j.company) ?? j.company}</Link>
+                    <Link to={`/companies/${j.company}`} className="hover:text-brand-700">{names.get(j.company) ?? j.company}</Link>
                     {j.location && ` · ${j.location}`}{j.department && ` · ${j.department}`}
                   </div>
                 </div>
@@ -123,11 +123,11 @@ function Jobs({ data, names, company, setCompany }: {
             {shown.length === 0 && <p className="p-6 text-center text-sm text-gray-500">No roles match these filters.</p>}
           </div>
           {shown.length > limit && (
-            <button onClick={() => setLimit(l => l + 30)} className="text-sm text-teal-700 hover:text-teal-800">Show more ({shown.length - limit} left)</button>
+            <button onClick={() => setLimit(l => l + 30)} className="text-sm text-brand-700 hover:text-brand-800">Show more ({shown.length - limit} left)</button>
           )}
         </>
       ) : (
-        <p className="text-sm text-gray-500 bg-white border border-gray-200 rounded-xl p-6 text-center">
+        <p className="text-sm text-gray-500 bg-surface border border-gray-200 rounded-xl p-6 text-center">
           Open roles appear after the first daily data refresh, which reads companies' public job boards. Until then, use the careers pages below.
         </p>
       )}
@@ -136,7 +136,7 @@ function Jobs({ data, names, company, setCompany }: {
           <h3 className="text-xs font-semibold text-gray-500 uppercase tracking-wider">Other companies: careers pages and websites</h3>
           <div className="flex flex-wrap gap-1.5">
             {linksOnly.map(b => (
-              <a key={b.company} href={b.careers_url} target="_blank" rel="noopener noreferrer" className="text-xs px-2.5 py-1 rounded-full bg-white border border-gray-200 text-gray-700 hover:border-teal-300 hover:text-teal-700 inline-flex items-center gap-1">
+              <a key={b.company} href={b.careers_url} target="_blank" rel="noopener noreferrer" className="text-xs px-2.5 py-1 rounded-full bg-surface border border-gray-200 text-gray-700 hover:border-brand-300 hover:text-brand-700 inline-flex items-center gap-1">
                 {names.get(b.company) ?? b.company} <ExternalLink className="w-3 h-3" />
               </a>
             ))}
@@ -169,12 +169,12 @@ export default function EventsJobs() {
         <p className="text-gray-500 text-sm max-w-2xl">Upcoming quantum conferences and industry events, and open roles at quantum companies.</p>
       </div>
       <section className="space-y-3">
-        <h2 className="flex items-center gap-2 text-base font-semibold text-gray-900"><CalendarDays className="w-4 h-4 text-teal-600" /> Upcoming events</h2>
+        <h2 className="flex items-center gap-2 text-base font-semibold text-gray-900"><CalendarDays className="w-4 h-4 text-brand-600" /> Upcoming events</h2>
         <Events events={events} />
       </section>
       <section className="space-y-3" id="jobs">
         <div>
-          <h2 className="flex items-center gap-2 text-base font-semibold text-gray-900"><Briefcase className="w-4 h-4 text-teal-600" /> Open roles</h2>
+          <h2 className="flex items-center gap-2 text-base font-semibold text-gray-900"><Briefcase className="w-4 h-4 text-brand-600" /> Open roles</h2>
           <p className="text-xs text-gray-500 mt-0.5">Read daily from companies' public job boards (Greenhouse, Lever and Ashby).</p>
         </div>
         <Jobs data={jobs} names={names} company={company} setCompany={setCompany} />

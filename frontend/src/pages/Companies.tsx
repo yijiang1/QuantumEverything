@@ -31,7 +31,7 @@ export default function Companies() {
   const loading = !data && !error
 
   const selectClass =
-    'bg-gray-100 border border-gray-300 rounded-lg px-3 py-2 text-sm text-gray-900 focus:outline-none focus:border-teal-500'
+    'bg-gray-100 border border-gray-300 rounded-lg px-3 py-2 text-sm text-gray-900 focus:outline-none focus:border-brand-500'
 
   return (
     <div className="space-y-5">
@@ -50,7 +50,7 @@ export default function Companies() {
             value={search}
             onChange={e => setSearch(e.target.value)}
             placeholder="Search name, country or description"
-            className="w-full bg-gray-100 border border-gray-300 rounded-lg pl-9 pr-3 py-2 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:border-teal-500"
+            className="w-full bg-gray-100 border border-gray-300 rounded-lg pl-9 pr-3 py-2 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:border-brand-500"
           />
         </div>
         <select id="company-category" value={category} onChange={e => setCategory(e.target.value)} className={selectClass}>
@@ -71,7 +71,7 @@ export default function Companies() {
             type="checkbox"
             checked={publicOnly}
             onChange={e => setPublicOnly(e.target.checked)}
-            className="accent-teal-600"
+            className="accent-brand-600"
           />
           Publicly traded
         </label>
@@ -92,11 +92,11 @@ export default function Companies() {
             <Link
               key={c.slug}
               to={`/companies/${c.slug}`}
-              className="bg-white border border-gray-200 rounded-xl p-4 hover:border-teal-300 transition-colors group flex flex-col gap-2"
+              className="bg-surface border border-gray-200 rounded-xl p-4 hover:border-brand-300 transition-colors group flex flex-col gap-2"
             >
               <div className="flex items-start justify-between gap-2">
                 <div className="min-w-0">
-                  <h3 className="font-medium text-gray-900 group-hover:text-teal-700 transition-colors leading-snug">
+                  <h3 className="font-medium text-gray-900 group-hover:text-brand-700 transition-colors leading-snug">
                     {c.name}
                   </h3>
                   <p className="text-xs text-gray-400">

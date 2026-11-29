@@ -27,7 +27,7 @@ export const CATEGORY_LABELS: Record<string, string> = {
 export const CATEGORY_STYLES: Record<string, string> = {
   hardware:            'bg-indigo-50 text-indigo-700 border-indigo-200',
   big_tech:            'bg-blue-50 text-blue-700 border-blue-200',
-  software:            'bg-teal-50 text-teal-700 border-teal-200',
+  software:            'bg-brand-50 text-brand-700 border-brand-200',
   enabling:            'bg-amber-50 text-amber-700 border-amber-200',
   networking_security: 'bg-emerald-50 text-emerald-700 border-emerald-200',
   sensing:             'bg-rose-50 text-rose-700 border-rose-200',
