@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-28T18:42:06+00:00",
+ "generated_at": "2026-11-29T19:01:06+00:00",
  "counts": {
-  "papers": 299,
+  "papers": 307,
   "papers_scored": 0,
-  "news": 53,
+  "news": 64,
   "companies": 68,
   "public_companies": 18,
   "policy_programs": 21,
@@ -18,8 +18,8 @@
   "jobs": 631
  },
  "last_run": {
-  "arxiv_new": 101,
-  "openalex_new": 108,
+  "arxiv_new": 0,
+  "openalex_new": 8,
   "papers_hidden": {
    "off_topic": 0,
    "future_date": 0

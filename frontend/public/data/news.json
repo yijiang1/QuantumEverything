@@ -1,5 +1,105 @@
 [
  {
+  "title": "USTC Demonstrates 123-Qubit Ultracold-Atom Optical Lattice Processor Using Spin-Selective Orbit Qubits",
+  "summary": "Researchers at the University of Science and Technology of China (USTC) have developed a 123-qubit ultracold-atom optical lattice processor. This processor utilizes rubidium-87 atoms and encodes qubits in their spatial positions, rather than their internal spin states. The system demonstrates high-fidelity single- and two-qubit operations, and has been used to generate 1D and 2D cluster states for quantum computation.\nThe post USTC Demonstrates 123-Qubit Ultracold-Atom Optical Lattice Processor ",
+  "link": "https://quantumcomputingreport.com/ustc-demonstrates-123-qubit-ultracold-atom-optical-lattice-processor-using-spin-selective-orbit-qubits/",
+  "published": "Sun, 29 Nov 2026 04:05:24 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1795978852.689634,
+  "id": "f2486b5c4a9e"
+ },
+ {
+  "title": "University of Bristol Proposes Ancilla-Assisted Dispersive Readout to Cut Transmon Measurement Times by 40%",
+  "summary": "Researchers at the University of Bristol have developed a new method for measuring superconducting transmon qubits faster. Their \"ancilla-assisted dispersive readout\" uses a second transmon qubit coupled to the same resonator, effectively doubling the signal and reducing measurement time by 40% compared to standard methods. This approach helps overcome limitations in quantum error correction by preventing measurement-induced errors without requiring additional hardware.\nThe post University of Br",
+  "link": "https://quantumcomputingreport.com/university-of-bristol-proposes-ancilla-assisted-dispersive-readout-to-cut-transmon-measurement-times-by-40/",
+  "published": "Sun, 29 Nov 2026 03:57:04 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1795978852.689634,
+  "id": "ec6bb9cc7848"
+ },
+ {
+  "title": "IIT Jodhpur Researcher Introduces Physics-Based Zero-Day Attack Monitor for Quantum Key Distribution",
+  "summary": "IIT Jodhpur researcher developed Q-TRACE, a physics-based monitoring framework, to detect known and zero-day attacks on quantum key distribution (QKD) links. It outperforms existing methods by analyzing receiver telemetry against expected optical link behavior, even identifying attacks missed by supervised classifiers. The system was validated on simulated links and IBM's Heron processor, demonstrating its effectiveness in real-world scenarios.\nThe post IIT Jodhpur Researcher Introduces Physics-",
+  "link": "https://quantumcomputingreport.com/iit-jodhpur-researcher-introduces-physics-based-zero-day-attack-monitor-for-quantum-key-distribution/",
+  "published": "Sun, 29 Nov 2026 03:39:13 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1795978852.689634,
+  "id": "b32089f4737e"
+ },
+ {
+  "title": "Fraunhofer IKS and Munich Researchers Quantify End-to-End Crossover Limits for Quantum-Enhanced Neural Network Training",
+  "summary": "New research quantifies the viability of quantum-enhanced neural network training, finding that while isolated quantum solvers show promise, practical applications are hindered by the overhead of state preparation, readout, and classical gradient preprocessing. The study concludes that significant advancements in these areas are needed for quantum machine learning to become practical.\nThe post Fraunhofer IKS and Munich Researchers Quantify End-to-End Crossover Limits for Quantum-Enhanced Neural ",
+  "link": "https://quantumcomputingreport.com/fraunhofer-iks-and-munich-researchers-quantify-end-to-end-crossover-limits-for-quantum-enhanced-neural-network-training/",
+  "published": "Sun, 29 Nov 2026 02:47:06 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1795978852.689634,
+  "id": "40e6d33a032b"
+ },
+ {
+  "title": "University of Waterloo Delivers Quantum Photon Sources to Canadian Space Agency for QEYSSat Mission",
+  "summary": "The Institute for Quantum Computing (IQC) at the University of Waterloo has provided the Canadian Space Agency (CSA) with two quantum light sources for the QEYSSat mission. These sources, a Weak Coherent Pulse Source and an Entangled Photon Source, will transmit encrypted optical signals from Earth to the satellite. The mission, set to launch no earlier than 2027, aims to test quantum-secured key distribution over long distances, exceeding the limitations of terrestrial fiber optics.\nThe post Un",
+  "link": "https://quantumcomputingreport.com/university-of-waterloo-delivers-quantum-photon-sources-to-canadian-space-agency-for-qeyssat-mission/",
+  "published": "Sun, 29 Nov 2026 02:41:38 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1795978852.689634,
+  "id": "e7ba9da258d0"
+ },
+ {
+  "title": "U.S. Naval Research Laboratory and BlueQubit Demonstrate Multigrid Carleman Linearization Workflow for Nonlinear Fluid Dynamics on IBM Hardware",
+  "summary": "Researchers from the U.S. Naval Research Laboratory and BlueQubit successfully developed and benchmarked a variational quantum workflow to solve the nonlinear one-dimensional Burgers' equation. Their method utilizes Carleman linearization, achieving polylogarithmic circuit-depth scaling on IBM quantum processors. This advancement mitigates barren plateaus and data-loading bottlenecks, offering a promising approach for quantum computational fluid dynamics.\nThe post U.S. Naval Research Laboratory ",
+  "link": "https://quantumcomputingreport.com/u-s-naval-research-laboratory-and-bluequbit-demonstrate-multigrid-carleman-linearization-workflow-for-nonlinear-fluid-dynamics-on-ibm-hardware/",
+  "published": "Sun, 29 Nov 2026 02:31:29 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1795978852.689634,
+  "id": "ae7eeca3c306"
+ },
+ {
+  "title": "Qedma, IBM, RIKEN, and BlueQubit Resolve Prethermal Floquet Dynamics on 74 Qubits Beyond Classical Convergence Limits",
+  "summary": "Researchers from Qedma, IBM, RIKEN, and BlueQubit successfully observed long-lived magnetization oscillations in a 74-qubit quantum system, surpassing classical simulation limits. They used error-mitigation techniques on IBM and Quantinuum quantum processors to study Floquet dynamics, demonstrating the persistence of these oscillations in larger systems. This work highlights the growing capability of quantum computers to explore complex non-equilibrium physics beyond current classical computatio",
+  "link": "https://quantumcomputingreport.com/qedma-ibm-riken-and-bluequbit-resolve-prethermal-floquet-dynamics-on-74-qubits-beyond-classical-convergence-limits/",
+  "published": "Sun, 29 Nov 2026 02:21:34 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1795978852.689634,
+  "id": "963de8eff605"
+ },
+ {
+  "title": "Duke, Virginia Tech, IonQ, BlueQubit, and Caltech Probe Holographic Backreaction and Wormhole Signatures on Trapped-Ion Hardware",
+  "summary": "Researchers from multiple institutions, including Duke and Caltech, utilized IonQ's trapped-ion quantum processor to experimentally realize holographic quantum error-correcting codes. They observed entropy signatures analogous to gravitational backreaction and wormhole connectivity, providing an experimental testbed for emergent spacetime models. This work demonstrates the potential of programmable quantum hardware in exploring the AdS/CFT correspondence.\nThe post Duke, Virginia Tech, IonQ, Blue",
+  "link": "https://quantumcomputingreport.com/duke-virginia-tech-ionq-bluequbit-and-caltech-probe-holographic-backreaction-and-wormhole-signatures-on-trapped-ion-hardware/",
+  "published": "Sun, 29 Nov 2026 02:07:46 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1795978852.689634,
+  "id": "de49f7c3e7ec"
+ },
+ {
+  "title": "BlueQubit Selects Eight Research Teams for $150,000 Quantum Flywheel Grant Program",
+  "summary": "BlueQubit has awarded $150,000 in Quantum Flywheel compute grants to eight international research teams, supported by IBM, AWS, and NVIDIA. Over 160 proposals were submitted from 29 countries. The grants, ranging from $10,000 to $40,000 in AI tokens and cloud compute credits, will fund research in AI for quantum advantage, AI-driven quantum error correction, and adversarial classical simulation.\nThe post BlueQubit Selects Eight Research Teams for $150,000 Quantum Flywheel Grant Program appeared ",
+  "link": "https://quantumcomputingreport.com/bluequbit-selects-eight-research-teams-for-150000-quantum-flywheel-grant-program/",
+  "published": "Sun, 29 Nov 2026 01:54:04 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1795978852.689634,
+  "id": "bd68133b6114"
+ },
+ {
+  "title": "The Investor’s Guide to Quantum Computing, Part 1",
+  "summary": "Explains fundamentals, modalities, architectures, and the vendor ecosystem.\nThe post The Investor’s Guide to Quantum Computing, Part 1 appeared first on Quantum Computing Report.",
+  "link": "https://quantumcomputingreport.com/the-investors-guide-to-quantum-computing-part-1/",
+  "published": "Sat, 28 Nov 2026 23:32:54 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1795978852.689634,
+  "id": "67f0d3a5377d"
+ },
+ {
   "title": "BlueQubit Releases AI-Engineered State-Vector Simulator Outperforming NVIDIA cuStateVec Benchmarks",
   "summary": "BlueQubit has developed bluesv, an AI-engineered quantum state-vector simulator that outperforms NVIDIA’s cuStateVec and Google's qsim in benchmark tests. It offers direct API compatibility with major quantum programming frameworks and will be released as open-source software, representing a significant advancement in quantum simulation technology.\nThe post BlueQubit Releases AI-Engineered State-Vector Simulator Outperforming NVIDIA cuStateVec Benchmarks appeared first on Quantum Computing Repor",
   "link": "https://quantumcomputingreport.com/bluequbit-releases-ai-engineered-state-vector-simulator-outperforming-nvidia-custatevec-benchmarks/",
@@ -116,7 +216,7 @@
   "published": "Fri, 27 Nov 2026 16:07:06 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "d1ea87a6fbcf"
  },
  {
@@ -126,7 +226,7 @@
   "published": "Fri, 27 Nov 2026 15:13:24 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "3f4c521dd034"
  },
  {
@@ -136,7 +236,7 @@
   "published": "Fri, 27 Nov 2026 13:27:38 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "9ec2e2bd0574"
  },
  {
@@ -156,7 +256,7 @@
   "published": "Fri, 27 Nov 2026 11:04:00 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "d051bf292b18"
  },
  {
@@ -176,7 +276,7 @@
   "published": "Fri, 27 Nov 2026 10:51:41 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "719cb35376be"
  },
  {
@@ -196,7 +296,7 @@
   "published": "Fri, 27 Nov 2026 09:12:21 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "3afbbe10ddee"
  },
  {
@@ -206,7 +306,7 @@
   "published": "Thu, 26 Nov 2026 14:30:00 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "505c7669b29d"
  },
  {
@@ -216,7 +316,7 @@
   "published": "Thu, 26 Nov 2026 12:32:21 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "5f8d539e065a"
  },
  {
@@ -226,8 +326,18 @@
   "published": "Thu, 26 Nov 2026 09:40:04 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "79e68f78d850"
+ },
+ {
+  "title": "Global Investors to Explore Australia’s Quantum Industry at 2027 Conference",
+  "summary": "Insider Brief PRESS RELEASE &#8212; The foundation behind Ozempic and an early Canva backer are expected to join a growing lineup of international investment heavyweights heading to Sydney to scout Australia’s quantum industry for investment opportunities. Denmark’s Novo Nordisk Foundation is expected to join Bill Tai’s US-based ACTAI Ventures, Singapore’s Serendipity Capital, Silicon Valley’s Playground [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/11/26/global-investors-explore-australia-quantum-industry-2027-conference/",
+  "published": "Thu, 26 Nov 2026 09:21:40 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1795978852.689634,
+  "id": "507fbe9f90ac"
  },
  {
   "title": "Riverlane and Nature Research Intelligence Release 2026 Quantum Error Correction Report Highlighting Shift to Full-Stack Engineering",
@@ -306,7 +416,7 @@
   "published": "Mon, 23 Nov 2026 23:46:12 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "3ab016542103"
  },
  {
@@ -316,7 +426,7 @@
   "published": "Mon, 16 Nov 2026 19:20:40 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "d2727c0a8b0e"
  },
  {
@@ -326,7 +436,7 @@
   "published": "Fri, 13 Nov 2026 00:26:41 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "91ae39dd3186"
  },
  {
@@ -336,7 +446,7 @@
   "published": "Wed, 11 Nov 2026 21:35:20 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "e15cdaf63282"
  },
  {
@@ -346,7 +456,7 @@
   "published": "Wed, 04 Nov 2026 22:47:09 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "f8800e3ec056"
  },
  {
@@ -356,7 +466,7 @@
   "published": "Sun, 25 Oct 2026 21:42:48 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "7536d8cf95ef"
  },
  {
@@ -366,7 +476,7 @@
   "published": "Fri, 23 Oct 2026 06:22:55 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "31295dfc3e91"
  },
  {
@@ -376,7 +486,7 @@
   "published": "Mon, 19 Oct 2026 23:02:41 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "d14f6681eb78"
  },
  {
@@ -386,7 +496,7 @@
   "published": "Tue, 13 Oct 2026 05:47:22 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "361040e238ee"
  },
  {
@@ -396,7 +506,7 @@
   "published": "Thu, 01 Oct 2026 09:17:13 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "3eb370930bab"
  },
  {
@@ -406,7 +516,7 @@
   "published": "Wed, 30 Sep 2026 23:06:56 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "e34e7c1a31b9"
  },
  {
@@ -416,7 +526,7 @@
   "published": "Tue, 29 Sep 2026 08:02:30 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "47977778ffec"
  },
  {
@@ -426,7 +536,7 @@
   "published": "Fri, 25 Sep 2026 08:45:04 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "f962959d5eb5"
  },
  {
@@ -436,7 +546,7 @@
   "published": "Tue, 22 Sep 2026 09:17:20 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "80705d52b7c3"
  },
  {
@@ -446,7 +556,7 @@
   "published": "Sun, 13 Sep 2026 08:03:59 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "17f4dd984af4"
  },
  {
@@ -456,7 +566,7 @@
   "published": "Sun, 13 Sep 2026 07:22:01 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "72276549d61f"
  },
  {
@@ -466,7 +576,7 @@
   "published": "Sat, 12 Sep 2026 10:08:20 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "f6bdbbab27b9"
  },
  {
@@ -476,7 +586,7 @@
   "published": "Fri, 11 Sep 2026 07:52:30 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "0bce200f926e"
  },
  {
@@ -486,7 +596,7 @@
   "published": "Mon, 31 Aug 2026 09:08:37 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "2ad8efced1fd"
  },
  {
@@ -496,7 +606,7 @@
   "published": "Sun, 30 Aug 2026 10:08:13 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "17fd5267bb9e"
  },
  {
@@ -506,7 +616,7 @@
   "published": "Fri, 14 Aug 2026 08:56:01 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "ca4b56a52530"
  },
  {
@@ -516,7 +626,7 @@
   "published": "Mon, 20 Jul 2026 03:40:09 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "6369bd536783"
  },
  {
@@ -526,7 +636,7 @@
   "published": "Thu, 02 Jul 2026 02:48:14 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1795978852.689634,
   "id": "65363ffd6263"
  }
 ]
