@@ -19,7 +19,6 @@ export default function PriceChart({ symbol, name }: { symbol: string; name: str
 
     const widget = document.createElement('div')
     widget.className = 'tradingview-widget-container__widget'
-    widget.style.height = 'calc(100% - 32px)'
 
     const credit = document.createElement('div')
     credit.className = 'tradingview-widget-copyright'
@@ -49,9 +48,11 @@ export default function PriceChart({ symbol, name }: { symbol: string; name: str
       locale: 'en',
       colorTheme: theme,
       isTransparent: true,
-      autosize: true,
+      // A fixed height: with autosize the widget measured the box before it had a
+      // height and drew the price line flat, with no room for the chart.
+      autosize: false,
       width: '100%',
-      height: '100%',
+      height: 380,
       showVolume: false,
       hideDateRanges: false,
       scalePosition: 'right',
@@ -70,7 +71,7 @@ export default function PriceChart({ symbol, name }: { symbol: string; name: str
 
   return (
     <div className="space-y-1">
-      <div ref={box} className="tradingview-widget-container h-80 sm:h-96" />
+      <div ref={box} className="tradingview-widget-container min-h-[412px]" />
       {failed && (
         <p className="text-xs text-gray-500">The chart couldn't load here. The live quote link above still works.</p>
       )}
