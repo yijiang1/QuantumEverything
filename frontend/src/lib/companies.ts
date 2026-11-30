@@ -51,6 +51,16 @@ export const PURE_PLAY_CATEGORIES = new Set(['hardware', 'software', 'networking
 // Yahoo Finance symbols differ from the plain ticker on non-US exchanges.
 const YAHOO_SUFFIX: Record<string, string> = { LSE: '.L', TSX: '.TO', XETRA: '.DE', EPA: '.PA', ASX: '.AX' }
 
+// Exchanges TradingView's free widgets carry (delayed). LSE and other markets aren't
+// offered for embedding, so those companies keep only their quote link.
+const CHART_EXCHANGES = new Set(['NASDAQ', 'NYSE'])
+
+/** TradingView symbol for a price-history chart, or null when the widget can't show one. */
+export function chartSymbol(ticker: string, exchange = ''): string | null {
+  if (!ticker || !CHART_EXCHANGES.has(exchange)) return null
+  return `${exchange}:${ticker.toUpperCase()}`
+}
+
 /** Live quote page for a listed company. The site links out rather than hosting prices. */
 export function quoteUrl(ticker: string, exchange = ''): string {
   return `https://finance.yahoo.com/quote/${encodeURIComponent(ticker.toUpperCase() + (YAHOO_SUFFIX[exchange] ?? ''))}`

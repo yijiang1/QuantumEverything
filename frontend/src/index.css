@@ -393,3 +393,8 @@ body { overflow-wrap: break-word; }
 .prose code { @apply bg-gray-100 text-brand-700 px-1 py-0.5 rounded text-sm; }
 .prose a { @apply text-brand-600 hover:text-brand-700 underline; }
 .prose blockquote { @apply border-l-2 border-brand-400 pl-4 text-gray-500 italic; }
+
+/* TradingView's credit line under each price chart, kept as the widget designs it. */
+.tradingview-widget-copyright { @apply text-xs text-gray-500 pt-2 leading-4; }
+.tradingview-widget-copyright .blue-text { @apply text-brand-700; }
+.tradingview-widget-copyright a:hover .blue-text { @apply text-brand-800; }
