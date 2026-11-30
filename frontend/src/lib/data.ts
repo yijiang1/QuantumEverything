@@ -330,3 +330,32 @@ export function formatDate(s: string) {
     ? s.slice(0, 16)
     : d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
 }
+
+export type AppHorizon = 'today' | 'soon' | 'hard'
+/** today: advantage (beat classical, peer reviewed) / pilot (named company, real hardware, no proven edge) / claimed (announced, unconfirmed or overturned); soon: forecast; hard: estimate */
+export type AppStage = 'advantage' | 'pilot' | 'claimed' | 'forecast' | 'estimate'
+
+export interface Application {
+  id: string
+  horizon: AppHorizon
+  stage: AppStage
+  title: string
+  field: string
+  who: string
+  companies: string[]
+  date: string            // YYYY or YYYY-MM
+  shown: string           // what was actually shown (today) or what is expected (soon) or the problem (hard)
+  waiting_on: string      // soon / hard: what it depends on
+  resources: string       // hard: the estimate, as the paper states it
+  forecast_by: string     // soon: whose forecast
+  challenged: boolean
+  challenge: string
+  challenge_url: string
+  challenge_source: string
+  source_url: string
+  source_name: string
+  extra_url: string        // a second source, e.g. the company announcement beside the paper
+  extra_source: string
+  confirmed: boolean
+  note: string
+}

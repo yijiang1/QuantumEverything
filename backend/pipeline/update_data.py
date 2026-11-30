@@ -20,6 +20,7 @@ company matching, then writes JSON back for the site:
     events.json     upcoming conferences (curated)
     learn.json      free courses, lectures and tutorials (curated)
     trends.json     historical series for the Trends page (curated)
+    applications.json  real uses, forecasts and resource estimates (curated)
     jobs.json       open roles from public job-board APIs (see jobs.py)
     meta.json       when the data was built and what each source returned
 
@@ -276,6 +277,7 @@ async def main(offline: bool) -> None:
     events = curated.export_events()
     learn = curated.export_learn()
     trends = curated.export_trends()
+    applications = curated.export_applications(companies)
     job_data, status["jobs"] = jobs.refresh(companies, _read("jobs.json", {}), offline)
 
     visible = [p for p in papers if p["status"] != "skipped"]
@@ -296,6 +298,7 @@ async def main(offline: bool) -> None:
             "events": len(events),
             "learn": len(learn),
             "trend_points": len(trends),
+            "applications": len(applications),
             "jobs": len(job_data["jobs"]),
         },
         "last_run": status,
@@ -311,6 +314,7 @@ async def main(offline: bool) -> None:
     _write("events.json", events)
     _write("learn.json", learn)
     _write("trends.json", trends)
+    _write("applications.json", applications)
     _write("jobs.json", job_data)
     _write("meta.json", meta)
     print(json.dumps(meta, indent=1))

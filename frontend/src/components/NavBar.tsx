@@ -3,7 +3,7 @@ import { createPortal } from 'react-dom'
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom'
 import {
   Banknote, BookOpen, Building2, CalendarDays, ChevronDown, Cpu, FileText, GraduationCap, Landmark,
-  LayoutGrid, LineChart, MapPin, Menu, Moon, Newspaper, Search, Sparkles, Sun, TrendingUp, X,
+  LayoutGrid, LineChart, MapPin, Menu, Moon, Newspaper, Rocket, Search, Sparkles, Sun, TrendingUp, X,
 } from 'lucide-react'
 import { loadData, type CompanyRecord } from '../lib/data'
 import { useTheme } from '../lib/theme'
@@ -30,6 +30,7 @@ export const GROUPS: Group[] = [
     pages: [
       { to: '/papers', label: 'Papers', icon: FileText, blurb: 'New papers from arXiv and OpenAlex' },
       { to: '/hardware', label: 'Hardware', icon: Cpu, blurb: 'Machines, fidelities and roadmaps' },
+      { to: '/applications', label: 'Applications', icon: Rocket, blurb: 'What quantum can do now, soon and later' },
       { to: '/trends', label: 'Trends', icon: TrendingUp, blurb: 'The field’s history in charts' },
       { to: '/analyses', label: 'Analyses', icon: Sparkles, blurb: 'Saved opportunity reports' },
     ],
