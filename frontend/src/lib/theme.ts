@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState, useSyncExternalStore } from 'react'
 
-// The dark "quantum" theme is the default. index.html applies the stored choice
+// The warm light theme is the default; dark is the option. index.html applies the stored choice
 // before the first paint so the page never flashes the other theme. The class
 // on <html> is the single source of truth, so every toggle stays in step.
 export type Theme = 'dark' | 'light'
@@ -23,7 +23,7 @@ function subscribe(l: () => void) {
 }
 
 export function useTheme() {
-  const theme = useSyncExternalStore(subscribe, current, () => 'dark' as Theme)
+  const theme = useSyncExternalStore(subscribe, current, () => 'light' as Theme)
   const toggle = useCallback(() => setTheme(current() === 'dark' ? 'light' : 'dark'), [])
   return [theme, toggle] as const
 }

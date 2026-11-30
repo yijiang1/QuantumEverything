@@ -1,15 +1,15 @@
 <!doctype html>
-<html lang="en" class="dark">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Quantum Everything</title>
-    <meta name="theme-color" content="#060918" />
+    <meta name="theme-color" content="#f8f3ea" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%2322d3ee'/%3E%3Cstop offset='1' stop-color='%23a78bfa'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='16' cy='16' r='13' fill='%23060918' stroke='url%28%23g%29' stroke-width='2'/%3E%3Cellipse cx='16' cy='16' rx='13' ry='4.2' fill='none' stroke='url%28%23g%29' stroke-width='1.3' opacity='.7'/%3E%3Cline x1='16' y1='16' x2='23.5' y2='7.5' stroke='url%28%23g%29' stroke-width='2.2' stroke-linecap='round'/%3E%3Ccircle cx='23.5' cy='7.5' r='2.6' fill='%23a78bfa'/%3E%3C/svg%3E" />
     <script>
-      // Apply the saved theme before the first paint (dark is the default).
-      try { if (localStorage.getItem('qe-theme') === 'light') document.documentElement.classList.remove('dark') }
-      catch (e) { /* storage blocked: stay dark */ }
+      // Apply the saved theme before the first paint (light is the default).
+      try { if (localStorage.getItem('qe-theme') === 'dark') document.documentElement.classList.add('dark') }
+      catch (e) { /* storage blocked: stay light */ }
     </script>
   </head>
   <body>

@@ -57,7 +57,7 @@ The site doesn't host share prices. Yahoo Finance refuses requests from GitHub's
 
 ### Look and theme
 
-The site opens in a dark "quantum" theme (deep navy, cyan and violet), with a light theme one tap away in the header; the choice is remembered in the browser. Every color class reads from CSS variables in `frontend/src/index.css`, wired up in `frontend/tailwind.config.js`, so both themes share the same markup. The logo and the home page's animated Bloch sphere (one qubit's state drawn as an arrow on a sphere) are in `frontend/src/components/Quantum.tsx`; the sphere holds still when the system asks for reduced motion.
+The site opens in a warm light theme (cream background, cyan and violet accents), with a dark "quantum" theme one tap away in the header; the choice is remembered in the browser. Every color class reads from CSS variables in `frontend/src/index.css`, wired up in `frontend/tailwind.config.js`, so both themes share the same markup. The logo and the home page's animated Bloch sphere (one qubit's state drawn as an arrow on a sphere) are in `frontend/src/components/Quantum.tsx`; the sphere holds still when the system asks for reduced motion.
 
 ## Setting up GitHub Pages
 

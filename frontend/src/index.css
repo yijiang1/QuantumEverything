@@ -4,22 +4,22 @@
 
 /* ── Theme ─────────────────────────────────────────────────────────────────
    Every color class reads from these variables (see tailwind.config.js).
-   The dark "quantum" theme is the default; the toggle in the header switches
-   to light and remembers the choice. Generated from Tailwind's palettes: in
+   The warm light theme is the default; the toggle in the header switches to
+   the dark "quantum" theme and remembers the choice. Generated from Tailwind's palettes: in
    dark mode each hue's pale tints become deep tints over the card surface and
    its dark text shades become light ones. */
 :root {
-  --gray-50: 248 250 252;
-  --gray-100: 241 245 249;
-  --gray-200: 226 232 240;
-  --gray-300: 203 213 225;
-  --gray-400: 148 163 184;
-  --gray-500: 100 116 139;
-  --gray-600: 71 85 105;
-  --gray-700: 51 65 85;
-  --gray-800: 30 41 59;
-  --gray-900: 15 23 42;
-  --gray-950: 2 6 23;
+  --gray-50: 251 248 242;
+  --gray-100: 244 239 230;
+  --gray-200: 232 225 213;
+  --gray-300: 216 207 193;
+  --gray-400: 168 162 158;
+  --gray-500: 111 104 99;
+  --gray-600: 87 83 78;
+  --gray-700: 68 64 60;
+  --gray-800: 41 37 36;
+  --gray-900: 28 25 23;
+  --gray-950: 12 10 9;
   --brand-50: 236 254 255;
   --brand-100: 207 250 254;
   --brand-200: 165 243 252;
@@ -152,8 +152,8 @@
   --green-800: 22 101 52;
   --green-900: 20 83 45;
   --green-950: 5 46 22;
-  --page: 245 247 252;
-  --surface: 255 255 255;
+  --page: 248 243 234;
+  --surface: 255 253 248;
   --brand-solid: 14 116 144;
   --brand-solid-hover: 21 94 117;
   --on-brand: 255 255 255;
@@ -318,7 +318,7 @@ html.dark {
   color-scheme: light;
   --series-1: #257de0; --series-2: #f47230; --series-3: #00b894; --series-4: #f2a600;
   --series-5: #ee7fac; --series-6: #008a17; --series-7: #6a4ce2; --series-8: #ec4647;
-  --chart-grid: #e7e7e7; --chart-axis: #c2c2c2; --chart-tick: #666666; --chart-bar: #0e7490;
+  --chart-grid: #ebe4d8; --chart-axis: #cfc5b5; --chart-tick: #666666; --chart-bar: #0e7490;
 }
 html.dark {
   color-scheme: dark;
@@ -342,9 +342,10 @@ body { background: rgb(var(--page)); }
 }
 html:not(.dark) .quantum-backdrop {
   background:
-    radial-gradient(60rem 40rem at 8% -10%, rgb(34 211 238 / 0.10), transparent 60%),
-    radial-gradient(50rem 36rem at 100% 0%, rgb(139 92 246 / 0.08), transparent 60%),
-    radial-gradient(circle at center, rgb(var(--gray-300) / 0.6) 1px, transparent 1.5px) 0 0 / 28px 28px;
+    radial-gradient(60rem 40rem at 8% -10%, rgb(34 211 238 / 0.09), transparent 60%),
+    radial-gradient(50rem 36rem at 100% 0%, rgb(167 139 250 / 0.10), transparent 60%),
+    radial-gradient(40rem 30rem at 55% 10%, rgb(251 191 36 / 0.07), transparent 65%),
+    radial-gradient(circle at center, rgb(var(--gray-300) / 0.75) 1px, transparent 1.5px) 0 0 / 28px 28px;
 }
 
 /* Cards pick up a faint top highlight in the dark theme */

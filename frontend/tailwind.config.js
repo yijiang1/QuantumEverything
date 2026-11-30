@@ -1,7 +1,7 @@
 /** @type {import('tailwindcss').Config} */
 
 // Colors come from CSS variables in src/index.css, so one set of class names
-// serves both the dark "quantum" theme (default) and the light theme.
+// serves both the warm light theme (default) and the dark "quantum" theme.
 const SHADES = ['50', '100', '200', '300', '400', '500', '600', '700', '800', '900', '950']
 const scale = name => Object.fromEntries(SHADES.map(s => [s, `rgb(var(--${name}-${s}) / <alpha-value>)`]))
 const token = name => `rgb(var(--${name}) / <alpha-value>)`
