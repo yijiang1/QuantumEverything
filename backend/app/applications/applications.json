@@ -1,0 +1,522 @@
+[
+  {
+    "id": "certified-randomness",
+    "horizon": "today",
+    "stage": "advantage",
+    "title": "Certified random numbers",
+    "field": "Cryptography",
+    "who": "JPMorgan Chase, Quantinuum, Argonne, Oak Ridge, UT Austin",
+    "companies": [
+      "quantinuum"
+    ],
+    "date": "2025-03",
+    "shown": "A 56-qubit Quantinuum H2 computer generated random numbers that four classical supercomputers, including Frontier, then certified as fresh. JPMorgan says at least 71,313 bits of entropy are secure against an adversary at least four times more powerful than today's largest supercomputer.",
+    "note": "A narrow task: the output is small, and certifying it took four supercomputers.",
+    "source_url": "https://www.nature.com/articles/s41586-025-08737-1",
+    "source_name": "Nature paper",
+    "extra_url": "https://www.jpmorganchase.com/about/technology/news/certified-randomness",
+    "extra_source": "JPMorgan Chase announcement",
+    "confirmed": true
+  },
+  {
+    "id": "quantum-echoes",
+    "horizon": "today",
+    "stage": "advantage",
+    "title": "Quantum Echoes (out-of-time-order correlators)",
+    "field": "Physics",
+    "who": "Google Quantum AI",
+    "companies": [
+      "google-quantum-ai"
+    ],
+    "date": "2025-10",
+    "shown": "Google's Willow chip measured a quantum interference signal in about 2 hours that Google estimates would take the Frontier supercomputer about 13,000 times longer. Google calls it a verifiable advantage and says it spent about 10 person-years testing classical methods against it.",
+    "note": "A companion molecule study with UC Berkeley, using NMR, is a preprint, and Google says it is not yet beyond classical.",
+    "source_url": "https://doi.org/10.1038/s41586-025-09526-6",
+    "source_name": "Nature paper",
+    "extra_url": "https://research.google/blog/a-verifiable-quantum-advantage/",
+    "extra_source": "Google Research blog",
+    "confirmed": true
+  },
+  {
+    "id": "ibm-riken-iron-sulfur",
+    "horizon": "today",
+    "stage": "pilot",
+    "title": "Iron-sulfur chemistry with a supercomputer",
+    "field": "Chemistry",
+    "who": "IBM, RIKEN",
+    "companies": [
+      "ibm-quantum"
+    ],
+    "date": "2026-02",
+    "shown": "RIKEN's IBM Heron processor worked in a closed loop with the Fugaku supercomputer to compute the electronic structure of a pair of iron-sulfur molecules. IBM calls it the largest and most accurate chemistry run on a quantum computer, comparable to some advanced classical approximations, and does not claim advantage.",
+    "source_url": "https://www.ibm.com/quantum/blog/riken-fugaku-qcsc",
+    "source_name": "IBM Quantum blog",
+    "confirmed": true
+  },
+  {
+    "id": "microsoft-quantinuum-chemistry",
+    "horizon": "today",
+    "stage": "pilot",
+    "title": "Chemistry on error-corrected qubits",
+    "field": "Chemistry",
+    "who": "Microsoft, Quantinuum",
+    "companies": [
+      "microsoft-quantum",
+      "quantinuum"
+    ],
+    "date": "2024-09",
+    "shown": "Two logical qubits on Quantinuum's H1 machine, with cloud computing and AI, estimated the ground-state energy of an iron catalyst intermediate within chemical accuracy. Microsoft says this does not demonstrate quantum advantage; the point was that error-corrected qubits beat physical ones.",
+    "source_url": "https://azure.microsoft.com/en-us/blog/quantum/2024/09/10/microsoft-and-quantinuum-create-12-logical-qubits-and-demonstrate-a-hybrid-end-to-end-chemistry-simulation",
+    "source_name": "Microsoft Azure Quantum blog",
+    "confirmed": true
+  },
+  {
+    "id": "moderna-ibm-mrna",
+    "horizon": "today",
+    "stage": "pilot",
+    "title": "mRNA folding prediction",
+    "field": "Pharma",
+    "who": "Moderna, IBM",
+    "companies": [
+      "ibm-quantum"
+    ],
+    "date": "2025-07",
+    "shown": "80 qubits of an IBM Heron chip predicted the secondary structure of a 60-nucleotide mRNA sequence, which IBM calls the longest folding pattern simulated on a quantum computer. No comparison with classical methods is given.",
+    "source_url": "https://www.ibm.com/quantum/blog/moderna-case-study",
+    "source_name": "IBM Quantum blog",
+    "confirmed": true
+  },
+  {
+    "id": "ionq-astrazeneca",
+    "horizon": "today",
+    "stage": "pilot",
+    "title": "Drug-synthesis reaction simulation",
+    "field": "Pharma",
+    "who": "IonQ, AstraZeneca, AWS, NVIDIA",
+    "companies": [
+      "ionq"
+    ],
+    "date": "2025-06",
+    "shown": "IonQ's Forte computer and NVIDIA GPUs on AWS simulated a step of a Suzuki-Miyaura reaction, used in making drugs. IonQ reports a more than 20x faster end-to-end workflow than previous implementations.",
+    "note": "That speedup is over earlier versions of the workflow, not over the best classical chemistry methods.",
+    "source_url": "https://www.nasdaq.com/press-release/ionq-speeds-quantum-accelerated-drug-development-application-astrazeneca-aws-and",
+    "source_name": "IonQ press release",
+    "confirmed": true
+  },
+  {
+    "id": "ntt-docomo-paging",
+    "horizon": "today",
+    "stage": "pilot",
+    "title": "Mobile network paging",
+    "field": "Telecom",
+    "who": "NTT Docomo, D-Wave",
+    "companies": [
+      "d-wave"
+    ],
+    "date": "2024-08",
+    "shown": "A D-Wave hybrid solver chose base-station tracking areas in three regions of Japan, cutting peak paging signals by 15%. D-Wave says a general-purpose solver took 27 hours against 40 seconds for its hybrid solver.",
+    "note": "The baseline isn't described as the best classical method. Called a pilot, with a production rollout planned that the release doesn't confirm.",
+    "source_url": "https://dwavequantum.com/company/newsroom/press-release/ntt-docomo-and-d-wave-improve-mobile-network-performance-by-15-with-quantum-optimization-technology/",
+    "source_name": "D-Wave press release",
+    "confirmed": true
+  },
+  {
+    "id": "ford-otosan-scheduling",
+    "horizon": "today",
+    "stage": "pilot",
+    "title": "Van production scheduling",
+    "field": "Manufacturing",
+    "who": "Ford Otosan, D-Wave",
+    "companies": [
+      "d-wave"
+    ],
+    "date": "2025-03",
+    "shown": "D-Wave says Ford Otosan runs a scheduling app built on its hybrid solvers in production, sequencing Ford Transit vans through body, paint and assembly and cutting the time to schedule 1,000 vehicles from 30 minutes to under 5.",
+    "note": "The release doesn't describe the method it replaced or what the quantum part of the hybrid solver contributes.",
+    "source_url": "https://www.dwavequantum.com/company/newsroom/press-release/in-production-ford-otosan-deploys-vehicle-manufacturing-application-built-with-d-wave-technology/",
+    "source_name": "D-Wave press release",
+    "confirmed": true
+  },
+  {
+    "id": "vw-lisbon-buses",
+    "horizon": "today",
+    "stage": "pilot",
+    "title": "Bus routing in Lisbon",
+    "field": "Logistics",
+    "who": "Volkswagen, D-Wave, CARRIS",
+    "companies": [
+      "d-wave"
+    ],
+    "date": "2019-10",
+    "shown": "Nine buses in Lisbon were routed with help from a D-Wave quantum computer during the 2019 Web Summit.",
+    "note": "Volkswagen published no measured results.",
+    "source_url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-optimizes-traffic-flow-with-quantum-computers-16995",
+    "source_name": "Volkswagen press release",
+    "confirmed": true
+  },
+  {
+    "id": "hsbc-bond-trading",
+    "horizon": "today",
+    "stage": "claimed",
+    "title": "Bond trading predictions",
+    "field": "Finance",
+    "who": "HSBC, IBM",
+    "companies": [
+      "ibm-quantum"
+    ],
+    "date": "2025-09",
+    "shown": "HSBC reports up to a 34% improvement in predicting whether a quote in the European corporate bond market would be filled, using IBM Heron processors, compared with common classical techniques used in the industry.",
+    "note": "The comparison is with common industry methods, not the best classical ones. The research paper says hardware noise may have contributed, and classical simulations of the circuits did not reproduce the result.",
+    "source_url": "https://www.hsbc.com/news-and-views/news/media-releases/2025/hsbc-demonstrates-worlds-first-known-quantum-enabled-algorithmic-trading-with-ibm",
+    "source_name": "HSBC announcement",
+    "confirmed": true
+  },
+  {
+    "id": "helios-superconductivity",
+    "horizon": "today",
+    "stage": "claimed",
+    "title": "Superconductivity simulation",
+    "field": "Materials",
+    "who": "Quantinuum",
+    "companies": [
+      "quantinuum"
+    ],
+    "date": "2025-11",
+    "shown": "Quantinuum used up to 90 qubits on its Helios computer to simulate superconducting pairing in the Fermi-Hubbard model, including pairing induced by light. Its blog calls this quantum advantage.",
+    "note": "The paper's abstract makes no comparison with classical methods.",
+    "source_url": "https://arxiv.org/abs/2511.02125",
+    "source_name": "arXiv preprint",
+    "extra_url": "https://www.quantinuum.com/blog/helios-delivers-quantum-advantage-with-real-world-impact",
+    "extra_source": "Quantinuum blog",
+    "confirmed": true
+  },
+  {
+    "id": "kipu-optimization",
+    "horizon": "today",
+    "stage": "claimed",
+    "title": "Runtime advantage in optimization",
+    "field": "Optimization",
+    "who": "Kipu Quantum, IBM",
+    "companies": [
+      "ibm-quantum"
+    ],
+    "date": "2025-05",
+    "shown": "On IBM's 156-qubit processors, Kipu's algorithm found good solutions to specially built optimization problems faster than CPLEX and simulated annealing, up to 80x faster than CPLEX in some tests.",
+    "note": "A preprint. The problems were chosen to be hard for classical methods, and the method leans on classical pre- and post-processing.",
+    "source_url": "https://arxiv.org/abs/2505.08663",
+    "source_name": "arXiv preprint",
+    "confirmed": true
+  },
+  {
+    "id": "ionq-ansys-blood-pump",
+    "horizon": "today",
+    "stage": "claimed",
+    "title": "Blood pump design simulation",
+    "field": "Engineering",
+    "who": "IonQ, Ansys",
+    "companies": [
+      "ionq"
+    ],
+    "date": "2025-03",
+    "shown": "IonQ and Ansys reported up to 12% faster processing than classical computing on a medical-device simulation with up to 2.6 million vertices.",
+    "note": "The 12% figure came from a simulated hybrid solver; IonQ's hardware was only used to check the method on small instances, and the classical baseline isn't described.",
+    "source_url": "https://thequantuminsider.com/2025/03/20/ionqs-devices-boost-ansys-simulations-achieving-up-to-12-faster-processing-over-classical-computers/",
+    "source_name": "The Quantum Insider report",
+    "confirmed": true
+  },
+  {
+    "id": "dwave-spin-glass",
+    "horizon": "today",
+    "stage": "claimed",
+    "title": "Magnetic materials simulation",
+    "field": "Materials",
+    "who": "D-Wave",
+    "companies": [
+      "d-wave"
+    ],
+    "date": "2025-03",
+    "shown": "D-Wave's Advantage2 prototype annealer simulated how magnetic spin glasses respond to a quench. D-Wave says a supercomputer would need nearly a million years to match it and that leading classical methods can't reach the same accuracy.",
+    "challenge": "Within days, Flatiron Institute (tensor networks) and EPFL (neural-network methods) posted preprints reproducing parts of the simulations classically. D-Wave replied that they covered only some of its lattices and shorter times.",
+    "challenge_url": "https://www.hpcwire.com/2025/03/13/d-wave-reports-quantum-supremacy-stirs-immediate-challenge-and-rebuttal/",
+    "challenge_source": "HPCwire",
+    "source_url": "https://doi.org/10.1126/science.ado6285",
+    "source_name": "Science paper",
+    "confirmed": true
+  },
+  {
+    "id": "ibm-advantage-tracker",
+    "horizon": "today",
+    "stage": "claimed",
+    "title": "Peaked-circuit advantage candidates",
+    "field": "Benchmark",
+    "who": "IBM, BlueQubit, Quantinuum",
+    "companies": [
+      "ibm-quantum",
+      "quantinuum"
+    ],
+    "date": "2025-12",
+    "shown": "Entries on IBM's quantum advantage tracker ran peaked circuits of about 5,000 two-qubit gates in under 12 minutes on IBM hardware, against an estimated 4 months classically. These are test problems, not applications.",
+    "challenge": "IBM's own February 2026 update says new classical methods have since beaten the quantum runtimes on both IBM and Quantinuum hardware.",
+    "challenge_url": "https://www.ibm.com/quantum/blog/quantum-advantage-tracker",
+    "challenge_source": "IBM Quantum blog",
+    "source_url": "https://www.ibm.com/quantum/blog/quantum-advantage-tracker",
+    "source_name": "IBM Quantum blog",
+    "confirmed": true
+  },
+  {
+    "id": "ibm-utility-2023",
+    "horizon": "today",
+    "stage": "claimed",
+    "title": "Kicked Ising simulation (\"quantum utility\")",
+    "field": "Physics",
+    "who": "IBM",
+    "companies": [
+      "ibm-quantum"
+    ],
+    "date": "2023-06",
+    "shown": "IBM ran error-mitigated 127-qubit circuits on its Eagle processor for a magnetic spin model and presented the results as evidence that quantum computers are useful before full error correction.",
+    "challenge": "Caltech's Begušić and Chan matched the results with a classical method in 1 to 2 minutes per data point on one laptop processor; other groups did it with tensor networks.",
+    "challenge_url": "https://ar5iv.labs.arxiv.org/html/2306.16372",
+    "challenge_source": "Begušić and Chan preprint",
+    "source_url": "https://www.nature.com/articles/s41586-023-06096-3.pdf",
+    "source_name": "Nature paper",
+    "confirmed": true
+  },
+  {
+    "id": "google-supremacy-2019",
+    "horizon": "today",
+    "stage": "claimed",
+    "title": "Random circuit sampling (Sycamore)",
+    "field": "Benchmark",
+    "who": "Google",
+    "companies": [
+      "google-quantum-ai"
+    ],
+    "date": "2019-10",
+    "shown": "Google's 53-qubit Sycamore processor sampled random circuits, a task Google estimated would take a supercomputer about 10,000 years. The task has no practical use; it was a test of raw capability.",
+    "challenge": "A Chinese Academy of Sciences team led by Pan Zhang reproduced the sampling with tensor networks on 512 GPUs in about 15 hours (reported in 2022).",
+    "challenge_url": "https://techcrunch.com/2022/08/05/googles-quantum-supremacy-usurped-by-researchers-using-ordinary-supercomputer/",
+    "challenge_source": "TechCrunch",
+    "source_url": "https://www.nature.com/articles/s41586-019-1666-5.pdf",
+    "source_name": "Nature paper",
+    "confirmed": true
+  },
+  {
+    "id": "ibm-advantage-2026",
+    "horizon": "soon",
+    "stage": "forecast",
+    "title": "First verified quantum advantages",
+    "field": "General",
+    "who": "IBM",
+    "companies": [
+      "ibm-quantum"
+    ],
+    "date": "2025-11",
+    "shown": "IBM expects the community to confirm the first quantum advantages by the end of 2026, in estimating physical quantities, variational algorithms and problems classical computers can check. It plans application libraries for simulation, optimization, machine learning and differential equations by 2027.",
+    "waiting_on": "Bigger, cleaner circuits (IBM's Nighthawk processor is planned to grow from 5,000 to 15,000 two-qubit gates by 2028), and claims that survive classical challengers.",
+    "forecast_by": "IBM Quantum, November 2025",
+    "note": "In February 2026 IBM said new classical methods had caught up with the leading candidates on its tracker.",
+    "source_url": "https://www.ibm.com/quantum/blog/qdc-2025",
+    "source_name": "IBM Quantum blog",
+    "confirmed": true
+  },
+  {
+    "id": "google-five-years",
+    "horizon": "soon",
+    "stage": "forecast",
+    "title": "Applications only quantum can do",
+    "field": "Materials",
+    "who": "Google Quantum AI",
+    "companies": [
+      "google-quantum-ai"
+    ],
+    "date": "2025-02",
+    "shown": "Hartmut Neven, head of Google Quantum AI, said Google is optimistic that within five years there will be real-world applications possible only on quantum computers, in materials science, medicine and energy, such as better batteries and new drugs.",
+    "waiting_on": "Large error-corrected machines; the statement gives no hardware target.",
+    "forecast_by": "Hartmut Neven to Reuters, February 2025",
+    "note": "Others disagree on timing: the same report notes Nvidia's Jensen Huang said at least 20 years.",
+    "source_url": "https://thequantuminsider.com/2025/02/05/google-quantum-ai-head-sees-commercial-quantum-within-five-years/",
+    "source_name": "The Quantum Insider report",
+    "confirmed": true
+  },
+  {
+    "id": "google-nmr",
+    "horizon": "soon",
+    "stage": "forecast",
+    "title": "Molecular structure with quantum-assisted NMR",
+    "field": "Chemistry",
+    "who": "Google Quantum AI, UC Berkeley",
+    "companies": [
+      "google-quantum-ai"
+    ],
+    "date": "2025-10",
+    "shown": "Google and UC Berkeley measured two organic molecules by NMR and modelled the signals on Willow, as a step toward using quantum computers to read molecular structure.",
+    "waiting_on": "Larger, lower-error machines: Google says this first demonstration is not yet beyond classical.",
+    "forecast_by": "Google Quantum AI, October 2025",
+    "source_url": "https://research.google/blog/a-verifiable-quantum-advantage/",
+    "source_name": "Google Research blog",
+    "confirmed": true
+  },
+  {
+    "id": "ibm-starling-2029",
+    "horizon": "soon",
+    "stage": "forecast",
+    "title": "Large error-corrected computer (IBM Starling)",
+    "field": "General",
+    "who": "IBM",
+    "companies": [
+      "ibm-quantum"
+    ],
+    "date": "2025-06",
+    "shown": "IBM plans to deliver Starling by 2029, running circuits of 100 million gates on 200 logical qubits.",
+    "waiting_on": "New error-correcting codes and modules IBM schedules first: Kookaburra (2026), Cockatoo (2027) and magic-state injection across modules (2028).",
+    "forecast_by": "IBM Quantum, June 2025",
+    "note": "IBM doesn't tie Starling to specific applications.",
+    "source_url": "https://www.ibm.com/quantum/blog/large-scale-ftqc",
+    "source_name": "IBM Quantum blog",
+    "confirmed": true
+  },
+  {
+    "id": "quantinuum-apollo-2029",
+    "horizon": "soon",
+    "stage": "forecast",
+    "title": "Universal fault-tolerant computer (Quantinuum Apollo)",
+    "field": "General",
+    "who": "Quantinuum",
+    "companies": [
+      "quantinuum"
+    ],
+    "date": "2025-06",
+    "shown": "Quantinuum says it will deliver Apollo, a universal, fully fault-tolerant quantum computer, by 2029, for uses in medicine, energy and finance.",
+    "waiting_on": "Very low-error magic states and non-Clifford gates. Quantinuum reports a magic-state infidelity of 7×10⁻⁵ today and expects far lower on larger machines; it doesn't give Apollo's logical qubit count.",
+    "forecast_by": "Quantinuum, June 2025",
+    "source_url": "https://www.quantinuum.com/blog/quantinuum-overcomes-last-major-hurdle-to-deliver-scalable-universal-fault-tolerant-quantum-computers-by-2029",
+    "source_name": "Quantinuum blog",
+    "confirmed": true
+  },
+  {
+    "id": "rsa-2048",
+    "horizon": "hard",
+    "stage": "estimate",
+    "title": "Breaking RSA-2048 with Shor's algorithm",
+    "field": "Cryptography",
+    "who": "Craig Gidney (Google)",
+    "companies": [
+      "google-quantum-ai"
+    ],
+    "date": "2025-05",
+    "shown": "RSA-2048 protects much of today's encrypted traffic and digital signatures. Shor's algorithm could factor it on a large error-corrected quantum computer.",
+    "resources": "fewer than 1 million noisy qubits, under a week, at a 0.1% gate error rate",
+    "note": "Down from 20 million qubits in Gidney and Ekerå's 2019 estimate. In a 2025 survey of 26 experts, the chance of a quantum computer able to break such encryption was put at 28 to 49% within 10 years and 51 to 70% within 15.",
+    "source_url": "https://arxiv.org/abs/2505.15917",
+    "source_name": "arXiv paper",
+    "extra_url": "https://globalriskinstitute.org/publication/quantum-threat-timeline-report-2025b/",
+    "extra_source": "Global Risk Institute survey",
+    "confirmed": true
+  },
+  {
+    "id": "ecc-256",
+    "horizon": "hard",
+    "stage": "estimate",
+    "title": "Breaking elliptic-curve keys (cryptocurrencies)",
+    "field": "Cryptography",
+    "who": "Ryan Babbush et al. (Google)",
+    "companies": [
+      "google-quantum-ai"
+    ],
+    "date": "2026-03",
+    "shown": "256-bit elliptic-curve keys secure cryptocurrency wallets such as Bitcoin's and much of today's web encryption. Shor's algorithm could recover a private key from a public one.",
+    "resources": "under 1,200 logical qubits and 90 million Toffoli gates (or 1,450 and 70 million); under 500,000 physical qubits at a 0.1% error rate; minutes per key",
+    "note": "A 2023 PsiQuantum estimate by Daniel Litinski put it at about 50 million Toffoli gates per key on a different architecture.",
+    "source_url": "https://arxiv.org/abs/2603.28846",
+    "source_name": "arXiv white paper",
+    "extra_url": "https://arxiv.org/html/2306.08585v1",
+    "extra_source": "Litinski 2023",
+    "confirmed": true
+  },
+  {
+    "id": "femoco",
+    "horizon": "hard",
+    "stage": "estimate",
+    "title": "Nitrogen-fixing catalyst (FeMoco)",
+    "field": "Chemistry",
+    "who": "Joonho Lee et al. (Google)",
+    "companies": [
+      "google-quantum-ai"
+    ],
+    "date": "2021-07",
+    "shown": "FeMoco is the core of the enzyme that turns nitrogen from the air into ammonia. Simulating it accurately could help design better catalysts for fertilizer.",
+    "resources": "about 4 million physical qubits and under 4 days, at a 0.1% gate error rate and 1 µs cycles",
+    "note": "Reiher et al. (Microsoft, PNAS 2017) first made FeMoco the standard test case for quantum chemistry.",
+    "source_url": "https://doi.org/10.1103/PRXQuantum.2.030305",
+    "source_name": "PRX Quantum paper",
+    "confirmed": true
+  },
+  {
+    "id": "cytochrome-p450",
+    "horizon": "hard",
+    "stage": "estimate",
+    "title": "Drug-metabolizing enzyme (cytochrome P450)",
+    "field": "Pharma",
+    "who": "Joshua Goings et al. (Google and collaborators)",
+    "companies": [
+      "google-quantum-ai"
+    ],
+    "date": "2022-09",
+    "shown": "Cytochrome P450 enzymes metabolize many drugs, and modelling them accurately would help drug design. The paper finds this could be a quantum advantage problem.",
+    "resources": "about 5 million physical qubits and 7.8 billion Toffoli gates, at a 0.1% physical error rate",
+    "note": "Figures taken from the paper's conclusion; not yet checked against the full text.",
+    "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9499570/",
+    "source_name": "PNAS paper",
+    "confirmed": false
+  },
+  {
+    "id": "derivative-pricing",
+    "horizon": "hard",
+    "stage": "estimate",
+    "title": "Pricing complex derivatives",
+    "field": "Finance",
+    "who": "Chakrabarti, Krishnakumar, Mazzola, Stamatopoulos, Woerner, Zeng",
+    "companies": [],
+    "date": "2021-06",
+    "shown": "Monte Carlo pricing of autocallables and target accrual redemption forwards. To beat classical methods, the quantum program would have to finish in about a second.",
+    "resources": "about 8,000 logical qubits and a T-depth of 54 million",
+    "source_url": "https://quantum-journal.org/papers/q-2021-06-01-463/",
+    "source_name": "Quantum journal paper",
+    "confirmed": true
+  },
+  {
+    "id": "quadratic-speedups",
+    "horizon": "hard",
+    "stage": "estimate",
+    "title": "General optimization and search",
+    "field": "Optimization",
+    "who": "Ryan Babbush et al. (Google)",
+    "companies": [
+      "google-quantum-ai"
+    ],
+    "date": "2021-02",
+    "shown": "Many proposed uses in logistics and scheduling rely on quadratic (Grover-type) speedups. This analysis finds that the overhead of error correction cancels quadratic speedups on early error-corrected machines, while quartic speedups look far more practical.",
+    "resources": "quadratic speedups unlikely to pay off on early error-corrected hardware",
+    "source_url": "https://doi.org/10.1103/PRXQuantum.2.010103",
+    "source_name": "PRX Quantum paper",
+    "confirmed": true
+  },
+  {
+    "id": "practical-advantage-scale",
+    "horizon": "hard",
+    "stage": "estimate",
+    "title": "Practical advantage in general",
+    "field": "General",
+    "who": "Michael Beverland et al. (Microsoft)",
+    "companies": [
+      "microsoft-quantum"
+    ],
+    "date": "2022-11",
+    "shown": "Microsoft's analysis of three scaled applications concludes that practical quantum advantage needs very large machines, and that qubit speed and controllability matter as much as qubit count.",
+    "resources": "hundreds of thousands to millions of physical qubits",
+    "source_url": "https://arxiv.org/abs/2211.07629",
+    "source_name": "arXiv paper",
+    "confirmed": true
+  }
+]

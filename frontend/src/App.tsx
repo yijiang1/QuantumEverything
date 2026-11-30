@@ -12,6 +12,7 @@ import Policy from './pages/Policy'
 import Facilities from './pages/Facilities'
 import Funding from './pages/Funding'
 import Hardware from './pages/Hardware'
+import Applications from './pages/Applications'
 import EventsJobs from './pages/EventsJobs'
 import Trends from './pages/Trends'
 import Learn from './pages/Learn'
@@ -51,6 +52,7 @@ export default function App() {
             <Route path="/facilities" element={<Facilities />} />
             <Route path="/funding" element={<Funding />} />
             <Route path="/hardware" element={<Hardware />} />
+            <Route path="/applications" element={<Applications />} />
             <Route path="/events" element={<EventsJobs />} />
             <Route path="/trends" element={<Trends />} />
             <Route path="/learn" element={<Learn />} />
@@ -64,7 +66,7 @@ export default function App() {
         </main>
 
         <footer className="relative z-[1] max-w-[88rem] mx-auto px-4 sm:px-6 pb-8 text-xs text-gray-400">
-          Papers from arXiv and OpenAlex. News from public RSS feeds. Policy from govinfo.gov and the Federal Register. Jobs from companies' public job boards. Deals, hardware, events, learning resources and historical trends are curated with sources. Company profiles are a curated list and may be incomplete. Stock quotes link to Yahoo Finance and are not investment advice.
+          Papers from arXiv and OpenAlex. News from public RSS feeds. Policy from govinfo.gov and the Federal Register. Jobs from companies' public job boards. Applications, deals, hardware, events, learning resources and historical trends are curated with sources. Company profiles are a curated list and may be incomplete. Stock quotes link to Yahoo Finance and are not investment advice.
         </footer>
       </div>
     </HashRouter>
