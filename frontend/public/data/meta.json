@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-29T19:01:06+00:00",
+ "generated_at": "2026-11-30T23:56:15+00:00",
  "counts": {
-  "papers": 307,
+  "papers": 360,
   "papers_scored": 0,
-  "news": 64,
+  "news": 72,
   "companies": 68,
   "public_companies": 18,
   "policy_programs": 21,
@@ -15,11 +15,12 @@
   "events": 31,
   "learn": 70,
   "trend_points": 144,
-  "jobs": 631
+  "applications": 29,
+  "jobs": 615
  },
  "last_run": {
-  "arxiv_new": 0,
-  "openalex_new": 8,
+  "arxiv_new": 49,
+  "openalex_new": 4,
   "papers_hidden": {
    "off_topic": 0,
    "future_date": 0

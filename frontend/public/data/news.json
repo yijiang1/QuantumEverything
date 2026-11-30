@@ -1,12 +1,92 @@
 [
  {
+  "title": "Riverlane Introduces Directional qLDPC Codes That Cut Superconducting Qubit Overhead by Up to 70% on Standard Square Grids",
+  "summary": "Riverlane has developed directional qLDPC codes that significantly reduce the physical qubit overhead for quantum error correction on standard superconducting processors. These codes leverage the iSWAP gate to achieve non-local syndrome extraction with only nearest-neighbor interactions, leading to a reduction of up to 70% in required physical qubits compared to the rotated toric code. This breakthrough enables more efficient and scalable quantum computing on existing hardware.\nThe post Riverlan",
+  "link": "https://quantumcomputingreport.com/riverlane-introduces-directional-qldpc-codes-that-cut-superconducting-qubit-overhead-by-up-to-70-on-standard-square-grids/",
+  "published": "Mon, 30 Nov 2026 23:05:50 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796082963.7703393,
+  "id": "3169f4184cfa"
+ },
+ {
+  "title": "Riverlane Raises $140 Million Series D at Over $1.2 Billion Valuation to Scale Real-Time Quantum Error Correction",
+  "summary": "Riverlane, a quantum error correction developer, has secured $140 million in Series D funding, elevating its valuation to over $1.2 billion. This capital infusion, led by Planet First Partners and joined by NVIDIA, AMD Ventures, and others, will fuel the global expansion and commercialization of Riverlane's Deltaflow and Deltakit technologies, which enhance quantum operations by significantly reducing errors.\nThe post Riverlane Raises $140 Million Series D at Over $1.2 Billion Valuation to Scale",
+  "link": "https://quantumcomputingreport.com/riverlane-raises-140-million-series-d-at-over-1-2-billion-valuation-to-scale-real-time-quantum-error-correction/",
+  "published": "Mon, 30 Nov 2026 22:57:14 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796082963.7703393,
+  "id": "8a7dfde3d8ae"
+ },
+ {
+  "title": "SEALSQ to Discuss Quantum Infrastructure at Maxim Group Conference",
+  "summary": "Insider Brief PRESS RELEASE &#8212; SEALSQ Corp (NASDAQ: LAES) (&#8220;SEALSQ&#8221; or &#8220;Company&#8221;), a company that focuses on developing and selling Semiconductors, PKI, and Post-Quantum technology hardware and software products, today announced that it will participate in Maxim Group’s Emerging Quantum Technology Conference scheduled for Tuesday, December 1, 2026. SEALSQ’s fireside chat is scheduled for 10:00 [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/11/30/sealsq-maxim-group-emerging-quantum-technology-conference/",
+  "published": "Mon, 30 Nov 2026 17:41:40 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796082963.7703393,
+  "id": "0eb010915b7c"
+ },
+ {
+  "title": "Riverlane Raises $140 Million in Series D Funding",
+  "summary": "Insider Brief PRESS RELEASE &#8212; Riverlane, the global leader in quantum error correction (QEC) products and technology, today announced that it has raised $140 million in Series D funding from a consortium of leading investors and strategic technology partners. Following this transaction, Riverlane’s valuation exceeds $1.2 billion.  Planet First Partners led the round with participation [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/",
+  "published": "Mon, 30 Nov 2026 10:21:20 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796082963.7703393,
+  "id": "3d5b4694f6d8"
+ },
+ {
+  "title": "French National Quantum Update: November 2026",
+  "summary": "Executive Summary France’s quantum sector made several steps to move plans forward for larger quantum computers in November, with Alice &#38; Bob raising its target for error-corrected qubits and a government-backed consortium taking on the wiring and electronics needed to control them. French companies also expanded their research and commercial ties in Europe, the Gulf [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/11/30/french-national-quantum-update-november-2026/",
+  "published": "Mon, 30 Nov 2026 09:25:58 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796082963.7703393,
+  "id": "8e28760ced59"
+ },
+ {
+  "title": "Thales Alenia Space Advances Europe’s Quantum Satellite Communications Project",
+  "summary": "Insider Brief PRESS RELEASE &#8212; Thales Alenia Space, the joint venture between Thales (67%) and Leonardo (33%), has signed two contract amendments with the European Space Agency (ESA), as prime contractor for the TeQuantS[1] project, aimed at developing quantum communication technologies between Space and Earth. The project is part of the Industrial Competitiveness component of [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/11/30/thales-alenia-space-europe-quantum-satellite-communications/",
+  "published": "Mon, 30 Nov 2026 09:25:36 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796082963.7703393,
+  "id": "76431a944191"
+ },
+ {
+  "title": "Laser Heating Reveals Stress in Silicon Nanowires That Could Host Qubits",
+  "summary": "Insider Brief PRESS RELEASE &#8212; Silicon nanowires are promising building blocks for semiconductor quantum devices because of their small dimensions, their compatibility with established silicon manufacturing technologies, and the ability to confine electrical carriers. However, even small residual stresses can alter their electronic properties, while larger stress values may compromise their mechanical stability and final [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/11/30/laser-heating-reveals-stress-in-silicon-nanowires-that-could-host-qubits/",
+  "published": "Mon, 30 Nov 2026 08:22:42 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796082963.7703393,
+  "id": "f49d93635247"
+ },
+ {
+  "title": "Two Research Teams Achieve Beyond-Break-Even Autonomous Quantum Error Correction in 3D Microwave Cavities",
+  "summary": "Two independent research teams in China have successfully demonstrated autonomous quantum error correction (AQEC) in 3D superconducting microwave cavities. They extended the coherence lifetime of a logical bosonic qubit beyond the best physical qubit in the same device, using microwave control drives and engineered dissipation instead of traditional active error correction. This breakthrough was published in companion studies in Nature Physics.\nThe post Two Research Teams Achieve Beyond-Break-Ev",
+  "link": "https://quantumcomputingreport.com/two-research-teams-achieve-beyond-break-even-autonomous-quantum-error-correction-in-3d-microwave-cavities/",
+  "published": "Mon, 30 Nov 2026 01:29:30 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796082963.7703393,
+  "id": "c6cae00918ed"
+ },
+ {
   "title": "USTC Demonstrates 123-Qubit Ultracold-Atom Optical Lattice Processor Using Spin-Selective Orbit Qubits",
   "summary": "Researchers at the University of Science and Technology of China (USTC) have developed a 123-qubit ultracold-atom optical lattice processor. This processor utilizes rubidium-87 atoms and encodes qubits in their spatial positions, rather than their internal spin states. The system demonstrates high-fidelity single- and two-qubit operations, and has been used to generate 1D and 2D cluster states for quantum computation.\nThe post USTC Demonstrates 123-Qubit Ultracold-Atom Optical Lattice Processor ",
   "link": "https://quantumcomputingreport.com/ustc-demonstrates-123-qubit-ultracold-atom-optical-lattice-processor-using-spin-selective-orbit-qubits/",
   "published": "Sun, 29 Nov 2026 04:05:24 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "f2486b5c4a9e"
  },
  {
@@ -16,7 +96,7 @@
   "published": "Sun, 29 Nov 2026 03:57:04 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "ec6bb9cc7848"
  },
  {
@@ -26,7 +106,7 @@
   "published": "Sun, 29 Nov 2026 03:39:13 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "b32089f4737e"
  },
  {
@@ -36,7 +116,7 @@
   "published": "Sun, 29 Nov 2026 02:47:06 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "40e6d33a032b"
  },
  {
@@ -46,7 +126,7 @@
   "published": "Sun, 29 Nov 2026 02:41:38 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "e7ba9da258d0"
  },
  {
@@ -56,7 +136,7 @@
   "published": "Sun, 29 Nov 2026 02:31:29 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "ae7eeca3c306"
  },
  {
@@ -66,7 +146,7 @@
   "published": "Sun, 29 Nov 2026 02:21:34 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "963de8eff605"
  },
  {
@@ -206,7 +286,7 @@
   "published": "Fri, 27 Nov 2026 16:51:24 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1795891304.224376,
+  "fetched_at": 1796082963.7703393,
   "id": "7b89e550aa90"
  },
  {
@@ -216,7 +296,7 @@
   "published": "Fri, 27 Nov 2026 16:07:06 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "d1ea87a6fbcf"
  },
  {
@@ -226,7 +306,7 @@
   "published": "Fri, 27 Nov 2026 15:13:24 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "3f4c521dd034"
  },
  {
@@ -236,7 +316,7 @@
   "published": "Fri, 27 Nov 2026 13:27:38 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "9ec2e2bd0574"
  },
  {
@@ -276,7 +356,7 @@
   "published": "Fri, 27 Nov 2026 10:51:41 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "719cb35376be"
  },
  {
@@ -416,7 +496,7 @@
   "published": "Mon, 23 Nov 2026 23:46:12 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "3ab016542103"
  },
  {
@@ -426,7 +506,7 @@
   "published": "Mon, 16 Nov 2026 19:20:40 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "d2727c0a8b0e"
  },
  {
@@ -436,7 +516,7 @@
   "published": "Fri, 13 Nov 2026 00:26:41 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "91ae39dd3186"
  },
  {
@@ -446,7 +526,7 @@
   "published": "Wed, 11 Nov 2026 21:35:20 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "e15cdaf63282"
  },
  {
@@ -456,7 +536,7 @@
   "published": "Wed, 04 Nov 2026 22:47:09 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "f8800e3ec056"
  },
  {
@@ -466,7 +546,7 @@
   "published": "Sun, 25 Oct 2026 21:42:48 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "7536d8cf95ef"
  },
  {
@@ -476,7 +556,7 @@
   "published": "Fri, 23 Oct 2026 06:22:55 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "31295dfc3e91"
  },
  {
@@ -486,7 +566,7 @@
   "published": "Mon, 19 Oct 2026 23:02:41 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "d14f6681eb78"
  },
  {
@@ -496,7 +576,7 @@
   "published": "Tue, 13 Oct 2026 05:47:22 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "361040e238ee"
  },
  {
@@ -506,7 +586,7 @@
   "published": "Thu, 01 Oct 2026 09:17:13 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "3eb370930bab"
  },
  {
@@ -516,7 +596,7 @@
   "published": "Wed, 30 Sep 2026 23:06:56 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "e34e7c1a31b9"
  },
  {
@@ -526,7 +606,7 @@
   "published": "Tue, 29 Sep 2026 08:02:30 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "47977778ffec"
  },
  {
@@ -536,7 +616,7 @@
   "published": "Fri, 25 Sep 2026 08:45:04 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "f962959d5eb5"
  },
  {
@@ -546,7 +626,7 @@
   "published": "Tue, 22 Sep 2026 09:17:20 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "80705d52b7c3"
  },
  {
@@ -556,7 +636,7 @@
   "published": "Sun, 13 Sep 2026 08:03:59 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "17f4dd984af4"
  },
  {
@@ -566,7 +646,7 @@
   "published": "Sun, 13 Sep 2026 07:22:01 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "72276549d61f"
  },
  {
@@ -576,7 +656,7 @@
   "published": "Sat, 12 Sep 2026 10:08:20 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "f6bdbbab27b9"
  },
  {
@@ -586,7 +666,7 @@
   "published": "Fri, 11 Sep 2026 07:52:30 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "0bce200f926e"
  },
  {
@@ -596,7 +676,7 @@
   "published": "Mon, 31 Aug 2026 09:08:37 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "2ad8efced1fd"
  },
  {
@@ -606,7 +686,7 @@
   "published": "Sun, 30 Aug 2026 10:08:13 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "17fd5267bb9e"
  },
  {
@@ -616,7 +696,7 @@
   "published": "Fri, 14 Aug 2026 08:56:01 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "ca4b56a52530"
  },
  {
@@ -626,7 +706,7 @@
   "published": "Mon, 20 Jul 2026 03:40:09 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "6369bd536783"
  },
  {
@@ -636,7 +716,7 @@
   "published": "Thu, 02 Jul 2026 02:48:14 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1795978852.689634,
+  "fetched_at": 1796082963.7703393,
   "id": "65363ffd6263"
  }
 ]
