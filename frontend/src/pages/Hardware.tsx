@@ -12,14 +12,14 @@ export const STATUS_LABEL: Record<Machine['status'], string> = {
 
 function BuilderLink({ r, names }: { r: { company: string; builder: string }; names: Map<string, string> }) {
   return r.company
-    ? <Link to={`/companies/${r.company}`} className="hover:text-teal-700">{names.get(r.company) ?? r.builder}</Link>
+    ? <Link to={`/companies/${r.company}`} className="hover:text-brand-700">{names.get(r.company) ?? r.builder}</Link>
     : <>{r.builder}</>
 }
 
 function SourceLink({ url, name }: { url: string; name: string }) {
   if (!url) return null
   return (
-    <a href={url} target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:text-teal-800 inline-flex items-center gap-0.5" aria-label={`Source: ${name}`}>
+    <a href={url} target="_blank" rel="noopener noreferrer" className="text-brand-700 hover:text-brand-800 inline-flex items-center gap-0.5" aria-label={`Source: ${name}`}>
       <ExternalLink className="w-3.5 h-3.5" />
     </a>
   )
@@ -54,7 +54,7 @@ function QubitChart({ machines }: { machines: Machine[] }) {
   const y = (q: number) => h - (Math.log10(q) / yMax) * h
   const yearTicks = Array.from({ length: x1 - x0 + 1 }, (_, i) => x0 + i)
   return (
-    <section className="bg-white border border-gray-200 rounded-xl p-4 sm:p-5 space-y-2">
+    <section className="bg-surface border border-gray-200 rounded-xl p-4 sm:p-5 space-y-2">
       <div>
         <h2 className="text-sm font-medium text-gray-900">Physical qubits over time</h2>
         <p className="text-xs text-gray-500">One dot per machine in this list, on a log scale. Qubit counts aren't comparable across platforms on their own; quality matters as much.</p>
@@ -64,12 +64,12 @@ function QubitChart({ machines }: { machines: Machine[] }) {
           <g transform={`translate(${pad.left},${pad.top})`}>
             {yTicks.map(v => (
               <g key={v}>
-                <line x1={0} x2={w} y1={y(v)} y2={y(v)} stroke="#e5e7eb" />
-                <text x={-8} y={y(v)} dy="0.32em" textAnchor="end" fontSize={11} fill="#9ca3af">{v.toLocaleString('en-US')}</text>
+                <line x1={0} x2={w} y1={y(v)} y2={y(v)} style={{ stroke: 'var(--chart-grid)' }} />
+                <text x={-8} y={y(v)} dy="0.32em" textAnchor="end" fontSize={11} style={{ fill: 'var(--chart-tick)' }}>{v.toLocaleString('en-US')}</text>
               </g>
             ))}
             {yearTicks.map(v => (
-              <text key={v} x={x(v)} y={h + 17} fontSize={11} fill="#9ca3af" textAnchor="middle">{v}</text>
+              <text key={v} x={x(v)} y={h + 17} fontSize={11} style={{ fill: 'var(--chart-tick)' }} textAnchor="middle">{v}</text>
             ))}
             {pts.map(m => (
               <circle
@@ -77,8 +77,7 @@ function QubitChart({ machines }: { machines: Machine[] }) {
                 cx={x(t(m.date))}
                 cy={y(m.qubits!)}
                 r={hover?.id === m.id ? 6.5 : 5}
-                fill={m.status === 'available' ? '#0d9488' : '#ffffff'}
-                stroke="#0d9488"
+                style={{ fill: m.status === 'available' ? 'var(--chart-bar)' : 'rgb(var(--surface))', stroke: 'var(--chart-bar)' }}
                 strokeWidth={2}
                 onMouseEnter={() => setHover(m)}
                 onMouseLeave={() => setHover(null)}
@@ -90,7 +89,7 @@ function QubitChart({ machines }: { machines: Machine[] }) {
         </svg>
         {hover && (
           <div
-            className="absolute pointer-events-none bg-white border border-gray-200 rounded-lg shadow-sm px-2.5 py-1.5 text-xs"
+            className="absolute pointer-events-none bg-surface border border-gray-200 rounded-lg shadow-sm px-2.5 py-1.5 text-xs"
             style={{ left: Math.min(pad.left + x(t(hover.date)) + 10, width - 180), top: Math.max(0, pad.top + y(hover.qubits!) - 40) }}
           >
             <div className="font-semibold text-gray-900">{hover.builder} {hover.name}</div>
@@ -99,8 +98,8 @@ function QubitChart({ machines }: { machines: Machine[] }) {
         )}
       </div>
       <div className="flex gap-4 text-xs text-gray-600">
-        <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-full bg-teal-600" /> Available</span>
-        <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-full border-2 border-teal-600" /> Announced or research result</span>
+        <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-full bg-brand-solid" /> Available</span>
+        <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-full border-2 border-brand-600" /> Announced or research result</span>
       </div>
     </section>
   )
@@ -195,7 +194,7 @@ export function Roadmap({ milestones, names, showBuilder = true }: { milestones:
     <ol className="relative border-l-2 border-gray-200 ml-2 space-y-5">
       {byYear.map(([year, list]) => (
         <li key={year} className="pl-5 relative">
-          <span className="absolute -left-[7px] top-1 w-3 h-3 rounded-full bg-teal-600 ring-2 ring-white" aria-hidden="true" />
+          <span className="absolute -left-[7px] top-1 w-3 h-3 rounded-full bg-brand-solid ring-2 ring-surface" aria-hidden="true" />
           <div className="text-sm font-semibold text-gray-900">{year}</div>
           <ul className="mt-1 space-y-1.5">
             {list.map(r => (
@@ -241,7 +240,7 @@ export default function Hardware() {
       return (va < vb ? -1 : va > vb ? 1 : 0) * dir
     })
   const shownMilestones = milestones.filter(m => !platform || machines.some(x => x.company === m.company && x.platform === platform))
-  const selectClass = 'bg-gray-100 border border-gray-300 rounded-lg px-3 py-1.5 text-sm text-gray-900 focus:outline-none focus:border-teal-500'
+  const selectClass = 'bg-gray-100 border border-gray-300 rounded-lg px-3 py-1.5 text-sm text-gray-900 focus:outline-none focus:border-brand-500'
 
   return (
     <div className="space-y-6">
@@ -266,7 +265,7 @@ export default function Hardware() {
 
       <QubitChart machines={shown} />
 
-      <section className="bg-white border border-gray-200 rounded-xl p-4 sm:p-5 overflow-x-auto">
+      <section className="bg-surface border border-gray-200 rounded-xl p-4 sm:p-5 overflow-x-auto">
         <div className="md:hidden"><MachineCards machines={shown} names={names} /></div>
         <table className="w-full text-sm hidden md:table">
           <thead className="text-xs text-gray-500 border-b border-gray-200">
@@ -295,7 +294,7 @@ export default function Hardware() {
             <h2 className="text-base font-semibold text-gray-900">Published roadmaps</h2>
             <p className="text-xs text-gray-500">Targets as each company announced them. Roadmaps slip; treat dates as goals, not forecasts.</p>
           </div>
-          <div className="bg-white border border-gray-200 rounded-xl p-4 sm:p-5">
+          <div className="bg-surface border border-gray-200 rounded-xl p-4 sm:p-5">
             <Roadmap milestones={shownMilestones} names={names} />
           </div>
         </section>

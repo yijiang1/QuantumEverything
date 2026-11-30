@@ -14,7 +14,7 @@ function FacilityCard({ f, names, programs }: {
   programs: Map<string, string>
 }) {
   return (
-    <div id={`facility-${f.slug}`} className="bg-white border border-gray-200 rounded-xl p-4 flex flex-col gap-2 scroll-mt-20 transition-shadow">
+    <div id={`facility-${f.slug}`} className="bg-surface border border-gray-200 rounded-xl p-4 flex flex-col gap-2 scroll-mt-20 transition-shadow">
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
           <h3 className="font-medium text-gray-900 leading-snug">{f.name}</h3>
@@ -23,7 +23,7 @@ function FacilityCard({ f, names, programs }: {
           </p>
         </div>
         {f.url && (
-          <a href={f.url} target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:text-teal-800 shrink-0" aria-label={`${f.name} website`}>
+          <a href={f.url} target="_blank" rel="noopener noreferrer" className="text-brand-700 hover:text-brand-800 shrink-0" aria-label={`${f.name} website`}>
             <ExternalLink className="w-4 h-4" />
           </a>
         )}
@@ -31,7 +31,7 @@ function FacilityCard({ f, names, programs }: {
       <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
         <TypeLabel type={f.type} />
         {f.open_access && (
-          <span className="text-xs px-2 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200">
+          <span className="text-xs px-2 py-0.5 rounded-full bg-brand-50 text-brand-800 border border-brand-200">
             Outside researchers can use it
           </span>
         )}
@@ -43,12 +43,12 @@ function FacilityCard({ f, names, programs }: {
             <span key={p} className="text-xs px-2 py-0.5 rounded-full bg-gray-100 text-gray-500">{PLATFORM_LABELS[p] ?? p}</span>
           ))}
           {f.companies.map(s => (
-            <Link key={s} to={`/companies/${s}`} className="text-xs px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 hover:bg-teal-50 hover:text-teal-700">
+            <Link key={s} to={`/companies/${s}`} className="text-xs px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 hover:bg-brand-50 hover:text-brand-700">
               {names.get(s) ?? s}
             </Link>
           ))}
           {f.program && programs.get(f.program) && (
-            <Link to="/policy" className="text-xs px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 hover:bg-teal-50 hover:text-teal-700">
+            <Link to="/policy" className="text-xs px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 hover:bg-brand-50 hover:text-brand-700">
               Program: {programs.get(f.program)}
             </Link>
           )}
@@ -80,8 +80,8 @@ export default function Facilities() {
     const card = document.getElementById(`facility-${slug}`)
     if (!card) return
     card.scrollIntoView({ behavior: 'smooth', block: 'center' })
-    card.classList.add('ring-2', 'ring-teal-500')
-    setTimeout(() => card.classList.remove('ring-2', 'ring-teal-500'), 1600)
+    card.classList.add('ring-2', 'ring-brand-500')
+    setTimeout(() => card.classList.remove('ring-2', 'ring-brand-500'), 1600)
   }, [])
   const byCountry = useMemo(() => {
     const m = new Map<string, Facility[]>()
@@ -96,7 +96,7 @@ export default function Facilities() {
   const programs = new Map(policy.programs.map(p => [p.slug, `${p.name} (${p.jurisdiction})`]))
   const counts = (Object.keys(FACILITY_TYPES) as Facility['type'][]).map(t => [t, all.filter(f => f.type === t).length] as const)
 
-  const selectClass = 'bg-gray-100 border border-gray-300 rounded-lg px-3 py-1.5 text-sm text-gray-900 focus:outline-none focus:border-teal-500'
+  const selectClass = 'bg-gray-100 border border-gray-300 rounded-lg px-3 py-1.5 text-sm text-gray-900 focus:outline-none focus:border-brand-500'
 
   return (
     <div className="space-y-6">
@@ -114,7 +114,7 @@ export default function Facilities() {
             key={t}
             onClick={() => setType(type === t ? '' : t)}
             aria-pressed={type === t}
-            className={`text-left bg-white border rounded-xl p-3 transition-colors ${type === t ? 'border-teal-500' : 'border-gray-200 hover:border-teal-300'}`}
+            className={`text-left bg-surface border rounded-xl p-3 transition-colors ${type === t ? 'border-brand-500' : 'border-gray-200 hover:border-brand-300'}`}
           >
             <div className="text-2xl font-bold text-gray-900 tabular-nums">{n}</div>
             <TypeLabel type={t} />
@@ -123,7 +123,7 @@ export default function Facilities() {
         <button
           onClick={() => setOpenOnly(o => !o)}
           aria-pressed={openOnly}
-          className={`text-left bg-white border rounded-xl p-3 transition-colors ${openOnly ? 'border-teal-500' : 'border-gray-200 hover:border-teal-300'}`}
+          className={`text-left bg-surface border rounded-xl p-3 transition-colors ${openOnly ? 'border-brand-500' : 'border-gray-200 hover:border-brand-300'}`}
         >
           <div className="text-2xl font-bold text-gray-900 tabular-nums">{all.filter(f => f.open_access).length}</div>
           <div className="text-xs text-gray-600">Open to outside researchers</div>
@@ -140,7 +140,7 @@ export default function Facilities() {
           {countries.map(c => <option key={c} value={c}>{c}</option>)}
         </select>
         <label className="flex items-center gap-1.5 text-sm text-gray-600 px-2 cursor-pointer select-none">
-          <input type="checkbox" checked={openOnly} onChange={e => setOpenOnly(e.target.checked)} className="accent-teal-600" />
+          <input type="checkbox" checked={openOnly} onChange={e => setOpenOnly(e.target.checked)} className="accent-brand-600" />
           Open to outside researchers
         </label>
         <span className="text-xs text-gray-400 ml-auto">{shown.length} of {all.length}</span>

@@ -67,7 +67,7 @@ export default function Trends() {
       {v.tiles.length > 0 && (
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 *:min-w-0">
           {v.tiles.map(t => (
-            <div key={t.label} className="bg-white border border-gray-200 rounded-xl p-3">
+            <div key={t.label} className="bg-surface border border-gray-200 rounded-xl p-3">
               <div className="text-2xl font-bold text-gray-900 tabular-nums">{t.value}</div>
               <div className="text-xs text-gray-600">{t.label}</div>
               <div className="text-xs text-gray-400">{t.sub}</div>
@@ -77,7 +77,7 @@ export default function Trends() {
       )}
 
       <section className="space-y-3">
-        <h2 className="flex items-center gap-2 text-base font-semibold text-gray-900"><TrendingUp className="w-4 h-4 text-teal-600" /> The hardware</h2>
+        <h2 className="flex items-center gap-2 text-base font-semibold text-gray-900"><TrendingUp className="w-4 h-4 text-brand-600" /> The hardware</h2>
         <div className="grid lg:grid-cols-2 gap-4 *:min-w-0">
           <Card title="Physical qubits in one processor" subtitle="Landmark and record devices, log scale. More qubits isn't better on its own; their quality (below) decides what a machine can do.">
             <TimeScatter points={v.qubits} series={PLATFORMS} format={compact} />
@@ -97,11 +97,11 @@ export default function Trends() {
             <Timeline items={v.qec} />
           </Card>
         )}
-        <p className="text-xs text-gray-500">See every machine and roadmap target on the <Link to="/hardware" className="text-teal-700 hover:text-teal-800">Hardware</Link> page.</p>
+        <p className="text-xs text-gray-500">See every machine and roadmap target on the <Link to="/hardware" className="text-brand-700 hover:text-brand-800">Hardware</Link> page.</p>
       </section>
 
       <section className="space-y-3">
-        <h2 className="flex items-center gap-2 text-base font-semibold text-gray-900"><TrendingUp className="w-4 h-4 text-teal-600" /> The field</h2>
+        <h2 className="flex items-center gap-2 text-base font-semibold text-gray-900"><TrendingUp className="w-4 h-4 text-brand-600" /> The field</h2>
         <div className="grid lg:grid-cols-2 gap-4 *:min-w-0">
           <Card title="Quantum physics papers per year" subtitle={v.arxivNote}>
             <YearBars data={v.arxiv} format={compact} unit="new papers" />

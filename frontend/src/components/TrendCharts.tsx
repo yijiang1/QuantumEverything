@@ -3,15 +3,18 @@ import { ExternalLink } from 'lucide-react'
 import { useWidth } from '../lib/format'
 
 /** Fixed categorical order (validated palette); a series keeps its color whatever is filtered. */
-export const SERIES_COLORS = ['#257de0', '#f47230', '#00b894', '#f2a600', '#ee7fac', '#008a17', '#6a4ce2', '#ec4647']
-const BAR = '#0d9488'
-const GRID = '#e7e7e7'
-const AXIS = '#c2c2c2'
-const TICK = '#666666'
+// Colors are CSS variables (index.css) so charts follow the light or dark theme.
+// They're applied through style, which resolves var() everywhere.
+export const SERIES_COLORS = [1, 2, 3, 4, 5, 6, 7, 8].map(i => `var(--series-${i})`)
+const BAR = 'var(--chart-bar)'
+const GRID = 'var(--chart-grid)'
+const AXIS = 'var(--chart-axis)'
+const TICK = 'var(--chart-tick)'
+const SURFACE = 'rgb(var(--surface))'
 
 export function Card({ title, subtitle, children, id }: { title: string; subtitle?: ReactNode; children: ReactNode; id?: string }) {
   return (
-    <section id={id} className="bg-white border border-gray-200 rounded-xl p-4 sm:p-5 space-y-3 min-w-0">
+    <section id={id} className="bg-surface border border-gray-200 rounded-xl p-4 sm:p-5 space-y-3 min-w-0">
       <div>
         <h3 className="text-sm font-medium text-gray-900">{title}</h3>
         {subtitle && <p className="text-xs text-gray-500 mt-0.5">{subtitle}</p>}
@@ -24,7 +27,7 @@ export function Card({ title, subtitle, children, id }: { title: string; subtitl
 function Tooltip({ x, y, width, children }: { x: number; y: number; width: number; children: ReactNode }) {
   return (
     <div
-      className="absolute pointer-events-none bg-white border border-gray-200 rounded-lg shadow-sm px-2.5 py-1.5 text-xs z-10 break-words"
+      className="absolute pointer-events-none bg-surface border border-gray-200 rounded-lg shadow-sm px-2.5 py-1.5 text-xs z-10 break-words"
       // keep the whole tooltip inside the chart, even on a narrow phone
       style={{ maxWidth: Math.min(240, width), left: Math.max(0, Math.min(x + 12, width - Math.min(240, width))), top: Math.max(0, y - 44) }}
     >
@@ -43,7 +46,7 @@ function edgeAnchor(x: number, w: number): 'start' | 'middle' | 'end' {
 function SourceLink({ url, name }: { url?: string; name?: string }) {
   if (!url) return null
   return (
-    <a href={url} target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:text-teal-800 inline-flex items-center gap-1">
+    <a href={url} target="_blank" rel="noopener noreferrer" className="text-brand-700 hover:text-brand-800 inline-flex items-center gap-1">
       {name || 'Source'} <ExternalLink className="w-3 h-3" />
     </a>
   )
@@ -102,7 +105,7 @@ export function YearBars({ data, format, unit, cumulativeLabel, height = 200 }: 
               key={String(c)}
               onClick={() => setCumulative(c)}
               aria-pressed={cumulative === c}
-              className={`text-xs px-2.5 py-1 rounded-full border ${cumulative === c ? 'bg-teal-600 border-teal-600 text-white' : 'bg-white border-gray-200 text-gray-600 hover:border-teal-300'}`}
+              className={`text-xs px-2.5 py-1 rounded-full border ${cumulative === c ? 'bg-brand-solid border-brand-solid text-on-brand' : 'bg-surface border-gray-200 text-gray-600 hover:border-brand-300'}`}
             >
               {c ? 'Total so far' : 'Per year'}
             </button>
@@ -120,8 +123,8 @@ export function YearBars({ data, format, unit, cumulativeLabel, height = 200 }: 
           <g transform={`translate(${pad.left},${pad.top})`}>
             {ticks.map(v => (
               <g key={v}>
-                <line x1={0} x2={w} y1={y(v)} y2={y(v)} stroke={v === 0 ? AXIS : GRID} />
-                <text x={-8} y={y(v)} dy="0.32em" textAnchor="end" fontSize={11} fill={TICK}>{format(v)}</text>
+                <line x1={0} x2={w} y1={y(v)} y2={y(v)} style={{ stroke: v === 0 ? AXIS : GRID }} />
+                <text x={-8} y={y(v)} dy="0.32em" textAnchor="end" fontSize={11} style={{ fill: TICK }}>{format(v)}</text>
               </g>
             ))}
             {rows.map((r, i) => {
@@ -136,12 +139,12 @@ export function YearBars({ data, format, unit, cumulativeLabel, height = 200 }: 
                   {bh > 0 && (
                     <path
                       d={`M${bx},${h} V${h - bh + rr} Q${bx},${h - bh} ${bx + rr},${h - bh} H${bx + bw - rr} Q${bx + bw},${h - bh} ${bx + bw},${h - bh + rr} V${h} Z`}
-                      fill={BAR}
+                      style={{ fill: BAR }}
                       opacity={hover == null || hover === i ? 1 : 0.55}
                     />
                   )}
                   {i % labelEvery === 0 && (
-                    <text x={i * slot + slot / 2} y={h + 16} fontSize={11} fill={TICK} textAnchor={edgeAnchor(i * slot + slot / 2, w)}>{r.year}</text>
+                    <text x={i * slot + slot / 2} y={h + 16} fontSize={11} style={{ fill: TICK }} textAnchor={edgeAnchor(i * slot + slot / 2, w)}>{r.year}</text>
                   )}
                 </g>
               )
@@ -261,23 +264,25 @@ export function TimeScatter({ points, series, log = true, format, record = 'max'
           <g transform={`translate(${pad.left},${pad.top})`}>
             {ticks.map(v => (
               <g key={v}>
-                <line x1={0} x2={w} y1={y(v)} y2={y(v)} stroke={GRID} />
-                <text x={-8} y={y(v)} dy="0.32em" textAnchor="end" fontSize={11} fill={TICK}>{format(v)}</text>
+                <line x1={0} x2={w} y1={y(v)} y2={y(v)} style={{ stroke: GRID }} />
+                <text x={-8} y={y(v)} dy="0.32em" textAnchor="end" fontSize={11} style={{ fill: TICK }}>{format(v)}</text>
               </g>
             ))}
-            <line x1={0} x2={w} y1={h} y2={h} stroke={AXIS} />
+            <line x1={0} x2={w} y1={h} y2={h} style={{ stroke: AXIS }} />
             {years.map(v => (
-              <text key={v} x={x(v)} y={h + 17} fontSize={11} fill={TICK} textAnchor={edgeAnchor(x(v), w)}>{v}</text>
+              <text key={v} x={x(v)} y={h + 17} fontSize={11} style={{ fill: TICK }} textAnchor={edgeAnchor(x(v), w)}>{v}</text>
             ))}
-            {lines.map(l => <path key={l.key} d={l.d} fill="none" stroke={color.get(l.key)} strokeWidth={2} opacity={0.45} />)}
+            {lines.map(l => <path key={l.key} d={l.d} fill="none" style={{ stroke: color.get(l.key) }} strokeWidth={2} opacity={0.45} />)}
             {pts.map(p => (
               <circle
                 key={p.id}
                 cx={x(p.t)}
                 cy={y(p.value)}
                 r={hover?.id === p.id ? 6.5 : 4.5}
-                fill={p.confirmed === false ? '#ffffff' : color.get(p.series)}
-                stroke={p.confirmed === false ? color.get(p.series) : '#ffffff'}
+                style={{
+                  fill: p.confirmed === false ? SURFACE : color.get(p.series),
+                  stroke: p.confirmed === false ? color.get(p.series) : SURFACE,
+                }}
                 strokeWidth={2}
                 onMouseEnter={() => setHover(p)}
                 onMouseLeave={() => setHover(null)}
@@ -308,7 +313,7 @@ export function TimeScatter({ points, series, log = true, format, record = 'max'
         )}
       </div>
       <details className="text-xs">
-        <summary className="cursor-pointer text-teal-700 hover:text-teal-800">Data and sources ({pts.length})</summary>
+        <summary className="cursor-pointer text-brand-700 hover:text-brand-800">Data and sources ({pts.length})</summary>
         <div className="overflow-x-auto mt-2">
           <table className="w-full text-left">
             <thead className="text-gray-500">
@@ -344,7 +349,7 @@ export function Timeline({ items }: { items: TimelineItem[] }) {
     <ol className="relative border-l border-gray-200 ml-2 space-y-3">
       {items.map(i => (
         <li key={i.id} className="ml-4">
-          <span className="absolute -left-[5px] mt-1.5 w-2.5 h-2.5 rounded-full bg-teal-600 ring-2 ring-white" />
+          <span className="absolute -left-[5px] mt-1.5 w-2.5 h-2.5 rounded-full bg-brand-solid ring-2 ring-surface" />
           <div className="text-xs text-gray-500 tabular-nums">{i.date}</div>
           <div className="text-sm text-gray-900">{i.title}</div>
           {i.text && <p className="text-xs text-gray-600">{i.text}</p>}

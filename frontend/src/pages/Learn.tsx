@@ -21,7 +21,7 @@ function ResourceRow({ r }: { r: LearnResource }) {
   return (
     <div className="p-3 sm:flex gap-4">
       <div className="min-w-0 flex-1 space-y-0.5">
-        <a href={r.url} target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-gray-900 hover:text-teal-700 inline-flex items-center gap-1">
+        <a href={r.url} target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-gray-900 hover:text-brand-700 inline-flex items-center gap-1">
           {r.title} <ExternalLink className="w-3 h-3 text-gray-400 shrink-0" />
         </a>
         <div className="text-xs text-gray-500">
@@ -57,7 +57,7 @@ export default function Learn() {
   const topicCounts = new Map<string, number>()
   for (const r of data) for (const t of r.topics) topicCounts.set(t, (topicCounts.get(t) ?? 0) + 1)
   const topics = [...topicCounts.entries()].filter(([, n]) => n >= 2).sort((a, b) => b[1] - a[1]).map(([t]) => t)
-  const selectClass = 'bg-gray-100 border border-gray-300 rounded-lg px-3 py-1.5 text-sm text-gray-900 focus:outline-none focus:border-teal-500'
+  const selectClass = 'bg-gray-100 border border-gray-300 rounded-lg px-3 py-1.5 text-sm text-gray-900 focus:outline-none focus:border-brand-500'
 
   return (
     <div className="space-y-6">
@@ -74,7 +74,7 @@ export default function Learn() {
             key={l}
             onClick={() => setLevel(level === l ? '' : l)}
             aria-pressed={level === l}
-            className={`text-left rounded-xl p-3 border ${level === l ? 'border-teal-600 bg-teal-50' : 'border-gray-200 bg-white hover:border-teal-300'}`}
+            className={`text-left rounded-xl p-3 border ${level === l ? 'border-brand-600 bg-brand-50' : 'border-gray-200 bg-surface hover:border-brand-300'}`}
           >
             <div className="flex items-baseline justify-between">
               <span className="text-sm font-medium text-gray-900">{LEVELS[l].label}</span>
@@ -110,7 +110,7 @@ export default function Learn() {
         (Object.keys(LEVELS) as LearnLevel[]).filter(l => shown.some(r => r.level === l)).map(l => (
           <section key={l} className="space-y-1.5">
             <h2 className="text-xs font-semibold text-gray-500 uppercase tracking-wider">{LEVELS[l].label}</h2>
-            <div className="bg-white border border-gray-200 rounded-xl divide-y divide-gray-100">
+            <div className="bg-surface border border-gray-200 rounded-xl divide-y divide-gray-100">
               {shown.filter(r => r.level === l).map(r => <ResourceRow key={r.id} r={r} />)}
             </div>
           </section>

@@ -5,7 +5,7 @@ import { loadData, useData, formatDate, type NewsItem, type Meta } from '../lib/
 const SOURCE_STYLES: Record<string, string> = {
   'arXiv quant-ph': 'bg-blue-50 text-blue-700',
   'Quantum Computing Report': 'bg-emerald-50 text-emerald-700',
-  'The Quantum Insider': 'bg-teal-50 text-teal-600',
+  'The Quantum Insider': 'bg-brand-50 text-brand-600',
 }
 
 export function NewsList({ items }: { items: NewsItem[] }) {
@@ -17,7 +17,7 @@ export function NewsList({ items }: { items: NewsItem[] }) {
           href={item.link || undefined}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-start gap-4 bg-white border border-gray-200 rounded-xl p-4 hover:border-gray-300 transition-colors group"
+          className="flex items-start gap-4 bg-surface border border-gray-200 rounded-xl p-4 hover:border-gray-300 transition-colors group"
         >
           <div className="flex-1 min-w-0">
             <div className="flex items-center gap-2 mb-1.5 flex-wrap">
@@ -26,7 +26,7 @@ export function NewsList({ items }: { items: NewsItem[] }) {
               </span>
               {item.published && <span className="text-xs text-gray-400">{formatDate(item.published)}</span>}
             </div>
-            <h3 className="font-medium text-gray-900 group-hover:text-teal-700 transition-colors leading-snug">
+            <h3 className="font-medium text-gray-900 group-hover:text-brand-700 transition-colors leading-snug">
               {item.title}
             </h3>
             {item.summary && <p className="text-sm text-gray-500 mt-1 line-clamp-2">{item.summary}</p>}
@@ -63,7 +63,7 @@ export default function News() {
               key={s}
               onClick={() => setSource(s)}
               className={`text-xs px-3 py-1.5 rounded-full border transition-colors ${
-                source === s ? 'border-teal-300 bg-teal-50 text-teal-700' : 'border-gray-300 text-gray-500 hover:border-gray-400'
+                source === s ? 'border-brand-300 bg-brand-50 text-brand-700' : 'border-gray-300 text-gray-500 hover:border-gray-400'
               }`}
             >
               {s || 'All sources'}

@@ -37,7 +37,7 @@ function Chip({ active, onClick, children }: { active: boolean; onClick: () => v
     <button
       onClick={onClick}
       className={`text-xs px-3 py-1.5 rounded-full border transition-colors ${
-        active ? 'border-teal-300 bg-teal-50 text-teal-700' : 'border-gray-300 text-gray-500 hover:border-gray-400'
+        active ? 'border-brand-300 bg-brand-50 text-brand-700' : 'border-gray-300 text-gray-500 hover:border-gray-400'
       }`}
     >
       {children}
@@ -93,7 +93,7 @@ export default function Papers() {
               value={search}
               onChange={e => { setSearch(e.target.value); setShown(PAGE_SIZE) }}
               placeholder="Search title, authors, abstract…"
-              className="w-full bg-white border border-gray-300 rounded-lg pl-9 pr-4 py-2 text-gray-900 placeholder-gray-400 focus:outline-none focus:border-teal-500"
+              className="w-full bg-surface border border-gray-300 rounded-lg pl-9 pr-4 py-2 text-gray-900 placeholder-gray-400 focus:outline-none focus:border-brand-500"
             />
           </div>
           <div className="relative">
@@ -101,7 +101,7 @@ export default function Papers() {
               id="paper-sort"
               value={sort}
               onChange={e => setSort(e.target.value)}
-              className="appearance-none bg-white border border-gray-300 rounded-lg pl-3 pr-8 py-2 text-sm text-gray-700 focus:outline-none focus:border-teal-500 cursor-pointer"
+              className="appearance-none bg-surface border border-gray-300 rounded-lg pl-3 pr-8 py-2 text-sm text-gray-700 focus:outline-none focus:border-brand-500 cursor-pointer"
             >
               {SORT_OPTIONS.map(o => <option key={o.value} value={o.value}>{o.label}</option>)}
             </select>
@@ -150,7 +150,7 @@ export default function Papers() {
           {filtered.length > shown && (
             <button
               onClick={() => setShown(s => s + PAGE_SIZE)}
-              className="w-full text-sm text-teal-700 hover:bg-teal-50 border border-gray-200 rounded-lg py-2"
+              className="w-full text-sm text-brand-700 hover:bg-brand-50 border border-gray-200 rounded-lg py-2"
             >
               Show more ({filtered.length - shown} left)
             </button>

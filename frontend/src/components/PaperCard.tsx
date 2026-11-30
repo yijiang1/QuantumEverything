@@ -30,7 +30,7 @@ interface Props {
 
 const AREA_COLORS: Record<string, string> = {
   quantum_computing:    'bg-blue-50 text-blue-700 border-blue-200',
-  quantum_ml:           'bg-teal-50 text-teal-700 border-teal-200',
+  quantum_ml:           'bg-brand-50 text-brand-700 border-brand-200',
   quantum_sensing:      'bg-amber-50 text-amber-700 border-amber-200',
   quantum_communication:'bg-emerald-50 text-emerald-700 border-emerald-200',
   quantum_simulation:   'bg-cyan-50 text-cyan-700 border-cyan-200',
@@ -99,7 +99,7 @@ export default function PaperCard({ paper, onApprove, onSkip }: Props) {
   const advantageStyle = ADVANTAGE_STYLES[paper.quantum_advantage] ?? ''
 
   return (
-    <div className={`bg-white border rounded-xl overflow-hidden transition-colors ${
+    <div className={`bg-surface border rounded-xl overflow-hidden transition-colors ${
       isSkipped ? 'border-gray-200 opacity-60' : 'border-gray-200 hover:border-gray-300'
     }`}>
       {/* Collapsed header — always visible */}
@@ -213,7 +213,7 @@ export default function PaperCard({ paper, onApprove, onSkip }: Props) {
                 href={paper.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-1.5 text-xs text-teal-600 hover:text-teal-700 transition-colors"
+                className="flex items-center gap-1.5 text-xs text-brand-600 hover:text-brand-700 transition-colors"
                 onClick={e => e.stopPropagation()}
               >
                 <ExternalLink className="w-3.5 h-3.5" /> Open paper

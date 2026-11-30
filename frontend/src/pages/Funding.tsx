@@ -21,7 +21,7 @@ export function formatMillions(m: number) {
 
 export function DealRow({ d, names, showCompany = true }: { d: Deal; names: Map<string, string>; showCompany?: boolean }) {
   const counterparty = d.counterparty_slug
-    ? <Link to={`/companies/${d.counterparty_slug}`} className="hover:text-teal-700">{names.get(d.counterparty_slug) ?? d.counterparty}</Link>
+    ? <Link to={`/companies/${d.counterparty_slug}`} className="hover:text-brand-700">{names.get(d.counterparty_slug) ?? d.counterparty}</Link>
     : d.counterparty
   return (
     <div className="p-3 sm:flex gap-4">
@@ -30,7 +30,7 @@ export function DealRow({ d, names, showCompany = true }: { d: Deal; names: Map<
         <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
           <span className="text-xs px-2 py-0.5 rounded-full bg-gray-100 text-gray-600">{DEAL_KINDS[d.kind] ?? d.kind}</span>
           {showCompany && (
-            <Link to={`/companies/${d.company}`} className="text-sm font-medium text-gray-900 hover:text-teal-700">
+            <Link to={`/companies/${d.company}`} className="text-sm font-medium text-gray-900 hover:text-brand-700">
               {names.get(d.company) ?? d.company}
             </Link>
           )}
@@ -50,7 +50,7 @@ export function DealRow({ d, names, showCompany = true }: { d: Deal; names: Map<
       <div className="sm:text-right shrink-0 mt-1 sm:mt-0">
         <div className="text-sm font-semibold text-gray-900 tabular-nums">{d.amount_text || 'Undisclosed'}</div>
         {d.source_url && (
-          <a href={d.source_url} target="_blank" rel="noopener noreferrer" className="text-xs text-teal-700 hover:text-teal-800 inline-flex items-center gap-1">
+          <a href={d.source_url} target="_blank" rel="noopener noreferrer" className="text-xs text-brand-700 hover:text-brand-800 inline-flex items-center gap-1">
             {d.source_name || 'Source'} <ExternalLink className="w-3 h-3" />
           </a>
         )}
@@ -76,7 +76,7 @@ function YearChart({ deals }: { deals: Deal[] }) {
   if (years.length < 2) return null
   const max = Math.max(...years.map(([, e]) => e.total))
   return (
-    <section className="bg-white border border-gray-200 rounded-xl p-4 sm:p-5 space-y-3">
+    <section className="bg-surface border border-gray-200 rounded-xl p-4 sm:p-5 space-y-3">
       <div>
         <h2 className="text-sm font-medium text-gray-900">Capital raised per year</h2>
         <p className="text-xs text-gray-500">Disclosed US dollar rounds, offerings, IPOs and SPAC mergers in this list. Deals in other currencies aren't included.</p>
@@ -91,11 +91,11 @@ function YearChart({ deals }: { deals: Deal[] }) {
           >
             <span className="text-xs text-gray-600 tabular-nums">{formatMillions(e.total)}</span>
             <div
-              className={`w-full max-w-12 rounded-t ${hover === y ? 'bg-teal-700' : 'bg-teal-600'}`}
+              className={`w-full max-w-12 rounded-t ${hover === y ? 'bg-brand-solid-hover' : 'bg-brand-solid'}`}
               style={{ height: `${Math.max(2, (e.total / max) * 100)}%` }}
             />
             {hover === y && (
-              <div className="absolute bottom-full mb-1 bg-white border border-gray-200 rounded-lg shadow-sm px-2 py-1 text-xs whitespace-nowrap z-10">
+              <div className="absolute bottom-full mb-1 bg-surface border border-gray-200 rounded-lg shadow-sm px-2 py-1 text-xs whitespace-nowrap z-10">
                 <div className="font-semibold text-gray-900">{y}: {formatMillions(e.total)}</div>
                 <div className="text-gray-500">{e.count} deal{e.count === 1 ? '' : 's'}</div>
               </div>
@@ -129,7 +129,7 @@ export default function Funding() {
     (!kind || d.kind === kind) && (!year || d.date.startsWith(year)) &&
     (!needle || [names.get(d.company), d.title, d.counterparty, ...(d.lead_investors ?? [])].some(t => t?.toLowerCase().includes(needle))))
   const kinds = (Object.keys(DEAL_KINDS) as DealKind[]).filter(k => deals.some(d => d.kind === k))
-  const selectClass = 'bg-gray-100 border border-gray-300 rounded-lg px-3 py-1.5 text-sm text-gray-900 focus:outline-none focus:border-teal-500'
+  const selectClass = 'bg-gray-100 border border-gray-300 rounded-lg px-3 py-1.5 text-sm text-gray-900 focus:outline-none focus:border-brand-500'
 
   return (
     <div className="space-y-6">
@@ -149,7 +149,7 @@ export default function Funding() {
         ].map(([k, label]) => {
           const n = k === 'listings' ? deals.filter(d => d.kind === 'ipo' || d.kind === 'spac').length : deals.filter(d => d.kind === k).length
           return (
-            <div key={k} className="bg-white border border-gray-200 rounded-xl p-3">
+            <div key={k} className="bg-surface border border-gray-200 rounded-xl p-3">
               <div className="text-2xl font-bold text-gray-900 tabular-nums">{n}</div>
               <div className="text-xs text-gray-600">{label}</div>
             </div>
@@ -187,7 +187,7 @@ export default function Funding() {
           <p>No deals match these filters.</p>
         </div>
       ) : (
-        <div className="bg-white border border-gray-200 rounded-xl divide-y divide-gray-100">
+        <div className="bg-surface border border-gray-200 rounded-xl divide-y divide-gray-100">
           {shown.map(d => <DealRow key={d.id} d={d} names={names} />)}
         </div>
       )}

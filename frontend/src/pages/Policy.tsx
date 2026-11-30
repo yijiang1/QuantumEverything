@@ -36,7 +36,7 @@ export function StageBar({ stage }: { stage?: BillStage }) {
           <span
             key={s.key}
             title={s.label}
-            className={`h-1.5 flex-1 first:rounded-l-full last:rounded-r-full ${i <= at ? 'bg-teal-600' : 'bg-gray-200'}`}
+            className={`h-1.5 flex-1 first:rounded-l-full last:rounded-r-full ${i <= at ? 'bg-brand-solid' : 'bg-gray-200'}`}
           />
         ))}
       </div>
@@ -52,7 +52,7 @@ function CompanyChips({ slugs, names }: { slugs: string[]; names: Map<string, st
   return (
     <div className="flex flex-wrap gap-1.5">
       {slugs.map(s => (
-        <Link key={s} to={`/companies/${s}`} className="text-xs px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 hover:bg-teal-50 hover:text-teal-700">
+        <Link key={s} to={`/companies/${s}`} className="text-xs px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 hover:bg-brand-50 hover:text-brand-700">
           {names.get(s) ?? s}
         </Link>
       ))}
@@ -64,7 +64,7 @@ function SectionTitle({ icon: Icon, title, note }: { icon: typeof Landmark; titl
   return (
     <div>
       <h2 className="flex items-center gap-2 text-base font-semibold text-gray-900">
-        <Icon className="w-4 h-4 text-teal-600" /> {title}
+        <Icon className="w-4 h-4 text-brand-600" /> {title}
       </h2>
       {note && <p className="text-xs text-gray-500 mt-0.5">{note}</p>}
     </div>
@@ -76,7 +76,7 @@ function ProgramCard({ p, companies, facilities }: { p: PolicyProgram; companies
   const sites = facilities.filter(f => f.program === p.slug)
   const shown = local.slice(0, 6)
   return (
-    <div className="bg-white border border-gray-200 rounded-xl p-4 flex flex-col gap-2">
+    <div className="bg-surface border border-gray-200 rounded-xl p-4 flex flex-col gap-2">
       <div>
         <div className="text-xs text-gray-400 uppercase tracking-wider">{p.jurisdiction} · {p.launched}</div>
         <h3 className="font-medium text-gray-900 leading-snug">{p.name}</h3>
@@ -102,12 +102,12 @@ function ProgramCard({ p, companies, facilities }: { p: PolicyProgram; companies
           <div className="text-xs text-gray-400">Companies based here</div>
           <div className="flex flex-wrap gap-1.5">
             {shown.map(c => (
-              <Link key={c.slug} to={`/companies/${c.slug}`} className="text-xs px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 hover:bg-teal-50 hover:text-teal-700">
+              <Link key={c.slug} to={`/companies/${c.slug}`} className="text-xs px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 hover:bg-brand-50 hover:text-brand-700">
                 {c.name}
               </Link>
             ))}
             {local.length > shown.length && (
-              <Link to="/companies" className="text-xs px-2 py-0.5 text-gray-500 hover:text-teal-700">
+              <Link to="/companies" className="text-xs px-2 py-0.5 text-gray-500 hover:text-brand-700">
                 +{local.length - shown.length} more
               </Link>
             )}
@@ -116,11 +116,11 @@ function ProgramCard({ p, companies, facilities }: { p: PolicyProgram; companies
       )}
       {sites.length > 0 && (
         <div className="text-xs text-gray-500">
-          <Link to="/facilities" className="text-gray-400 hover:text-teal-700">Facilities:</Link>{' '}
+          <Link to="/facilities" className="text-gray-400 hover:text-brand-700">Facilities:</Link>{' '}
           {sites.map(f => f.name).join('; ')}
         </div>
       )}
-      <a href={p.source_url} target="_blank" rel="noopener noreferrer" className="mt-auto pt-1 text-xs text-teal-700 hover:text-teal-800 inline-flex items-center gap-1">
+      <a href={p.source_url} target="_blank" rel="noopener noreferrer" className="mt-auto pt-1 text-xs text-brand-700 hover:text-brand-800 inline-flex items-center gap-1">
         Source: {p.source_name} <ExternalLink className="w-3 h-3" />
       </a>
     </div>
@@ -146,7 +146,7 @@ function ProgramGrid({ programs, companies, facilities }: { programs: PolicyProg
             key={r || 'all'}
             onClick={() => setRegion(r)}
             aria-pressed={region === r}
-            className={`text-xs px-2.5 py-1 rounded-full border ${region === r ? 'bg-teal-600 border-teal-600 text-white' : 'bg-white border-gray-200 text-gray-600 hover:border-teal-300'}`}
+            className={`text-xs px-2.5 py-1 rounded-full border ${region === r ? 'bg-brand-solid border-brand-solid text-on-brand' : 'bg-surface border-gray-200 text-gray-600 hover:border-brand-300'}`}
           >
             {r || 'All'} <span className="opacity-70">{r ? programs.filter(p => regionOf(p) === r).length : programs.length}</span>
           </button>
@@ -161,10 +161,10 @@ function ProgramGrid({ programs, companies, facilities }: { programs: PolicyProg
 
 function BillRow({ a, names }: { a: UsAction; names: Map<string, string> }) {
   return (
-    <div className="bg-white border border-gray-200 rounded-xl p-4 space-y-2">
+    <div className="bg-surface border border-gray-200 rounded-xl p-4 space-y-2">
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
-          <a href={a.url} target="_blank" rel="noopener noreferrer" className="font-medium text-gray-900 hover:text-teal-700 leading-snug">
+          <a href={a.url} target="_blank" rel="noopener noreferrer" className="font-medium text-gray-900 hover:text-brand-700 leading-snug">
             {a.title}
           </a>
           <div className="text-xs text-gray-400 mt-0.5">
@@ -190,7 +190,7 @@ function FederalRegisterList({ docs, names }: { docs: FederalRegisterDoc[]; name
   const [limit, setLimit] = useState(15)
   const shown = docs.filter(d => !type || d.type === type)
   if (!docs.length) {
-    return <p className="text-sm text-gray-500 bg-white border border-gray-200 rounded-xl p-6 text-center">Federal Register documents appear after the first daily data refresh.</p>
+    return <p className="text-sm text-gray-500 bg-surface border border-gray-200 rounded-xl p-6 text-center">Federal Register documents appear after the first daily data refresh.</p>
   }
   return (
     <div className="space-y-3">
@@ -200,19 +200,19 @@ function FederalRegisterList({ docs, names }: { docs: FederalRegisterDoc[]; name
             key={t || 'all'}
             onClick={() => { setType(t); setLimit(15) }}
             aria-pressed={type === t}
-            className={`text-xs px-2.5 py-1 rounded-full border ${type === t ? 'bg-teal-600 border-teal-600 text-white' : 'bg-white border-gray-200 text-gray-600 hover:border-teal-300'}`}
+            className={`text-xs px-2.5 py-1 rounded-full border ${type === t ? 'bg-brand-solid border-brand-solid text-on-brand' : 'bg-surface border-gray-200 text-gray-600 hover:border-brand-300'}`}
           >
             {t || 'All'} <span className="opacity-70">{t ? docs.filter(d => d.type === t).length : docs.length}</span>
           </button>
         ))}
       </div>
-      <div className="bg-white border border-gray-200 rounded-xl divide-y divide-gray-100">
+      <div className="bg-surface border border-gray-200 rounded-xl divide-y divide-gray-100">
         {shown.slice(0, limit).map(d => (
           <div key={d.id} className="p-3 space-y-1">
             <div className="text-xs text-gray-400">
               {formatDay(d.date)} · {d.type}{d.agencies.length ? ` · ${d.agencies.join(', ')}` : ''}
             </div>
-            <a href={d.url} target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-gray-900 hover:text-teal-700">
+            <a href={d.url} target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-gray-900 hover:text-brand-700">
               {d.title}
             </a>
             {d.abstract && <p className="text-xs text-gray-500 line-clamp-2">{d.abstract}</p>}
@@ -221,7 +221,7 @@ function FederalRegisterList({ docs, names }: { docs: FederalRegisterDoc[]; name
         ))}
       </div>
       {shown.length > limit && (
-        <button onClick={() => setLimit(l => l + 15)} className="text-sm text-teal-700 hover:text-teal-800">
+        <button onClick={() => setLimit(l => l + 15)} className="text-sm text-brand-700 hover:text-brand-800">
           Show more ({shown.length - limit} left)
         </button>
       )}
@@ -276,14 +276,14 @@ export default function Policy() {
 
       <section className="space-y-3">
         <SectionTitle icon={Gavel} title="US laws, executive orders and standards" />
-        <div className="bg-white border border-gray-200 rounded-xl divide-y divide-gray-100">
+        <div className="bg-surface border border-gray-200 rounded-xl divide-y divide-gray-100">
           {enacted.map(a => (
             <div key={a.id} className="p-3 sm:flex gap-4">
               <div className="text-xs text-gray-400 sm:w-28 shrink-0 pt-0.5">{a.date ? formatDay(a.date) : ''}</div>
               <div className="space-y-0.5 min-w-0">
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="text-xs px-2 py-0.5 rounded-full bg-gray-100 text-gray-600">{KIND_LABEL[a.kind] ?? a.kind}</span>
-                  <a href={a.url} target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-gray-900 hover:text-teal-700">
+                  <a href={a.url} target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-gray-900 hover:text-brand-700">
                     {a.title}
                   </a>
                 </div>
