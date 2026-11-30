@@ -11,7 +11,7 @@ It is a static site hosted on GitHub Pages. A scheduled GitHub Actions workflow 
 | Overview | Counts, top papers, latest news, companies in the news | All of the below |
 | Papers | Recent quantum papers, searchable, with relevance scores and topic tags | arXiv and OpenAlex, scored by Claude Haiku |
 | Companies | 68 quantum companies with profiles, linked to the papers and news that mention them | `backend/app/companies/seed_companies.json` (curated) |
-| Stocks | The publicly traded companies in the directory, each linking to its live quote | Company directory; quotes open on Yahoo Finance |
+| Stocks | The publicly traded companies in the directory, each with a price-history chart and a link to its live quote | Company directory; charts from TradingView's free widget (delayed); quotes open on Yahoo Finance |
 | Policy | National quantum programs and budgets, US bills and their status, US laws and executive orders, Federal Register rules and notices | `backend/app/policy/*.json` (curated), bill status from govinfo.gov, Federal Register API (both free, no key) |
 | Facilities | National labs, testbeds open to outside researchers, university institutes and company sites, linked to companies and national programs, on a world map | `backend/app/facilities/facilities.json` (curated); map tiles from OpenStreetMap |
 | Funding | Funding rounds, share offerings, IPOs, SPAC mergers and acquisitions, with a yearly total, linked to company profiles | `backend/app/funding/deals.json` (curated, each with a source) |
@@ -54,7 +54,7 @@ The FastAPI server in `backend/app` still runs, but the site no longer uses it. 
 
 ### Stocks
 
-The site doesn't host share prices. Yahoo Finance refuses requests from GitHub's servers, Stooq now needs an API key, and the free plans of other price feeds don't allow their data on a public website. The Stocks page lists every company in the directory that has a `ticker` and links each one to its live quote on Yahoo Finance. None of it is investment advice.
+The site doesn't host share prices. Yahoo Finance refuses requests from GitHub's servers, Stooq now needs an API key, and the free plans of other price feeds don't allow their data on a public website. The Stocks page lists every company in the directory that has a `ticker` and links each one to its live quote on Yahoo Finance. Opening a row loads TradingView's free Symbol Overview widget in the visitor's browser, so the site itself stores no prices. TradingView allows free embedding as long as its attribution stays as designed, so keep the credit line under each chart. Its free widgets carry delayed NYSE and NASDAQ prices but not the LSE, so LSE companies keep only the quote link. None of it is investment advice.
 
 ### Look and theme
 
@@ -97,7 +97,7 @@ python -m pipeline.analyze_topic "drug molecule simulation"
 
 ## Editing content
 
-- **Companies:** edit `backend/app/companies/seed_companies.json`. `aliases` are the exact, case-sensitive names used to link papers and news to a company. Set `ticker` and `exchange` (NYSE, NASDAQ or LSE) to list a company on the Stocks page with a link to its live quote.
+- **Companies:** edit `backend/app/companies/seed_companies.json`. `aliases` are the exact, case-sensitive names used to link papers and news to a company. Set `ticker` and `exchange` (NYSE, NASDAQ or LSE) to list a company on the Stocks page with a link to its live quote (and a price chart for NYSE and NASDAQ).
 - **Policy:** edit `backend/app/policy/programs.json` (national programs) and `backend/app/policy/us_actions.json` (laws, executive orders, standards and tracked bills). For a bill, set `congress`, `bill_type` and `number`; the daily run fills in its latest action. For a country with no official total (China, Japan), give the reported figure or range and set `funding_basis` to `estimate`; use `proposed` for a recommended figure not yet allocated. A `note` shows under the card.
 - **Facilities:** edit `backend/app/facilities/facilities.json`. `companies` holds company slugs and `program` a slug from `programs.json`. `lat` and `lon` place the pin on the map (town or campus level is fine). Set `confirmed` to false for an entry you haven't checked against a source.
 - **Funding:** edit `backend/app/funding/deals.json`. `company` is the slug of the company that raised money or was bought; `amount` is in millions of `currency` (leave it null to keep a deal out of the yearly total).
