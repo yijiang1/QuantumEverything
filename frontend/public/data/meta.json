@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-11-30T23:56:15+00:00",
+ "generated_at": "2026-12-02T08:31:50+00:00",
  "counts": {
-  "papers": 360,
+  "papers": 372,
   "papers_scored": 0,
-  "news": 72,
+  "news": 92,
   "companies": 68,
   "public_companies": 18,
   "policy_programs": 21,
   "policy_us_actions": 11,
-  "federal_register": 81,
+  "federal_register": 82,
   "facilities": 40,
   "deals": 79,
   "machines": 43,
@@ -16,11 +16,18 @@
   "learn": 70,
   "trend_points": 144,
   "applications": 29,
-  "jobs": 615
+  "jobs": 616
  },
  "last_run": {
-  "arxiv_new": 49,
-  "openalex_new": 4,
+  "errors": [
+   "arXiv 'cat:quant-ph AND abs:\"quantum computing\"': Page request resulted in HTTP 403 (https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph+AND+abs%3A%22quantum+computing%22&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100)",
+   "arXiv 'cat:quant-ph AND abs:\"error correction\"': Page request resulted in HTTP 403 (https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph+AND+abs%3A%22error+correction%22&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100)",
+   "arXiv 'cat:quant-ph AND abs:\"quantum algorithm\"': Page request resulted in HTTP 403 (https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph+AND+abs%3A%22quantum+algorithm%22&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100)",
+   "arXiv 'cat:quant-ph AND (abs:qubit OR abs:qubits)': Page request resulted in HTTP 403 (https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph+AND+%28abs%3Aqubit+OR+abs%3Aqubits%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100)",
+   "arXiv 'cat:quant-ph AND abs:\"quantum machine learning\"': Page request resulted in HTTP 403 (https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph+AND+abs%3A%22quantum+machine+learning%22&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100)"
+  ],
+  "arxiv_new": 0,
+  "openalex_new": 12,
   "papers_hidden": {
    "off_topic": 0,
    "future_date": 0
@@ -37,7 +44,7 @@
   "policy": {
    "bills_refreshed": 6,
    "bills_failed": [],
-   "federal_register_fetched": 4,
+   "federal_register_fetched": 5,
    "federal_register_error": null
   },
   "jobs": {

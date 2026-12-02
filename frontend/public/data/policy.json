@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T23:56:09+00:00",
+ "generated_at": "2026-12-02T08:31:45+00:00",
  "programs": [
   {
    "slug": "us-nqi",
@@ -403,7 +403,7 @@
    "stage": "reported",
    "summary": "Reauthorizes the National Quantum Initiative Act.",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3597",
-   "checked": "2026-11-30",
+   "checked": "2026-12-02",
    "companies": []
   },
   {
@@ -422,7 +422,7 @@
    "stage": "reported",
    "summary": "House version of the reauthorization of the National Quantum Initiative Act.",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8462",
-   "checked": "2026-11-30",
+   "checked": "2026-12-02",
    "companies": []
   },
   {
@@ -441,7 +441,7 @@
    "stage": "committee",
    "summary": "Expands DOE's quantum research program and reauthorizes the National Quantum Information Science Research Centers through FY2030.",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/579",
-   "checked": "2026-11-30",
+   "checked": "2026-12-02",
    "companies": []
   },
   {
@@ -460,7 +460,7 @@
    "stage": "committee",
    "summary": "Sets up a public-private partnership to develop near-term quantum applications.",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3220",
-   "checked": "2026-11-30",
+   "checked": "2026-12-02",
    "companies": []
   },
   {
@@ -479,7 +479,7 @@
    "stage": "committee",
    "summary": "Senate companion to H.R. 3220.",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1344",
-   "checked": "2026-11-30",
+   "checked": "2026-12-02",
    "companies": []
   },
   {
@@ -498,11 +498,25 @@
    "stage": "committee",
    "summary": "Adds quantum technology to the Export-Import Bank's program on China and transformational exports.",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9585",
-   "checked": "2026-11-30",
+   "checked": "2026-12-02",
    "companies": []
   }
  ],
  "federal_register": [
+  {
+   "id": "2026-24372",
+   "title": "Request for Information Regarding Information Technology Exams",
+   "type": "Notice",
+   "subtype": "",
+   "abstract": "The FDIC recognizes and continues to take actions to respond to the rapidly evolving cyber and operational risk landscape for financial institutions. As part of the agency's ongoing work, this request for information and comment seeks public input on how IT examinations could more appropriately focus on significant technology- related risks, more effectively consider financial institutions' management of risks associated with emerging technologies, and support the ability of institutions to experiment with emerging technologies and tools to identify and mitigate new and emerging threats.",
+   "date": "2026-12-01",
+   "agencies": [
+    "Federal Deposit Insurance Corporation"
+   ],
+   "citation": "91 FR 77464",
+   "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24372/request-for-information-regarding-information-technology-exams",
+   "companies": []
+  },
   {
    "id": "2026-23529",
    "title": "Addressing Remote Access to Advanced Semiconductors",
