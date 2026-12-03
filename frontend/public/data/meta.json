@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02T08:31:50+00:00",
+ "generated_at": "2026-12-03T13:08:45+00:00",
  "counts": {
-  "papers": 372,
+  "papers": 464,
   "papers_scored": 0,
-  "news": 92,
+  "news": 112,
   "companies": 68,
   "public_companies": 18,
   "policy_programs": 21,
@@ -16,18 +16,11 @@
   "learn": 70,
   "trend_points": 144,
   "applications": 29,
-  "jobs": 616
+  "jobs": 613
  },
  "last_run": {
-  "errors": [
-   "arXiv 'cat:quant-ph AND abs:\"quantum computing\"': Page request resulted in HTTP 403 (https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph+AND+abs%3A%22quantum+computing%22&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100)",
-   "arXiv 'cat:quant-ph AND abs:\"error correction\"': Page request resulted in HTTP 403 (https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph+AND+abs%3A%22error+correction%22&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100)",
-   "arXiv 'cat:quant-ph AND abs:\"quantum algorithm\"': Page request resulted in HTTP 403 (https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph+AND+abs%3A%22quantum+algorithm%22&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100)",
-   "arXiv 'cat:quant-ph AND (abs:qubit OR abs:qubits)': Page request resulted in HTTP 403 (https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph+AND+%28abs%3Aqubit+OR+abs%3Aqubits%29&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100)",
-   "arXiv 'cat:quant-ph AND abs:\"quantum machine learning\"': Page request resulted in HTTP 403 (https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph+AND+abs%3A%22quantum+machine+learning%22&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100)"
-  ],
-  "arxiv_new": 0,
-  "openalex_new": 12,
+  "arxiv_new": 68,
+  "openalex_new": 24,
   "papers_hidden": {
    "off_topic": 0,
    "future_date": 0
@@ -35,7 +28,7 @@
   "classified": 0,
   "classify_note": "ANTHROPIC_API_KEY not set; papers left unscored",
   "news_sources": {
-   "arXiv quant-ph": 0,
+   "arXiv quant-ph": "HTTP 403",
    "Quantum Computing Report": 10,
    "The Quantum Insider": 10,
    "ScienceDaily": 23

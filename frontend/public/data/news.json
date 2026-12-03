@@ -1,5 +1,205 @@
 [
  {
+  "title": "Creotech Quantum and Merqury Cybersecurity Sign QKD Integration Agreement",
+  "summary": "Insider Brief PRESS RELEASE &#8212; Creotech Quantum S.A., a Warsaw Stock Exchange-listed company developing and commercializing quantum technologies, has signed a Memorandum of Understanding (MoU) with Merqury Cybersecurity Limited, a Malta-based technology company specialising in quantum cybersecurity, cryptographic key management, and network control and monitoring. The partnership will focus on integrating Creotech Quantum’s quantum key [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/12/03/creotech-quantum-merqury-cybersecurity-qkd-integration-agreement/",
+  "published": "Thu, 03 Dec 2026 11:13:38 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796303313.7958236,
+  "id": "10be86cc9c52"
+ },
+ {
+  "title": "Equal1 Appoints Kelyn Brannon as Chief Financial Officer",
+  "summary": "Insider Brief PRESS RELEASE &#8212; Equal1 has announced the appointment of Silicon Valley finance veteran Kelyn Brannon as Chief Financial Officer, bringing on board an executive who has helped take three technology companies public. Her appointment comes as Equal1 strengthens its leadership team to support the global commercialisation of RacQ, its rack-mounted quantum computer. Kelyn [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/12/03/equal1-appoints-kelyn-brannon-chief-financial-officer/",
+  "published": "Thu, 03 Dec 2026 11:02:27 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796303313.7958236,
+  "id": "c2da2e307dfe"
+ },
+ {
+  "title": "DevCo Raises €1.1 Billion to Support Bluefors’ Next Phase of Growth",
+  "summary": "Insider Brief PRESS RELEASE &#8212; DevCo Partners (“DevCo”) has successfully raised €1.1 billion in a new fund structured as a single-asset continuation vehicle to support the next phase of growth for Bluefors, the global leader in ultra-low temperature cooling systems for quantum computing and advanced scientific research. Through the new fund, DevCo further strengthens its [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/12/03/devco-raises-e1-1-billion-to-support-bluefors-next-phase-of-growth/",
+  "published": "Thu, 03 Dec 2026 10:51:51 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796303313.7958236,
+  "id": "697b2671264d"
+ },
+ {
+  "title": "Silent Waves Secures €8 Million to Expand Production Capacity",
+  "summary": "Insider Brief PRESS RELEASE &#8212; Silent Waves, a leading provider of cryogenic amplification and integrated readout solutions for quantum computing, today announces an €8 million funding round to expand its industrial manufacturing capabilities. The round was led by Pléiade Venture and the French Tech Seed fund, managed by Bpifrance on behalf of the French State [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/12/03/silent-waves-secures-e8-million-to-expand-production-capacity/",
+  "published": "Thu, 03 Dec 2026 10:08:31 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796303313.7958236,
+  "id": "13cdf8cfdd81"
+ },
+ {
+  "title": "Leading Tech Companies Back Faster Shift to Post-Quantum Cryptography",
+  "summary": "Insider Brief Eight technology companies backed a U.S. government call to speed the adoption of quantum-resistant security standards after federal officials warned that advances in artificial intelligence could put some cryptographic protections at risk. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said Wednesday (Dec. 2) that organizations should move as soon as possible [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/12/03/leading-tech-companies-back-faster-shift-to-post-quantum-cryptography/",
+  "published": "Thu, 03 Dec 2026 09:49:50 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796303313.7958236,
+  "id": "86b794784f99"
+ },
+ {
+  "title": "EQT-Managed Fund Co-Leads planqc’s Series B as it Pushes Toward Industrial Scale",
+  "summary": "Insider Brief An EQT-managed fund is co-leading a financing round for German quantum computing company planqc as it prepares to manufacture its machines at industrial scale and expand overseas. The Scaleup Europe Fund is co-leading the Series B round with Artal Group, which is advised by Invus, and Firgun Ventures, EQT said in an announcement [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/12/03/eqt-managed-fund-co-leads-planqcs-series-b-as-it-pushes-toward-industrial-scale/",
+  "published": "Thu, 03 Dec 2026 09:09:25 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796303313.7958236,
+  "id": "91da111340d5"
+ },
+ {
+  "title": "Alice & Bob Joins HPE-Led Quantum Scaling Alliance",
+  "summary": "Insider Brief PRESS RELEASE &#8212; Alice &#38; Bob, leader in fault-tolerant quantum computing, today announced it has joined the Quantum Scaling Alliance (QSA). Launched by HPE in 2025, the coalition brings together leaders from industry, academia, startups and national labs to make quantum computing scalable and practical. Notably, the organization aligns quantum innovation with the [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/12/03/alice-and-bob-joins-hpe-quantum-scaling-alliance/",
+  "published": "Thu, 03 Dec 2026 08:01:59 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796303313.7958236,
+  "id": "c59e9d2020fc"
+ },
+ {
+  "title": "CleanStart Introduces PQC Readiness Capabilities for Containerized Software",
+  "summary": "Insider Brief PRESS RELEASE &#8212; CleanStart, a provider of verified software artifacts for modern software supply chains, today announced new post-quantum cryptography (PQC) readiness capabilities for containerized software. The capabilities combine cryptographic visibility through CleanSight with PQC-enabled hardened container images, helping organizations identify quantum-vulnerable cryptographic assets and evaluate hardened alternatives for their software foundations. Advances [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/12/03/cleanstart-pqc-readiness-containerized-software/",
+  "published": "Thu, 03 Dec 2026 07:41:06 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796303313.7958236,
+  "id": "2f52f5455b7a"
+ },
+ {
+  "title": "CDimension Launches CHub and Venus MOCVD System for 2D Materials",
+  "summary": "Insider Brief PRESS RELEASE &#8212; CDimension, a semiconductor company advancing two-dimensional (2D) integrated circuits and related technology, today launched CHub, a dedicated business unit built to supply 2D materials and deposition tools to the broader market. Marking its debut, CHub unveiled its flagship Venus MOCVD System, a single-chamber metal-organic chemical vapor deposition system that delivers [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/12/03/cdimension-chub-venus-mocvd-system-2d-materials/",
+  "published": "Thu, 03 Dec 2026 07:32:00 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796303313.7958236,
+  "id": "475849d814ae"
+ },
+ {
+  "title": "Qarakal Quantum Demonstrates Unconditional 68 ns Superconducting Qubit Reset, Cutting QEC Reset Time 45×",
+  "summary": "Qarakal Quantum has achieved a significant breakthrough in quantum computing with an unconditional 68 ns superconducting qubit reset, dramatically reducing the reset time by 45x compared to traditional methods. This new protocol, which eliminates the need for mid-circuit readout or classical feedback, is crucial for accelerating quantum error correction. The technique involves a calibrated flux-modulation pulse to efficiently drain qubit excitations, ensuring consistent ground-state initializati",
+  "link": "https://quantumcomputingreport.com/qarakal-quantum-demonstrates-unconditional-68-ns-superconducting-qubit-reset-cutting-qec-reset-time-45x/",
+  "published": "Thu, 03 Dec 2026 02:17:33 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796303313.7958236,
+  "id": "200eaa85a69b"
+ },
+ {
+  "title": "NEC Demonstrates Japan’s First Outdoor Daytime Free-Space Quantum Key Distribution Over 340 Meters Using CV-QKD",
+  "summary": "NEC has successfully demonstrated Japan's first outdoor, fiber-free quantum key distribution (QKD) during daytime, spanning 340 meters. This continuous-variable QKD (CV-QKD) system operates in various weather conditions, including sunny, cloudy, and rainy, without needing single-photon detectors. This advancement offers a more robust and versatile solution for secure communication in critical infrastructure and lays the groundwork for satellite-to-ground quantum key distribution.\nThe post NEC De",
+  "link": "https://quantumcomputingreport.com/nec-demonstrates-japans-first-outdoor-daytime-free-space-quantum-key-distribution-over-340-meters-using-cv-qkd/",
+  "published": "Thu, 03 Dec 2026 01:53:03 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796303313.7958236,
+  "id": "4695130e7ffc"
+ },
+ {
+  "title": "IBM Details Three-Wave Post-Quantum Cryptography Migration Roadmap Targeting 2029 Enterprise Resilience",
+  "summary": "IBM has unveiled a three-wave roadmap for post-quantum cryptography (PQC) migration, aiming for enterprise-wide resilience against quantum computers by 2029, ahead of NSA deadlines. The plan integrates NIST-standardized PQC algorithms with hardware protection across its platforms and utilizes automated discovery and crypto-agility software. This strategy includes securing data in transit (2027), data at rest (2028), and trust and identity (2028-2029) layers, building on IBM's \"Client Zero\" deplo",
+  "link": "https://quantumcomputingreport.com/ibm-details-three-wave-post-quantum-cryptography-migration-roadmap-targeting-2029-enterprise-resilience/",
+  "published": "Thu, 03 Dec 2026 01:46:02 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796303313.7958236,
+  "id": "db120f1c3ac5"
+ },
+ {
+  "title": "NSA Advises Immediate Acceleration of Post-Quantum Cryptography Transition Ahead of 2027 CNSA 2.0 Procurement Mandate",
+  "summary": "The NSA has issued an urgent advisory for National Security Systems to accelerate migration to post-quantum cryptography (PQC) due to current vulnerabilities and the 2027 CNSA 2.0 procurement mandate. This involves inventorying algorithms, upgrading to TLS 1.3, establishing PQC-capable Certificate Authorities, and reissuing certificates and firmware. The NSA also provided a vendor procurement guide and quick-reference checklist, while reiterating that quantum key distribution (QKD) is not recomm",
+  "link": "https://quantumcomputingreport.com/nsa-advises-immediate-acceleration-of-post-quantum-cryptography-transition-ahead-of-2027-cnsa-2-0-procurement-mandate/",
+  "published": "Thu, 03 Dec 2026 01:45:38 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796303313.7958236,
+  "id": "57d62aeaf7c0"
+ },
+ {
+  "title": "C12 and Isentroniq Launch €3.7 Million ($4.01 Million USD) SPINSCALE Project to Cut Cryogenic Wiring Heat Load 100×",
+  "summary": "C12 Quantum Electronics and Isentroniq have launched the €3.7 million SPINSCALE project, backed by Région Île-de-France, to tackle the cryogenic wiring and thermal limitations hindering quantum processor scaling. The three-year R&#038;D initiative aims to reduce heat load by 100x and develop high-density superconducting flex ribbons for quantum computing. This collaboration seeks to replace conventional cabling with an integrated solution, enabling the development of larger-scale quantum process",
+  "link": "https://quantumcomputingreport.com/c12-and-isentroniq-launch-e3-7-million-4-01-million-usd-spinscale-project-to-cut-cryogenic-wiring-heat-load-100x/",
+  "published": "Thu, 03 Dec 2026 01:05:14 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796303313.7958236,
+  "id": "0c9ddfe40fae"
+ },
+ {
+  "title": "Sparrow Quantum Demonstrates Deterministic Spin–Photon Entanglement Above 90% Fidelity Across All Key Device Metrics",
+  "summary": "Sparrow Quantum, in collaboration with the Niels Bohr Institute and Ruhr-Universität Bochum, has achieved over 90% fidelity in deterministic spin–photon entanglement using a single planar nanophotonic device. This breakthrough, detailed in a preprint on arXiv, demonstrates a significant advance in quantum computing, with the potential to replace hundreds of probabilistic photon sources with a single deterministic one. Sparrow Quantum plans to release its first universal photonic processor in 202",
+  "link": "https://quantumcomputingreport.com/sparrow-quantum-demonstrates-deterministic-spin-photon-entanglement-above-90-fidelity-across-all-key-device-metrics/",
+  "published": "Thu, 03 Dec 2026 00:30:42 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796303313.7958236,
+  "id": "dbfe7f07561c"
+ },
+ {
+  "title": "Sparrow Quantum and Welinq Partner to Integrate Photonic Processors into Multi-Platform Quantum Clusters",
+  "summary": "Sparrow Quantum and Welinq have partnered to integrate Sparrow Quantum's photonic quantum processors with Welinq's optical quantum networking. This collaboration aims to deploy modular, multi-platform quantum processing unit clusters in HPC and data centers. The partnership will focus on developing hardware and software interfaces to enable scalable quantum capacity through modular processors.\nThe post Sparrow Quantum and Welinq Partner to Integrate Photonic Processors into Multi-Platform Quantu",
+  "link": "https://quantumcomputingreport.com/sparrow-quantum-and-welinq-partner-to-integrate-photonic-processors-into-multi-platform-quantum-clusters/",
+  "published": "Thu, 03 Dec 2026 00:16:44 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796303313.7958236,
+  "id": "876ef3f3cf22"
+ },
+ {
+  "title": "Welinq Benchmarks Fault-Tolerant Distributed Lattice Surgery and 10× Faster GPU Error Sampling with NVIDIA CUDA-Q",
+  "summary": "Welinq, in collaboration with researchers, has published benchmarks showing that inter-processor interconnect noise has minimal impact on fault-tolerant logical operations in modular quantum computers. They also achieved a 10x speedup in detector error model (DEM) sampling using NVIDIA CUDA-Q. The research utilizes Entropica Labs' Loom library and a Star-Search heuristic for efficient patch allocation and scheduling.\nThe post Welinq Benchmarks Fault-Tolerant Distributed Lattice Surgery and 10× F",
+  "link": "https://quantumcomputingreport.com/welinq-benchmarks-fault-tolerant-distributed-lattice-surgery-and-10x-faster-gpu-error-sampling-with-nvidia-cuda-q/",
+  "published": "Thu, 03 Dec 2026 00:05:18 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796303313.7958236,
+  "id": "276bd88c4d16"
+ },
+ {
+  "title": "Qubit Pharmaceuticals to Close After Six Years in Quantum Drug Discovery",
+  "summary": "Insider Brief Qubit Pharmaceuticals, a Paris-based startup that used supercomputers and explored quantum computing to discover drugs, is shutting down, according to reports. The company announced the closure in a LinkedIn post after six years of work on quantum simulation and artificial intelligence for drug discovery. &#8220;After 6 years trying to push the boundaries of [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/12/02/qubit-pharmaceuticals-to-close-after-six-years-in-quantum-drug-discovery/",
+  "published": "Wed, 02 Dec 2026 22:04:44 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796303313.7958236,
+  "id": "1e646dd832ad"
+ },
+ {
+  "title": "Quantinuum Demonstrates Real-Time GPU-Decoded Universal Fault-Tolerant Computation on 98-Qubit Helios Processor",
+  "summary": "Quantinuum has achieved a significant breakthrough in quantum computing by demonstrating universal fault-tolerant logical quantum computation on its 98-qubit Helios processor. This involved real-time GPU decoding using NVIDIA technology, enabling the encoding of eight logical qubits within a qLDPC code. The successful execution of several benchmarks, including significant improvements in error correction and logical operation fidelity, marks a crucial step towards scalable fault-tolerant quantum",
+  "link": "https://quantumcomputingreport.com/quantinuum-demonstrates-real-time-gpu-decoded-universal-fault-tolerant-computation-on-98-qubit-helios-processor/",
+  "published": "Wed, 02 Dec 2026 17:27:51 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796303313.7958236,
+  "id": "2a1bbe47643b"
+ },
+ {
+  "title": "Haiqu Launches Orqid Toolkit and Open QECX Exchange Standard for Early Fault-Tolerant Quantum Applications Research",
+  "summary": "Haiqu has launched Orqid, a modular software toolkit, and QECX, an open-source exchange standard, to streamline quantum error correction (QEC) workflows for early fault-tolerant quantum computing (EFTQC). Orqid unifies QEC code design, compilation, noise modeling, and decoding, while QECX provides a machine-readable specification for QEC components. This release aims to simplify the development and testing of fault-tolerant quantum applications.\nThe post Haiqu Launches Orqid Toolkit and Open QEC",
+  "link": "https://quantumcomputingreport.com/haiqu-launches-orqid-toolkit-and-open-qecx-exchange-standard-for-early-fault-tolerant-quantum-applications-research/",
+  "published": "Wed, 02 Dec 2026 16:42:04 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796303313.7958236,
+  "id": "10f26839db1d"
+ },
+ {
   "title": "Allianz CXTT, Multiverse Computing, and IQM Benchmark Unsupervised Quantum Kernels on Real Malware Traffic",
   "summary": "A research collaboration between Allianz CXTT, Multiverse Computing, and IQM Quantum Computers established a benchmark for unsupervised quantum machine learning in detecting malware. They introduced a label-free Pareto optimization framework to evaluate quantum kernels, finding fidelity kernels showed better anomaly detection in simulation, while projected kernels achieved greater geometric separation from classical methods. While not yet demonstrating quantum advantage, the study provides a bas",
   "link": "https://quantumcomputingreport.com/allianz-cxtt-multiverse-computing-and-iqm-benchmark-unsupervised-quantum-kernels-on-real-malware-traffic/",
@@ -696,7 +896,7 @@
   "published": "Mon, 23 Nov 2026 23:46:12 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796200299.4097865,
+  "fetched_at": 1796303313.7958236,
   "id": "3ab016542103"
  },
  {
@@ -706,7 +906,7 @@
   "published": "Mon, 16 Nov 2026 19:20:40 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796200299.4097865,
+  "fetched_at": 1796303313.7958236,
   "id": "d2727c0a8b0e"
  },
  {
@@ -716,7 +916,7 @@
   "published": "Fri, 13 Nov 2026 00:26:41 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796200299.4097865,
+  "fetched_at": 1796303313.7958236,
   "id": "91ae39dd3186"
  },
  {
@@ -726,7 +926,7 @@
   "published": "Wed, 11 Nov 2026 21:35:20 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796200299.4097865,
+  "fetched_at": 1796303313.7958236,
   "id": "e15cdaf63282"
  },
  {
@@ -736,7 +936,7 @@
   "published": "Wed, 04 Nov 2026 22:47:09 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796200299.4097865,
+  "fetched_at": 1796303313.7958236,
   "id": "f8800e3ec056"
  },
  {
@@ -746,7 +946,7 @@
   "published": "Sun, 25 Oct 2026 21:42:48 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796200299.4097865,
+  "fetched_at": 1796303313.7958236,
   "id": "7536d8cf95ef"
  },
  {
@@ -756,7 +956,7 @@
   "published": "Fri, 23 Oct 2026 06:22:55 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796200299.4097865,
+  "fetched_at": 1796303313.7958236,
   "id": "31295dfc3e91"
  },
  {
@@ -766,7 +966,7 @@
   "published": "Mon, 19 Oct 2026 23:02:41 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796200299.4097865,
+  "fetched_at": 1796303313.7958236,
   "id": "d14f6681eb78"
  },
  {
@@ -776,7 +976,7 @@
   "published": "Tue, 13 Oct 2026 05:47:22 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796200299.4097865,
+  "fetched_at": 1796303313.7958236,
   "id": "361040e238ee"
  },
  {
@@ -786,7 +986,7 @@
   "published": "Thu, 01 Oct 2026 09:17:13 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796200299.4097865,
+  "fetched_at": 1796303313.7958236,
   "id": "3eb370930bab"
  },
  {
@@ -796,7 +996,7 @@
   "published": "Wed, 30 Sep 2026 23:06:56 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796200299.4097865,
+  "fetched_at": 1796303313.7958236,
   "id": "e34e7c1a31b9"
  },
  {
@@ -806,7 +1006,7 @@
   "published": "Tue, 29 Sep 2026 08:02:30 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796200299.4097865,
+  "fetched_at": 1796303313.7958236,
   "id": "47977778ffec"
  },
  {
@@ -816,7 +1016,7 @@
   "published": "Fri, 25 Sep 2026 08:45:04 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796200299.4097865,
+  "fetched_at": 1796303313.7958236,
   "id": "f962959d5eb5"
  },
  {
@@ -826,7 +1026,7 @@
   "published": "Tue, 22 Sep 2026 09:17:20 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796200299.4097865,
+  "fetched_at": 1796303313.7958236,
   "id": "80705d52b7c3"
  },
  {
@@ -836,7 +1036,7 @@
   "published": "Sun, 13 Sep 2026 08:03:59 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796200299.4097865,
+  "fetched_at": 1796303313.7958236,
   "id": "17f4dd984af4"
  },
  {
@@ -846,7 +1046,7 @@
   "published": "Sun, 13 Sep 2026 07:22:01 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796200299.4097865,
+  "fetched_at": 1796303313.7958236,
   "id": "72276549d61f"
  },
  {
@@ -856,7 +1056,7 @@
   "published": "Sat, 12 Sep 2026 10:08:20 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796200299.4097865,
+  "fetched_at": 1796303313.7958236,
   "id": "f6bdbbab27b9"
  },
  {
@@ -866,7 +1066,7 @@
   "published": "Fri, 11 Sep 2026 07:52:30 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796200299.4097865,
+  "fetched_at": 1796303313.7958236,
   "id": "0bce200f926e"
  },
  {
@@ -876,7 +1076,7 @@
   "published": "Mon, 31 Aug 2026 09:08:37 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796200299.4097865,
+  "fetched_at": 1796303313.7958236,
   "id": "2ad8efced1fd"
  },
  {
@@ -886,7 +1086,7 @@
   "published": "Sun, 30 Aug 2026 10:08:13 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796200299.4097865,
+  "fetched_at": 1796303313.7958236,
   "id": "17fd5267bb9e"
  },
  {
@@ -896,7 +1096,7 @@
   "published": "Fri, 14 Aug 2026 08:56:01 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796200299.4097865,
+  "fetched_at": 1796303313.7958236,
   "id": "ca4b56a52530"
  },
  {
@@ -906,7 +1106,7 @@
   "published": "Mon, 20 Jul 2026 03:40:09 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796200299.4097865,
+  "fetched_at": 1796303313.7958236,
   "id": "6369bd536783"
  },
  {
@@ -916,7 +1116,7 @@
   "published": "Thu, 02 Jul 2026 02:48:14 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796200299.4097865,
+  "fetched_at": 1796303313.7958236,
   "id": "65363ffd6263"
  }
 ]
