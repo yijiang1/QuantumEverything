@@ -7,6 +7,15 @@ const SOURCE_STYLES: Record<string, string> = {
   'Quantum Computing Report': 'bg-emerald-50 text-emerald-700',
   'The Quantum Insider': 'bg-brand-50 text-brand-600',
 }
+const GOVERNMENT = 'Government'
+const GOVERNMENT_STYLE = 'bg-amber-50 text-amber-700'
+// Filter chip that groups every US agency source (NSA, CISA, NIST, White House, NSF, DARPA).
+const AGENCIES_FILTER = 'US agencies'
+
+function badgeStyle(item: NewsItem) {
+  if (item.category === GOVERNMENT) return GOVERNMENT_STYLE
+  return SOURCE_STYLES[item.source] ?? 'bg-gray-100 text-gray-500'
+}
 
 export function NewsList({ items }: { items: NewsItem[] }) {
   return (
@@ -21,7 +30,7 @@ export function NewsList({ items }: { items: NewsItem[] }) {
         >
           <div className="flex-1 min-w-0">
             <div className="flex items-center gap-2 mb-1.5 flex-wrap">
-              <span className={`text-xs px-2 py-0.5 rounded-full ${SOURCE_STYLES[item.source] ?? 'bg-gray-100 text-gray-500'}`}>
+              <span className={`text-xs px-2 py-0.5 rounded-full ${badgeStyle(item)}`}>
                 {item.source}
               </span>
               {item.published && <span className="text-xs text-gray-400">{formatDate(item.published)}</span>}
@@ -43,15 +52,20 @@ export default function News() {
   const { data: meta } = useData(() => loadData<Meta>('meta.json'))
   const [source, setSource] = useState('')
 
-  const sources = news ? Array.from(new Set(news.map(n => n.source))) : []
-  const items = news ? news.filter(n => !source || n.source === source) : []
+  const hasAgencies = !!news?.some(n => n.category === GOVERNMENT)
+  const sources = news
+    ? [...Array.from(new Set(news.filter(n => n.category !== GOVERNMENT).map(n => n.source))), ...(hasAgencies ? [AGENCIES_FILTER] : [])]
+    : []
+  const items = news
+    ? news.filter(n => !source || (source === AGENCIES_FILTER ? n.category === GOVERNMENT : n.source === source))
+    : []
 
   return (
     <div className="space-y-5">
       <div>
         <h1 className="text-2xl font-bold text-gray-900">Quantum News</h1>
         <p className="text-gray-500 text-sm">
-          Industry and research headlines, refreshed daily.
+          Industry, research and US agency headlines, refreshed daily.
           {meta && ` Updated ${formatDate(meta.generated_at)}.`}
         </p>
       </div>

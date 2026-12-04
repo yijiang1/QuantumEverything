@@ -13,7 +13,8 @@ company matching, then writes JSON back for the site:
     papers.json     every paper seen (skipped ones kept as stubs for de-duplication)
     news.json       latest news items, merged with earlier runs
     companies.json  company directory with paper and news links
-    policy.json     national programs, US actions and Federal Register items (see policy.py)
+    policy.json     national programs, US actions, Federal Register items and agency
+                    announcements (see policy.py)
     facilities.json labs, testbeds, institutes and company sites (curated)
     deals.json      funding rounds, acquisitions, SPACs and IPOs (curated, see curated.py)
     hardware.json   quantum computers and roadmap milestones (curated)
@@ -270,7 +271,8 @@ async def main(offline: bool) -> None:
     papers = export_papers()
     news = await refresh_news(_read("news.json", []), offline, status)
     companies = export_companies(news)
-    policy_data, status["policy"] = policy.refresh(companies, _read("policy.json", {}), offline)
+    policy_data, status["policy"] = policy.refresh(
+        companies, _read("policy.json", {}), offline, news=news, news_time=_news_time)
     facilities = export_facilities(companies, policy_data["programs"])
     deals = curated.export_deals(companies)
     hardware = curated.export_hardware(companies)
@@ -292,6 +294,7 @@ async def main(offline: bool) -> None:
             "policy_programs": len(policy_data["programs"]),
             "policy_us_actions": len(policy_data["us_actions"]),
             "federal_register": len(policy_data["federal_register"]),
+            "agency_news": len(policy_data["agency_news"]),
             "facilities": len(facilities),
             "deals": len(deals),
             "machines": sum(1 for h in hardware if h.get("kind") == "machine"),

@@ -85,11 +85,23 @@ export interface FederalRegisterDoc {
   companies: string[]
 }
 
+/** A quantum or post-quantum announcement from a US agency (NSA, CISA, NIST, White House, NSF, DARPA) */
+export interface AgencyNewsItem {
+  id: string
+  title: string
+  summary: string
+  link: string
+  published: string
+  source: string
+  companies: string[]
+}
+
 export interface PolicyData {
   generated_at: string
   programs: PolicyProgram[]
   us_actions: UsAction[]
   federal_register: FederalRegisterDoc[]
+  agency_news?: AgencyNewsItem[]
 }
 
 export function loadPolicy(): Promise<PolicyData> {

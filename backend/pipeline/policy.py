@@ -11,6 +11,10 @@ Three parts, all from free public sources that need no API key:
     federal_register  recent Federal Register documents (rules, proposed rules,
                     notices, presidential documents) that mention quantum
                     technology, from the Federal Register API.
+    agency_news     quantum and post-quantum announcements from US agencies (NSA,
+                    CISA, NIST, White House, NSF, DARPA), taken from the news items
+                    in the "Government" category (see app/news/tracker.py). Kept
+                    across runs, so they stay here after they age off the News page.
 
 Companies are linked to Federal Register documents and bills that name them,
 using the same alias matching as papers and news.
@@ -40,6 +44,8 @@ FR_FIELDS = ["title", "type", "abstract", "document_number", "html_url", "public
 FR_FIRST_YEARS = 3   # look-back on the first run
 FR_UPDATE_DAYS = 45  # look-back on later runs
 FR_MAX = 300
+AGENCY_NEWS_MAX = 150
+AGENCY_CATEGORY = "Government"
 
 BILLSTATUS_URL = "https://www.govinfo.gov/bulkdata/BILLSTATUS/{congress}/{type}/BILLSTATUS-{congress}{type}{number}.xml"
 CONGRESS_URL = "https://www.congress.gov/bill/{congress}th-congress/{chamber}/{number}"
@@ -175,6 +181,17 @@ def merge_fr(old: list[dict], new: list[dict]) -> list[dict]:
     return sorted(merged.values(), key=lambda d: (d.get("date") or "", d["id"]), reverse=True)[:FR_MAX]
 
 
+# ── Agency announcements ─────────────────────────────────────────────────────
+
+def merge_agency_news(old: list[dict], news: list[dict], sort_key) -> list[dict]:
+    """Earlier agency items plus this run's, newest first. sort_key orders a news item by time."""
+    merged = {d["id"]: d for d in old}
+    for item in news:
+        if item.get("category") == AGENCY_CATEGORY and item.get("id"):
+            merged[item["id"]] = {k: item.get(k, "") for k in ("id", "title", "summary", "link", "published", "source")}
+    return sorted(merged.values(), key=sort_key, reverse=True)[:AGENCY_NEWS_MAX]
+
+
 # ── Company links ────────────────────────────────────────────────────────────
 
 def link_companies(items: list[dict], companies: list[dict], fields: tuple[str, ...]) -> None:
@@ -190,7 +207,8 @@ def link_companies(items: list[dict], companies: list[dict], fields: tuple[str, 
 # ── Entry point ──────────────────────────────────────────────────────────────
 
 def refresh(companies: list[dict], previous: dict | None, offline: bool,
-            client: httpx.Client | None = None) -> tuple[dict, dict]:
+            client: httpx.Client | None = None, news: list[dict] | None = None,
+            news_time=None) -> tuple[dict, dict]:
     previous = previous or {}
     programs, actions = load_curated()
     status = {"bills_refreshed": 0, "bills_failed": [], "federal_register_fetched": None,
@@ -224,12 +242,18 @@ def refresh(companies: list[dict], previous: dict | None, offline: bool,
         if own_client and client is not None:
             client.close()
 
+    agency = merge_agency_news(previous.get("agency_news") or [], news or [],
+                               news_time or (lambda d: d.get("published") or ""))
+    status["agency_news"] = len(agency)
+
     link_companies(fr, companies, ("title", "abstract"))
     link_companies(actions, companies, ("title", "summary"))
+    link_companies(agency, companies, ("title", "summary"))
     payload = {
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "programs": programs,
         "us_actions": actions,
         "federal_register": fr,
+        "agency_news": agency,
     }
     return payload, status
