@@ -1,5 +1,205 @@
 [
  {
+  "title": "Abu Dhabi Launches Government Post-Quantum Security Readiness Programme",
+  "summary": "Insider Brief PRESS RELEASE &#8212; The Department of Government Enablement (DGE) has launched a new program with QuantumGate, part of the Advanced Technology Research Council (ATRC), to help Abu Dhabi Government entities prepare for emerging cybersecurity challenges posed by advances in quantum computing. Under the guidance of the UAE Cyber Security Council, the initiative will [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme/",
+  "published": "Fri, 04 Dec 2026 18:29:09 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796413041.7973285,
+  "id": "40525c32e8b2"
+ },
+ {
+  "title": "Florida State University Opens Quantum Networking Testbed",
+  "summary": "Insider Brief Florida State University (FSU) is set to hold a ribbon-cutting today for a research platform that could help establish the base for the next generation of quantum communications, Florida Politics reported. The university refers to the project as FSU-QNet and describes it as the first multi-node, heterogeneous quantum networking testbed in Florida. According [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/12/04/fsu-quantum-communications-research-testbed/",
+  "published": "Fri, 04 Dec 2026 15:26:56 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796413041.7973285,
+  "id": "ba16fb080646"
+ },
+ {
+  "title": "Room-Temperature ‘Spooky Action’ May Lead to More Efficient Quantum Sensors",
+  "summary": "Insider Brief PRESS RELEASE &#8212; Quantum entanglement is one of the most remarkable features of quantum mechanics. When two particles become entangled, they share a special connection, which was famously described as “spooky action at a distance” by Albert Einstein. Measuring one particle reveals information about the other, no matter how far apart they are. [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/12/04/room-temperature-spooky-action-may-lead-to-more-efficient-quantum-sensors/",
+  "published": "Fri, 04 Dec 2026 14:13:45 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796413041.7973285,
+  "id": "2f6cd0de69b4"
+ },
+ {
+  "title": "IBM Supports NSA Call to Accelerate Post-Quantum Cryptography Migration",
+  "summary": "Insider Brief PRESS RELEASE &#8212; IBM (NYSE: IBM) strongly supports the NSA&#8216;s directive to accelerate the transition to post-quantum cryptography. We already know that AI is helping find newer and faster attacks than previously understood, in addition to the &#8220;harvest now, decrypt later&#8221; attacks that are already underway. The work to replace cryptography must start now, [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration/",
+  "published": "Fri, 04 Dec 2026 13:10:26 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796413041.7973285,
+  "id": "e67c7a4ca961"
+ },
+ {
+  "title": "EigenQ and Silicon Valley Acquisition Corp. Announce Effectiveness of Form S-4 Registration Statement",
+  "summary": "Insider Brief PRESS RELEASE &#8212; EigenQ, Inc. (&#8220;EigenQ&#8221;) and Silicon Valley Acquisition Corp. (Nasdaq: SVAQ) (&#8220;SVAQ&#8221;) today announced that the U.S. Securities and Exchange Commission (the &#8220;SEC&#8221;) has declared effective the registration statement on Form S-4 (the &#8220;Registration Statement&#8221;) relating to their previously announced proposed business combination (the &#8220;Business Combination&#8221;) on December 3, 2026. The [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/12/04/eigenq-svaq-business-combination-sec-registration/",
+  "published": "Fri, 04 Dec 2026 12:59:11 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796413041.7973285,
+  "id": "f866d26dccbd"
+ },
+ {
+  "title": "VTT Is Building a €500 Million Chip and Quantum Hub in Finland",
+  "summary": "Insider Brief PRESS RELEASE &#8212; The largest project in VTT’s history will establish a chip and quantum technology hub in Finland, strengthening the country’s position in global competition and giving companies access to a growing market. At the VTT Kvanttinova Hub cleanroom, companies will be able to develop specialised chips and pilot their technologies as [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/12/04/vtt-is-building-a-e500-million-chip-and-quantum-hub-in-finland/",
+  "published": "Fri, 04 Dec 2026 10:30:36 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796413041.7973285,
+  "id": "051460ac5108"
+ },
+ {
+  "title": "PQShield Opens Early Access to PQInsight for PQC Readiness Assessments",
+  "summary": "Insider Brief PRESS RELEASE &#8212; Post-quantum cryptography (PQC) company PQShield today announced early access for select customers to PQInsight, an enterprise platform designed to replace subjective risk scores with an evidence-based measure of cryptographic strength, recovery speed, and remediation priorities. The launch comes amid urgent calls from global agencies and tech leaders to accelerate PQC [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/12/04/pqshield-pqinsight-early-access-pqc-readiness/",
+  "published": "Fri, 04 Dec 2026 09:56:20 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796413041.7973285,
+  "id": "383c3f9f9597"
+ },
+ {
+  "title": "Why ‘Quantum Washing’ is a Procurement Risk and How to Spot it",
+  "summary": "Insider Brief “Quantum” is now used to sell everything from dishwasher detergent to cybersecurity software that protects vital data. On a box of detergent, it’s a brand name. In a pitch for cybersecurity products, it can suggest a level of protection a buyer may have trouble verifying. A cybersecurity vendor can call its product “quantum-safe” [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/12/04/why-quantum-washing-is-a-procurement-risk-and-how-to-spot-it/",
+  "published": "Fri, 04 Dec 2026 09:34:34 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796413041.7973285,
+  "id": "a04b147673e2"
+ },
+ {
+  "title": "SEALSQ Provides Update regarding its LOI to Acquire QuintessenceLabs",
+  "summary": "Insider Brief PRESS RELEASE &#8212; SEALSQ Corp (Nasdaq: LAES, Euronext Growth Paris: LAES), (“SEALSQ” or “Company”), a developer of secure semiconductors, PKI, and Post-Quantum technology hardware and software products, today provided an update on the previously announced non-binding letter of intent (the “LOI”) signed on November 18, 2026 with QuintessenceLabs Pty. Ltd. (“QuintessenceLabs”), an Australian [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/12/04/sealsq-updates-proposed-quintessencelabs-acquisition/",
+  "published": "Fri, 04 Dec 2026 08:59:15 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796413041.7973285,
+  "id": "18304226c8e7"
+ },
+ {
+  "title": "Creotech Quantum Secures PLN 11 Million for Next-Generation QKD system Development",
+  "summary": "Insider Brief PRESS RELEASE &#8212; Creotech Quantum S.A., a Warsaw Stock Exchange-listed company developing quantum technologies, has signed an agreement to carry out a research and development project focused on a secure communications system combining Quantum Key Distribution (QKD) with Post-Quantum Cryptography (PQC). The value of the agreement attributable to the Company amounts to nearly [&#8230;]",
+  "link": "https://thequantuminsider.com/2026/12/04/creotech-quantum-pln-11-million-qkd-pqc-development/",
+  "published": "Fri, 04 Dec 2026 08:46:26 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796413041.7973285,
+  "id": "c41d18636943"
+ },
+ {
+  "title": "Silent Waves Raises €8 Million ($8.65 Million USD) to Expand Cryogenic Quantum Amplifier Production Capacity by 5×",
+  "summary": "Silent Waves, a Grenoble-based company specializing in cryogenic amplification, has secured €8 million ($8.65 million USD) in funding. This investment will be used to construct L’Arsenal, a new cleanroom facility. This expansion aims to increase the production capacity of their Traveling Wave Parametric Amplifiers by five times, addressing a key bottleneck in the superconducting qubit ecosystem.\nThe post Silent Waves Raises €8 Million ($8.65 Million USD) to Expand Cryogenic Quantum Amplifier Pro",
+  "link": "https://quantumcomputingreport.com/silent-waves-raises-e8-million-8-65-million-usd-to-expand-cryogenic-quantum-amplifier-production-capacity-by-5x/",
+  "published": "Fri, 04 Dec 2026 04:03:00 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796413041.7973285,
+  "id": "52af3c5cf399"
+ },
+ {
+  "title": "DevCo Partners Raises €1.1 Billion (1.19 Billion USD) Continuation Fund to Back Bluefors Expansion",
+  "summary": "DevCo Partners has successfully raised €1.1 billion (1.19 billion USD) in a continuation fund to further support the expansion of Bluefors, a Finnish manufacturer of dilution refrigerators. This investment, led by Blackstone Strategic Partners and Coller EQT, will allow Bluefors to continue its growth in providing ultra-low-temperature systems for quantum computing and other research. The deal highlights strong investor confidence in companies that provide essential infrastructure for the growin",
+  "link": "https://quantumcomputingreport.com/devco-partners-raises-e1-1-billion-1-19-billion-usd-continuation-fund-to-back-bluefors-expansion/",
+  "published": "Fri, 04 Dec 2026 03:49:38 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796413041.7973285,
+  "id": "a28f67cf0762"
+ },
+ {
+  "title": "Bluefors Integrates YQuantum 12-Channel Cryogenic Filter Arrays into Quantum I/O Wiring",
+  "summary": "Bluefors has integrated YQuantum's 12-channel cryogenic filter arrays into its Quantum I/O wiring, offering a cryogenically validated flux-control filtering solution for high-density wiring systems. This integration addresses the challenges of scaling superconducting processors by consolidating filter channels, reducing mechanical interconnects, and simplifying installation. The YQ-HD12LPF-1G filter arrays provide excellent RF performance, thermal design, and minimal resistive heating, enhancing",
+  "link": "https://quantumcomputingreport.com/bluefors-integrates-yquantum-12-channel-cryogenic-filter-arrays-into-quantum-i-o-wiring/",
+  "published": "Fri, 04 Dec 2026 03:13:53 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796413041.7973285,
+  "id": "3a5b1bda6a2c"
+ },
+ {
+  "title": "IonQ and C-DAC Sign MoU to Explore Trapped-Ion Quantum Access on India’s Qniverse Platform",
+  "summary": "IonQ and India's C-DAC have signed an MoU to explore integrating IonQ's trapped-ion quantum processors into C-DAC's Qniverse platform. This collaboration aims to provide over 15,000 Indian researchers, students, and government users with broader access to quantum hardware. The partnership will also involve joint research, training, and hybrid quantum-classical high-performance computing.\nThe post IonQ and C-DAC Sign MoU to Explore Trapped-Ion Quantum Access on India’s Qniverse Platform appeared ",
+  "link": "https://quantumcomputingreport.com/ionq-and-c-dac-sign-mou-to-explore-trapped-ion-quantum-access-on-indias-qniverse-platform/",
+  "published": "Fri, 04 Dec 2026 02:55:13 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796413041.7973285,
+  "id": "0a92daf3ee23"
+ },
+ {
+  "title": "ParityQC Adapts Parity Twine Compilation to Co-Optimize Atom Transport, Gate Count, and Depth on Neutral-Atom Processors",
+  "summary": "ParityQC has enhanced its Parity Twine Network (PTN) compilation framework for neutral-atom quantum processors, optimizing gate count, circuit depth, and atom transport. This new framework significantly reduces two-qubit operations and boosts circuit fidelity, as demonstrated on a 30-qubit quantum Fourier transform. The advancements leverage CZSWAP gates and innovative block-parallel optimistic QFT to improve performance in quantum computing.\nThe post ParityQC Adapts Parity Twine Compilation to ",
+  "link": "https://quantumcomputingreport.com/parityqc-adapts-parity-twine-compilation-to-co-optimize-atom-transport-gate-count-and-depth-on-neutral-atom-processors/",
+  "published": "Fri, 04 Dec 2026 02:38:51 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796413041.7973285,
+  "id": "f2c057af6311"
+ },
+ {
+  "title": "ParityQC and University of Innsbruck Chart NISQ-to-Fault-Tolerance Roadmap for Exchange-Only Spin Qubits",
+  "summary": "ParityQC and the University of Innsbruck have developed a roadmap for exchange-only (EO) semiconductor spin qubits, outlining their potential from near-term applications to fault-tolerant quantum computing. Their research demonstrates that EO qubits can efficiently execute quantum algorithms, with significant reductions in pulse count and circuit depth for near-term algorithms like QFT and QAOA. While current error rates pose challenges for immediate utility-scale fault-tolerant simulations, the",
+  "link": "https://quantumcomputingreport.com/parityqc-and-university-of-innsbruck-chart-nisq-to-fault-tolerance-roadmap-for-exchange-only-spin-qubits/",
+  "published": "Fri, 04 Dec 2026 02:19:21 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796413041.7973285,
+  "id": "4f85c17a1cdc"
+ },
+ {
+  "title": "ParityQC and University of Innsbruck Design 99.9%-Fidelity Native Neutral-Atom iSWAP Gates via Dipolar Interactions",
+  "summary": "Researchers at ParityQC and the University of Innsbruck have developed a new method for creating high-fidelity iSWAP and XY exchange gates on neutral-atom quantum processors. This technique uses dipolar interactions between Rydberg levels, offering an alternative to traditional Rydberg-blockade CZ gates. This advancement could lead to more efficient quantum circuits for various applications, including quantum Fourier transforms and error correction.\nThe post ParityQC and University of Innsbruck ",
+  "link": "https://quantumcomputingreport.com/parityqc-and-university-of-innsbruck-design-99-9-fidelity-native-neutral-atom-iswap-gates-via-dipolar-interactions/",
+  "published": "Fri, 04 Dec 2026 02:05:50 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796413041.7973285,
+  "id": "eb1c119ea4d1"
+ },
+ {
+  "title": "ParityQC and University of Innsbruck Demonstrate Globally Driven Neutral-Atom Optimization Using Anchor Atoms",
+  "summary": "ParityQC and the University of Innsbruck have demonstrated a new method for combinatorial optimization on a neutral-atom quantum annealer. They used \"anchor\" atoms to create programmable, distance-dependent energy shifts, eliminating the need for complex local laser addressing. This advancement simplifies the optical control for scaling analog neutral-atom optimizers and has implications for 3D tweezer layouts.\nThe post ParityQC and University of Innsbruck Demonstrate Globally Driven Neutral-Ato",
+  "link": "https://quantumcomputingreport.com/parityqc-and-university-of-innsbruck-demonstrate-globally-driven-neutral-atom-optimization-using-anchor-atoms/",
+  "published": "Fri, 04 Dec 2026 01:58:38 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796413041.7973285,
+  "id": "06f6e698ffc0"
+ },
+ {
+  "title": "Pasqal Validates Neutral-Atom Quantum Graph Features for Molecular Machine Learning at NeurIPS 2026",
+  "summary": "Pasqal researchers have developed quantum graph features (QGFs) from neutral-atom dynamics for molecular machine learning, presenting their findings at NeurIPS 2026. These QGFs, derived from mapping molecular graphs onto atom registers and measuring correlations, have been benchmarked against classical methods and tested on hardware. While showing modest gains, the study establishes hardware-measured Rydberg correlations as valuable complementary structural inputs for graph neural networks and t",
+  "link": "https://quantumcomputingreport.com/pasqal-validates-neutral-atom-quantum-graph-features-for-molecular-machine-learning-at-neurips-2026/",
+  "published": "Fri, 04 Dec 2026 01:48:36 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796413041.7973285,
+  "id": "dc09022f967b"
+ },
+ {
+  "title": "ParityQC, Pasqal, and Thales Launch €4 Million ($4.3 Million USD) CoPaNA Fault-Tolerant Neutral-Atom Project Under European Defence Fund",
+  "summary": "The CoPaNA project, a €4 million initiative funded by the European Defence Fund, has been launched by ParityQC, Pasqal, and Thales Nederland. This 36-month project aims to develop an architectural blueprint for scalable, fault-tolerant quantum computers for defense simulations and cybersecurity. Pasqal will lead hardware integration, ParityQC will provide error-correcting codes and architecture, and Thales Nederland will define defense use cases.\nThe post ParityQC, Pasqal, and Thales Launch €4 M",
+  "link": "https://quantumcomputingreport.com/parityqc-pasqal-and-thales-launch-e4-million-4-3-million-usd-copana-fault-tolerant-neutral-atom-project-under-european-defence-fund/",
+  "published": "Fri, 04 Dec 2026 01:32:00 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796413041.7973285,
+  "id": "809a32d3c899"
+ },
+ {
   "title": "Creotech Quantum and Merqury Cybersecurity Sign QKD Integration Agreement",
   "summary": "Insider Brief PRESS RELEASE &#8212; Creotech Quantum S.A., a Warsaw Stock Exchange-listed company developing and commercializing quantum technologies, has signed a Memorandum of Understanding (MoU) with Merqury Cybersecurity Limited, a Malta-based technology company specialising in quantum cybersecurity, cryptographic key management, and network control and monitoring. The partnership will focus on integrating Creotech Quantum’s quantum key [&#8230;]",
   "link": "https://thequantuminsider.com/2026/12/03/creotech-quantum-merqury-cybersecurity-qkd-integration-agreement/",
@@ -896,7 +1096,7 @@
   "published": "Mon, 23 Nov 2026 23:46:12 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796303313.7958236,
+  "fetched_at": 1796413041.7973285,
   "id": "3ab016542103"
  },
  {
@@ -906,7 +1106,7 @@
   "published": "Mon, 16 Nov 2026 19:20:40 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796303313.7958236,
+  "fetched_at": 1796413041.7973285,
   "id": "d2727c0a8b0e"
  },
  {
@@ -916,7 +1116,7 @@
   "published": "Fri, 13 Nov 2026 00:26:41 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796303313.7958236,
+  "fetched_at": 1796413041.7973285,
   "id": "91ae39dd3186"
  },
  {
@@ -926,7 +1126,7 @@
   "published": "Wed, 11 Nov 2026 21:35:20 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796303313.7958236,
+  "fetched_at": 1796413041.7973285,
   "id": "e15cdaf63282"
  },
  {
@@ -936,7 +1136,7 @@
   "published": "Wed, 04 Nov 2026 22:47:09 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796303313.7958236,
+  "fetched_at": 1796413041.7973285,
   "id": "f8800e3ec056"
  },
  {
@@ -946,7 +1146,7 @@
   "published": "Sun, 25 Oct 2026 21:42:48 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796303313.7958236,
+  "fetched_at": 1796413041.7973285,
   "id": "7536d8cf95ef"
  },
  {
@@ -956,7 +1156,7 @@
   "published": "Fri, 23 Oct 2026 06:22:55 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796303313.7958236,
+  "fetched_at": 1796413041.7973285,
   "id": "31295dfc3e91"
  },
  {
@@ -966,7 +1166,7 @@
   "published": "Mon, 19 Oct 2026 23:02:41 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796303313.7958236,
+  "fetched_at": 1796413041.7973285,
   "id": "d14f6681eb78"
  },
  {
@@ -976,7 +1176,7 @@
   "published": "Tue, 13 Oct 2026 05:47:22 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796303313.7958236,
+  "fetched_at": 1796413041.7973285,
   "id": "361040e238ee"
  },
  {
@@ -986,7 +1186,7 @@
   "published": "Thu, 01 Oct 2026 09:17:13 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796303313.7958236,
+  "fetched_at": 1796413041.7973285,
   "id": "3eb370930bab"
  },
  {
@@ -996,7 +1196,7 @@
   "published": "Wed, 30 Sep 2026 23:06:56 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796303313.7958236,
+  "fetched_at": 1796413041.7973285,
   "id": "e34e7c1a31b9"
  },
  {
@@ -1006,7 +1206,7 @@
   "published": "Tue, 29 Sep 2026 08:02:30 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796303313.7958236,
+  "fetched_at": 1796413041.7973285,
   "id": "47977778ffec"
  },
  {
@@ -1016,7 +1216,7 @@
   "published": "Fri, 25 Sep 2026 08:45:04 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796303313.7958236,
+  "fetched_at": 1796413041.7973285,
   "id": "f962959d5eb5"
  },
  {
@@ -1026,7 +1226,7 @@
   "published": "Tue, 22 Sep 2026 09:17:20 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796303313.7958236,
+  "fetched_at": 1796413041.7973285,
   "id": "80705d52b7c3"
  },
  {
@@ -1036,7 +1236,7 @@
   "published": "Sun, 13 Sep 2026 08:03:59 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796303313.7958236,
+  "fetched_at": 1796413041.7973285,
   "id": "17f4dd984af4"
  },
  {
@@ -1046,7 +1246,7 @@
   "published": "Sun, 13 Sep 2026 07:22:01 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796303313.7958236,
+  "fetched_at": 1796413041.7973285,
   "id": "72276549d61f"
  },
  {
@@ -1056,7 +1256,7 @@
   "published": "Sat, 12 Sep 2026 10:08:20 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796303313.7958236,
+  "fetched_at": 1796413041.7973285,
   "id": "f6bdbbab27b9"
  },
  {
@@ -1066,7 +1266,7 @@
   "published": "Fri, 11 Sep 2026 07:52:30 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796303313.7958236,
+  "fetched_at": 1796413041.7973285,
   "id": "0bce200f926e"
  },
  {
@@ -1076,7 +1276,7 @@
   "published": "Mon, 31 Aug 2026 09:08:37 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796303313.7958236,
+  "fetched_at": 1796413041.7973285,
   "id": "2ad8efced1fd"
  },
  {
@@ -1086,7 +1286,7 @@
   "published": "Sun, 30 Aug 2026 10:08:13 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796303313.7958236,
+  "fetched_at": 1796413041.7973285,
   "id": "17fd5267bb9e"
  },
  {
@@ -1096,7 +1296,7 @@
   "published": "Fri, 14 Aug 2026 08:56:01 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796303313.7958236,
+  "fetched_at": 1796413041.7973285,
   "id": "ca4b56a52530"
  },
  {
@@ -1106,7 +1306,7 @@
   "published": "Mon, 20 Jul 2026 03:40:09 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796303313.7958236,
+  "fetched_at": 1796413041.7973285,
   "id": "6369bd536783"
  },
  {
@@ -1116,7 +1316,7 @@
   "published": "Thu, 02 Jul 2026 02:48:14 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796303313.7958236,
+  "fetched_at": 1796413041.7973285,
   "id": "65363ffd6263"
  }
 ]

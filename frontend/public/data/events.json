@@ -1,19 +1,5 @@
 [
  {
-  "id": "eqtc-2026",
-  "name": "European Quantum Technologies Conference (EQTC) 2026",
-  "start": "2026-11-30",
-  "end": "2026-12-03",
-  "city": "Dublin",
-  "country": "Ireland",
-  "format": "in_person",
-  "kind": "government",
-  "url": "https://irish-presidency.consilium.europa.eu/en/events/european-quantum-technologies-conference-eqtc-2026/",
-  "source_url": "https://irish-presidency.consilium.europa.eu/en/events/european-quantum-technologies-conference-eqtc-2026/",
-  "confirmed": false,
-  "note": "Quantum Flagship event organised by ICHEC; dates read on the Irish EU Council Presidency listing, no standalone event site found"
- },
- {
   "id": "q2b-chicago-2026",
   "name": "Q2B26 x Chicago Quantum Summit",
   "start": "2026-12-08",
