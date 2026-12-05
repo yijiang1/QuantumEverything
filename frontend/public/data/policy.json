@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T19:37:27+00:00",
+ "generated_at": "2026-12-05T01:25:30+00:00",
  "programs": [
   {
    "slug": "us-nqi",
@@ -403,7 +403,7 @@
    "stage": "reported",
    "summary": "Reauthorizes the National Quantum Initiative Act.",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3597",
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "companies": []
   },
   {
@@ -422,7 +422,7 @@
    "stage": "reported",
    "summary": "House version of the reauthorization of the National Quantum Initiative Act.",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8462",
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "companies": []
   },
   {
@@ -441,7 +441,7 @@
    "stage": "committee",
    "summary": "Expands DOE's quantum research program and reauthorizes the National Quantum Information Science Research Centers through FY2030.",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/579",
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "companies": []
   },
   {
@@ -460,7 +460,7 @@
    "stage": "committee",
    "summary": "Sets up a public-private partnership to develop near-term quantum applications.",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3220",
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "companies": []
   },
   {
@@ -479,7 +479,7 @@
    "stage": "committee",
    "summary": "Senate companion to H.R. 3220.",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1344",
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "companies": []
   },
   {
@@ -498,7 +498,7 @@
    "stage": "committee",
    "summary": "Adds quantum technology to the Export-Import Bank's program on China and transformational exports.",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9585",
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "companies": []
   }
  ],
@@ -1689,6 +1689,80 @@
    ],
    "citation": "88 FR 88290",
    "url": "https://www.federalregister.gov/documents/2023/12/21/2023-27938/labor-certification-for-permanent-employment-of-foreign-workers-in-the-united-states-modernizing",
+   "companies": []
+  }
+ ],
+ "agency_news": [
+  {
+   "id": "0d5ab9d7147d",
+   "title": "Quantum Physics Can Verify a Person’s Location, NIST Researchers Show",
+   "summary": "The technique offers the potential to protect infrastructure, safeguard financial institutions and prevent phishing.",
+   "link": "https://www.nist.gov/news-events/news/2026/11/quantum-physics-can-verify-persons-location-nist-researchers-show",
+   "published": "Wed, 18 Nov 2026 12:00:00 +0000",
+   "source": "NIST",
+   "companies": []
+  },
+  {
+   "id": "fc4af51dc82a",
+   "title": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards",
+   "summary": "This report describes the timelines and migration activities for federal agencies, and it can serve as a key resource for technology providers and organizations that are developing their quantum-readiness road maps.",
+   "link": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography",
+   "published": "Tue, 27 Oct 2026 12:00:00 +0000",
+   "source": "NIST",
+   "companies": []
+  },
+  {
+   "id": "84898508af38",
+   "title": "Four more teams enter Quantum Benchmarking Initiative’s final stage",
+   "summary": "Stage C will test whether utility-scale quantum systems can perform as designed.",
+   "link": "https://www.darpa.mil/news/2026/four-more-teams-enter-quantum-benchmarking-initiative-final-stage",
+   "published": "Tue, 06 Oct 2026 17:48:30 +0000",
+   "source": "DARPA",
+   "companies": []
+  },
+  {
+   "id": "f7af435c4c36",
+   "title": "Podcast: New quantum-enabled materials",
+   "summary": "NSF-supported researcher Morteza Kayyalha discusses his work developing quantum-enabled materials and devices...",
+   "link": "https://www.nsf.gov/news/podcast-new-quantum-enabled-materials",
+   "published": "Wed, 30 Sep 2026 12:11:09 -0400",
+   "source": "NSF",
+   "companies": []
+  },
+  {
+   "id": "f07e8993b12e",
+   "title": "NIST-Developed Quantum Sensors Improve Nuclear Monitoring",
+   "summary": "New X-ray measurements will allow scientists to more accurately monitor nuclear material at power plants and weapons facilities.",
+   "link": "https://www.nist.gov/news-events/news/2026/09/nist-developed-quantum-sensors-improve-nuclear-monitoring",
+   "published": "Thu, 10 Sep 2026 12:00:00 +0000",
+   "source": "NIST",
+   "companies": []
+  },
+  {
+   "id": "a6c33e649014",
+   "title": "NIST Researchers Supersize Quantum Technology to Help Detect Faint Photons",
+   "summary": "For cutting-edge technology, from quantum computing to deep-tissue imaging, detecting every single photon counts.",
+   "link": "https://www.nist.gov/news-events/news/2026/08/nist-researchers-supersize-quantum-technology-help-detect-faint-photons",
+   "published": "Mon, 24 Aug 2026 12:00:00 +0000",
+   "source": "NIST",
+   "companies": []
+  },
+  {
+   "id": "920a5fe2ff21",
+   "title": "‘Spooky’ Particles Transit DC Suburbs, a Step Toward a Quantum Network",
+   "summary": "The achievement shows that fragile quantum entanglement can survive even in tough, real-world conditions.",
+   "link": "https://www.nist.gov/news-events/news/2026/08/spooky-particles-transit-dc-suburbs-step-toward-quantum-network",
+   "published": "Wed, 05 Aug 2026 12:00:00 +0000",
+   "source": "NIST",
+   "companies": []
+  },
+  {
+   "id": "3930663e43c4",
+   "title": "NIST Launches Center to Drive the Manufacture of Quantum Technologies",
+   "summary": "NIST has announced an agreement with SRI International to establish the Quantum Manufacturing Engineering Center (QMEC).",
+   "link": "https://www.nist.gov/news-events/news/2026/06/nist-launches-center-drive-manufacture-quantum-technologies",
+   "published": "Mon, 29 Jun 2026 12:00:00 +0000",
+   "source": "NIST",
    "companies": []
   }
  ]
