@@ -1,9 +1,9 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ExternalLink, Landmark, ScrollText, Gavel, Globe2 } from 'lucide-react'
+import { ExternalLink, Landmark, ScrollText, Gavel, Globe2, Megaphone } from 'lucide-react'
 import {
-  loadData, loadPolicy, useData, billLabel,
-  type BillStage, type CompanyRecord, type Facility, type FederalRegisterDoc, type PolicyProgram, type UsAction,
+  loadData, loadPolicy, useData, billLabel, formatDate,
+  type AgencyNewsItem, type BillStage, type CompanyRecord, type Facility, type FederalRegisterDoc, type PolicyProgram, type UsAction,
 } from '../lib/data'
 import { formatDay } from '../lib/format'
 
@@ -229,6 +229,53 @@ function FederalRegisterList({ docs, names }: { docs: FederalRegisterDoc[]; name
   )
 }
 
+function AgencyNewsList({ items, names }: { items: AgencyNewsItem[]; names: Map<string, string> }) {
+  const sources = useMemo(() => [...new Set(items.map(d => d.source))].sort(), [items])
+  const [source, setSource] = useState('')
+  const [limit, setLimit] = useState(10)
+  const shown = items.filter(d => !source || d.source === source)
+  if (!items.length) {
+    return <p className="text-sm text-gray-500 bg-surface border border-gray-200 rounded-xl p-6 text-center">Agency announcements appear after the next daily data refresh.</p>
+  }
+  return (
+    <div className="space-y-3">
+      {sources.length > 1 && (
+        <div className="flex flex-wrap gap-1.5">
+          {['', ...sources].map(s => (
+            <button
+              key={s || 'all'}
+              onClick={() => { setSource(s); setLimit(10) }}
+              aria-pressed={source === s}
+              className={`text-xs px-2.5 py-1 rounded-full border ${source === s ? 'bg-brand-solid border-brand-solid text-on-brand' : 'bg-surface border-gray-200 text-gray-600 hover:border-brand-300'}`}
+            >
+              {s || 'All'} <span className="opacity-70">{s ? items.filter(d => d.source === s).length : items.length}</span>
+            </button>
+          ))}
+        </div>
+      )}
+      <div className="bg-surface border border-gray-200 rounded-xl divide-y divide-gray-100">
+        {shown.slice(0, limit).map(d => (
+          <div key={d.id} className="p-3 space-y-1">
+            <div className="text-xs text-gray-400">
+              {d.published ? `${formatDate(d.published)} · ` : ''}{d.source}
+            </div>
+            <a href={d.link} target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-gray-900 hover:text-brand-700">
+              {d.title}
+            </a>
+            {d.summary && <p className="text-xs text-gray-500 line-clamp-2">{d.summary}</p>}
+            <CompanyChips slugs={d.companies ?? []} names={names} />
+          </div>
+        ))}
+      </div>
+      {shown.length > limit && (
+        <button onClick={() => setLimit(l => l + 10)} className="text-sm text-brand-700 hover:text-brand-800">
+          Show more ({shown.length - limit} left)
+        </button>
+      )}
+    </div>
+  )
+}
+
 export default function Policy() {
   const { data, error } = useData(() => Promise.all([
     loadPolicy(),
@@ -296,13 +343,23 @@ export default function Policy() {
       </section>
 
       <section className="space-y-3">
+        <SectionTitle
+          icon={Megaphone}
+          title="Agency announcements"
+          note="Quantum and post-quantum cryptography news from NSA, CISA, NIST, the White House, NSF and DARPA, picked up by the daily refresh. Newest first."
+        />
+        <AgencyNewsList items={policy.agency_news ?? []} names={names} />
+      </section>
+
+      <section className="space-y-3">
         <SectionTitle icon={Landmark} title="Federal Register" note="Rules, proposed rules, notices and presidential documents that mention quantum technology, newest first." />
         <FederalRegisterList docs={policy.federal_register} names={names} />
       </section>
 
       <p className="text-xs text-gray-400">
         Programs and US actions are a curated list; edit backend/app/policy in the repository to add or correct one.
-        Federal Register items come from the Federal Register API.
+        Federal Register items come from the Federal Register API, and agency announcements from each agency's own
+        news feed or press release page.
       </p>
     </div>
   )
