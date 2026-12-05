@@ -9,7 +9,7 @@ const SOURCE_STYLES: Record<string, string> = {
 }
 const GOVERNMENT = 'Government'
 const GOVERNMENT_STYLE = 'bg-amber-50 text-amber-700'
-// Filter chip that groups every US agency source (NSA, CISA, NIST, White House, NSF, DARPA).
+// Filter chip that groups every US agency source (CISA, NIST, NSF, DARPA).
 const AGENCIES_FILTER = 'US agencies'
 
 function badgeStyle(item: NewsItem) {
