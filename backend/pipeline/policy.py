@@ -11,8 +11,8 @@ Three parts, all from free public sources that need no API key:
     federal_register  recent Federal Register documents (rules, proposed rules,
                     notices, presidential documents) that mention quantum
                     technology, from the Federal Register API.
-    agency_news     quantum and post-quantum announcements from US agencies (NSA,
-                    CISA, NIST, White House, NSF, DARPA), taken from the news items
+    agency_news     quantum and post-quantum announcements from US agencies (CISA,
+                    NIST, NSF, DARPA), taken from the news items
                     in the "Government" category (see app/news/tracker.py). Kept
                     across runs, so they stay here after they age off the News page.
 

@@ -85,7 +85,7 @@ export interface FederalRegisterDoc {
   companies: string[]
 }
 
-/** A quantum or post-quantum announcement from a US agency (NSA, CISA, NIST, White House, NSF, DARPA) */
+/** A quantum or post-quantum announcement from a US agency (CISA, NIST, NSF, DARPA) */
 export interface AgencyNewsItem {
   id: string
   title: string

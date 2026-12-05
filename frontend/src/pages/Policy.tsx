@@ -346,7 +346,7 @@ export default function Policy() {
         <SectionTitle
           icon={Megaphone}
           title="Agency announcements"
-          note="Quantum and post-quantum cryptography news from NSA, CISA, NIST, the White House, NSF and DARPA, picked up by the daily refresh. Newest first."
+          note="Quantum and post-quantum cryptography news from CISA, NIST, NSF and DARPA, picked up by the daily refresh. Newest first."
         />
         <AgencyNewsList items={policy.agency_news ?? []} names={names} />
       </section>
@@ -359,7 +359,7 @@ export default function Policy() {
       <p className="text-xs text-gray-400">
         Programs and US actions are a curated list; edit backend/app/policy in the repository to add or correct one.
         Federal Register items come from the Federal Register API, and agency announcements from each agency's own
-        news feed or press release page.
+        news feed.
       </p>
     </div>
   )
