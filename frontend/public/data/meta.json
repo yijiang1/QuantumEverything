@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-05T01:25:38+00:00",
+ "generated_at": "2026-12-05T19:07:50+00:00",
  "counts": {
-  "papers": 522,
+  "papers": 540,
   "papers_scored": 0,
-  "news": 165,
+  "news": 182,
   "companies": 68,
   "public_companies": 18,
   "policy_programs": 21,
@@ -21,7 +21,7 @@
  },
  "last_run": {
   "arxiv_new": 0,
-  "openalex_new": 2,
+  "openalex_new": 18,
   "papers_hidden": {
    "off_topic": 0,
    "future_date": 0
@@ -33,10 +33,8 @@
    "Quantum Computing Report": 10,
    "The Quantum Insider": 10,
    "ScienceDaily": 47,
-   "NSA": "HTTP 403",
    "CISA": 0,
    "NIST": 6,
-   "White House": "HTTP 404",
    "NSF": 1,
    "DARPA": 1
   },
