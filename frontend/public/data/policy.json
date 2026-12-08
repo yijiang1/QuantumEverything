@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T00:21:04+00:00",
+ "generated_at": "2026-12-08T22:14:14+00:00",
  "programs": [
   {
    "slug": "us-nqi",
@@ -1693,6 +1693,15 @@
   }
  ],
  "agency_news": [
+  {
+   "id": "19822e3e91a1",
+   "title": "NSF launches Quantum+X Grand Research Challenge, a $33M national competition to put quantum computing to work",
+   "summary": "The U.S. National Science Foundation today launched the Quantum+X Grand Research Challenge, a three-year, $33 million national prize competition designed to close the large gap between rapidly...",
+   "link": "https://www.nsf.gov/news/nsf-launches-quantumx-grand-research-challenge-33m-national",
+   "published": "Tue, 08 Dec 2026 11:00:06 -0500",
+   "source": "NSF",
+   "companies": []
+  },
   {
    "id": "0d5ab9d7147d",
    "title": "Quantum Physics Can Verify a Person’s Location, NIST Researchers Show",
