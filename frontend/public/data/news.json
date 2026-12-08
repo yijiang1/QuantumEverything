@@ -1,5 +1,485 @@
 [
  {
+  "title": "Inside Texas A&M’s Quantum Revolution",
+  "summary": "Insider Brief PRESS RELEASE — A technological race is underway — and Texas A&M University aims to put Texas and the nation at its forefront. Across the globe, scientists and engineers are racing to transform a once-theoretical frontier into technologies that could redefine how we compute, communicate, secure information and even understand the universe itself. […]",
+  "link": "https://thequantuminsider.com/2026/12/07/inside-texas-ams-quantum-revolution/",
+  "published": "Mon, 07 Dec 2026 17:28:14 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796689258.4700272,
+  "id": "b1f2ba25e77f"
+ },
+ {
+  "title": "Nine European QKD Developers Issue Joint Statement Urging Hybrid QKD and PQC Deployment for Digital Sovereignty",
+  "summary": "Nine European QKD companies have issued a joint statement urging public authorities and critical infrastructure operators to deploy hybrid QKD and Post-Quantum Cryptography architectures. Prompted by recent EU and U.S. policy and cybersecurity developments, the coalition outlines six priority actions—including aggressive migration timelines and long-term public procurement—to ensure Europe's digital sovereignty and mitigate future cryptographic risks. The post Nine European QKD Developers Issue ",
+  "link": "https://quantumcomputingreport.com/nine-european-qkd-developers-issue-joint-statement-urging-hybrid-qkd-and-pqc-deployment-for-digital-sovereignty/",
+  "published": "Mon, 07 Dec 2026 17:07:08 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796689258.4700272,
+  "id": "24cd3a60b488"
+ },
+ {
+  "title": "Quantum eMotion Launches Post-Quantum Cryptography Modernization Practice Following Plurilock Acquisition",
+  "summary": "Quantum eMotion has launched a Post-Quantum Cryptography Modernization Practice following its acquisition of Plurilock Security Inc. The initiative offers multi-tier migration services and workflow tools to help enterprises and government agencies transition to NIST-compliant quantum-secure standards by 2030-2031. Deployments leverage Quantum eMotion's hardware and software technologies alongside Plurilock's cybersecurity consulting. The post Quantum eMotion Launches Post-Quantum Cryptography Mo",
+  "link": "https://quantumcomputingreport.com/quantum-emotion-launches-post-quantum-cryptography-modernization-practice-following-plurilock-acquisition/",
+  "published": "Mon, 07 Dec 2026 16:11:07 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796689258.4700272,
+  "id": "083e1312f54e"
+ },
+ {
+  "title": "KQC Korea and KEPCO KDN Sign MoU on Quantum Security and Computing",
+  "summary": "Insider Brief PRESS RELEASE — Korea Quantum Computing Co., Ltd. (“KQC Korea”), a wholly owned subsidiary of KQC Quantum, Inc. (“KQC”), which helps enterprises adopt quantum computing and quantum-safe security, today announced that it has signed a non-binding memorandum of understanding (“MOU”) with KEPCO KDN, the energy information and communications technology (“ICT”) subsidiary of Korea […]",
+  "link": "https://thequantuminsider.com/2026/12/07/kqc-korea-kepco-kdn-quantum-security-computing-mou/",
+  "published": "Mon, 07 Dec 2026 16:02:15 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796689258.4700272,
+  "id": "3316d3d9a664"
+ },
+ {
+  "title": "Patero and Heptagon IT Partner on Cryptographic Discovery and Post-Quantum Migration for Public-Sector Agencies",
+  "summary": "Patero and Heptagon IT have partnered to help U.S. federal and Alabama state agencies discover cryptographic assets and migrate to post-quantum cryptography. The collaboration utilizes Patero's PanoQoR and CryptoQoR platforms alongside Heptagon IT's systems integration expertise. This initiative aims to ensure compliance with upcoming federal post-quantum security deadlines and inventory mandates. The post Patero and Heptagon IT Partner on Cryptographic Discovery and Post-Quantum Migration for P",
+  "link": "https://quantumcomputingreport.com/patero-and-heptagon-it-partner-on-cryptographic-discovery-and-post-quantum-migration-for-public-sector-agencies/",
+  "published": "Mon, 07 Dec 2026 15:54:34 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796689258.4700272,
+  "id": "7621f98c77d8"
+ },
+ {
+  "title": "NEC and QuEra Computing Sign MOU to Explore Hybrid AI and Neutral-Atom Quantum Applications",
+  "summary": "NEC and QuEra Computing have signed an MOU to jointly explore hybrid AI and neutral-atom quantum applications, initially focusing on drug discovery and materials development. The partnership combines NEC’s enterprise AI with QuEra's quantum processors to benchmark systems, optimize circuits, and support industrial quantum adoption. The post NEC and QuEra Computing Sign MOU to Explore Hybrid AI and Neutral-Atom Quantum Applications appeared first on Quantum Computing Report .",
+  "link": "https://quantumcomputingreport.com/nec-and-quera-computing-sign-mou-to-explore-hybrid-ai-and-neutral-atom-quantum-applications/",
+  "published": "Mon, 07 Dec 2026 15:28:49 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796689258.4700272,
+  "id": "4d4611e6ad71"
+ },
+ {
+  "title": "Anderon and Rigetti Computing Sign 300mm Wafer Manufacturing Agreement Following First Processor Tapeout",
+  "summary": "Anderon and Rigetti Computing have signed a 300mm wafer manufacturing agreement to scale commercial production of Rigetti’s superconducting quantum processors at Anderon's Albany, New York facility. Following Rigetti's first quantum processor tapeout using Anderon's PDK, the partnership leverages a $1 billion CHIPS Act award to advance domestic quantum foundry capacity and supply-chain scalability. The post Anderon and Rigetti Computing Sign 300mm Wafer Manufacturing Agreement Following First Pr",
+  "link": "https://quantumcomputingreport.com/anderon-and-rigetti-computing-sign-300mm-wafer-manufacturing-agreement-following-first-processor-tapeout/",
+  "published": "Mon, 07 Dec 2026 15:23:53 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796689258.4700272,
+  "id": "192bd2199d83"
+ },
+ {
+  "title": "Pasqal Integrates Quantum Processors into qBraid Platform",
+  "summary": "Insider Brief PRESS RELEASE — Pasqal (Nasdaq: PSQL), a global leader in neutral-atom quantum computing, and qBraid, a cloud platform for quantum software development, today announced the integration of Pasqal’s quantum processing units (QPUs) and emulators into the qBraid platform. The integration enables qBraid’s community of more than 35,000 developers across over 100 countries and […]",
+  "link": "https://thequantuminsider.com/2026/12/07/pasqal-quantum-processors-qbraid-platform-integration/",
+  "published": "Mon, 07 Dec 2026 15:02:04 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796689258.4700272,
+  "id": "6446902a737f"
+ },
+ {
+  "title": "Photonic Inc. and Maybell Target Scalable Cooling for Distributed Quantum Computing",
+  "summary": "Insider Brief PRESS RELEASE — Photonic Inc., a leader in distributed quantum computing, today announced it is working with Maybell Quantum, the quantum infrastructure company, to build a new approach to distributed cooling for distributed quantum computing systems. Maybell is bringing its ColdCloud® cryogenic technology to Photonic’s modular architecture, laying the groundwork for scalable quantum […]",
+  "link": "https://thequantuminsider.com/2026/12/07/photonic-maybell-quantum-modular-quantum-cooling/",
+  "published": "Mon, 07 Dec 2026 14:49:30 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796689258.4700272,
+  "id": "ef36241d7a51"
+ },
+ {
+  "title": "QIZ Security Raises $19 Million in Team8-Led Series A",
+  "summary": "Insider Brief PRESS RELEASE — QIZ Security announced Monday that it raised a Series A round led by Team8, bringing its total funding to $36 million. The cybersecurity startup said in its company announcement that it would use the financing to meet growing demand from organizations trying to identify and replace vulnerable cryptography. TechCrunch reported […]",
+  "link": "https://thequantuminsider.com/2026/12/07/qiz-security-raises-19-million-in-team8-led-series-a/",
+  "published": "Mon, 07 Dec 2026 14:14:04 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796689258.4700272,
+  "id": "c3dfb633be16"
+ },
+ {
+  "title": "Nord Quantique More Than Doubles Series A to US$64 Million as Additional Investors Join",
+  "summary": "Insider Brief PRESS RELEASE — Nord Quantique, a Canadian leader in quantum computing, today announced the second close of its Series A financing round, bringing the round size to US$64 million. The round includes a previously announced US$30 million initial close. Combined with non-dilutive funding from the Canadian Quantum Champions Program and DARPA’s Quantum Benchmarking […]",
+  "link": "https://thequantuminsider.com/2026/12/07/nord-quantique-more-than-doubles-series-a-to-us64-million-as-additional-investors-join/",
+  "published": "Mon, 07 Dec 2026 14:05:00 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796689258.4700272,
+  "id": "ceef20f89537"
+ },
+ {
+  "title": "Rigetti Taps Anderon Foundry to Make Superconducting Quantum Chips",
+  "summary": "Insider Brief PRESS RELEASE — Anderon, a pure-play quantum foundry, today announced a manufacturing agreement with Rigetti Computing, a leader in superconducting quantum computing systems. The agreement provides Rigetti Computing with access to Anderon’s quantum wafer manufacturing platform, bringing together process technologies, manufacturing capabilities, and supply chain resources to accelerate the commercialization of Rigetti Computing’s […]",
+  "link": "https://thequantuminsider.com/2026/12/07/rigetti-taps-anderon-foundry-to-make-superconducting-quantum-chips/",
+  "published": "Mon, 07 Dec 2026 13:05:00 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796689258.4700272,
+  "id": "9205c1fc61fe"
+ },
+ {
+  "title": "ORCA Computing Wins £11.8 Million UK Contract for Photonic Quantum Computer",
+  "summary": "Insider Brief PRESS RELEASE — ORCA Computing, the company pioneering commercial photonic quantum computers, today announced it has won a contract under ProQure, the UK government’s quantum computing procurement programme, delivered by Innovate UK, to accelerate the development, validation and future deployment of quantum computing technologies in the UK. The £11.8m contract will fund the […]",
+  "link": "https://thequantuminsider.com/2026/12/07/orca-computing-11-8-million-uk-contract-photonic-quantum-computer/",
+  "published": "Mon, 07 Dec 2026 13:00:45 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796689258.4700272,
+  "id": "9629999ee95f"
+ },
+ {
+  "title": "Rosatom Plans 2027 Launch for National Quantum Computing Cloud",
+  "summary": "Insider Brief PRESS RELEASE — Russia’s state nuclear corporation Rosatom plans to launch a national cloud platform in 2027 that would give researchers, students and industry professionals remote access to quantum computing tools, the Russian state news agency TASS reported. Users would be able to take courses and practice on software that emulates a quantum […]",
+  "link": "https://thequantuminsider.com/2026/12/07/rosatom-plans-2027-launch-for-national-quantum-computing-cloud/",
+  "published": "Mon, 07 Dec 2026 12:59:17 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796689258.4700272,
+  "id": "2a626dcdd010"
+ },
+ {
+  "title": "Phasecraft Selected as Algorithms Partner for Six ProQure Companies",
+  "summary": "Insider Brief PRESS RELEASE — Phasecraft, the quantum algorithms company, today announced it has been contracted as quantum algorithms partner for six of the hardware companies selected for Phase One of ProQure, the UK government’s programme, developed and delivered by Innovate UK to accelerate the development, validation and future deployment of quantum computing technologies in […]",
+  "link": "https://thequantuminsider.com/2026/12/07/phasecraft-algorithms-partner-six-proqure-companies/",
+  "published": "Mon, 07 Dec 2026 12:53:32 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796689258.4700272,
+  "id": "2cd5ba716972"
+ },
+ {
+  "title": "New Generalization Bounds for Quantum Learning via $f$-Divergences and Maximal Leakage",
+  "summary": "arXiv:2612.06325v1 Announce Type: new Abstract: We study single-draw, high-probability generalization guarantees for learning from classical-quantum data, following the framework of Caro et al. and Warsi et al. The analysis naturally separates into two layers: an inner quantum reference-tail bound, which accounts for quantum-state dependence in the loss, and an outer classical change-of-measure step, which accounts for the dependence between the training sample and the learned hypothesis. We ref",
+  "link": "https://arxiv.org/abs/2612.06325",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "325f9e35ea22"
+ },
+ {
+  "title": "Cluster Decoders Part I: Near-Optimality on the Surface Code",
+  "summary": "arXiv:2612.06400v1 Announce Type: new Abstract: We introduce a family of decoders for quantum error correction built directly from the statistical mechanics of the decoding problem. Starting from an exact identity, valid for any stabilizer code and any circuit-level noise model described by a detector error model, the partition function of each logical sector is rewritten as a cluster expansion of a hard-core polymer gas whose polymers are connected sets of faults. The resulting structure is a s",
+  "link": "https://arxiv.org/abs/2612.06400",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "4766da904ea8"
+ },
+ {
+  "title": "Classical Local Algorithms Beat QAOA on the Ring of Disagrees",
+  "summary": "arXiv:2612.06404v1 Announce Type: new Abstract: The ring of disagrees, or MaxCut on a cycle, is a minimal setting for studying optimisation with limited local information. The optimal expected cut fraction of the quantum approximate optimisation algorithm (QAOA) at level $p$ was recently shown to be $(2p+1)/(2p+2)$ on cycles of length $n\\ge2p+2$. Can a classical local algorithm, in which every vertex applies the same rule to independent random seeds within radius $p$, exceed this value? For inde",
+  "link": "https://arxiv.org/abs/2612.06404",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "212878a35335"
+ },
+ {
+  "title": "Maximum-Likelihood Quantum State Tomography via Riemannian Optimization",
+  "summary": "arXiv:2612.06411v1 Announce Type: new Abstract: The computational complexity of reconstructing a quantum state from measurement data remains one of the main bottlenecks in quantum tomography. We devise second-order trust-region methods to maximize the log-likelihood using parallel transport and geodesic retraction, concepts from Riemannian optimization on smooth manifolds. We achieve full-rank state tomography on 11 qubits within minutes and on 13 qubits in a few hours, identifying 67 million pa",
+  "link": "https://arxiv.org/abs/2612.06411",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "e8ec2c60b5f9"
+ },
+ {
+  "title": "Controlled chiral state transfer in a three-photon Kerr parametric oscillator",
+  "summary": "arXiv:2612.06417v1 Announce Type: new Abstract: Chiral state transfer has been investigated in networks of coupled systems. Here, we demonstrate controllable chiral state transfer among the three phase-space wells of a single three-photon Kerr parametric oscillator, a system realized in superconducting circuits. The threefold symmetry of the oscillator gives rise to energy-level triplets. We identify a simple relation between the frequency and amplitude of the three-photon drive that determines ",
+  "link": "https://arxiv.org/abs/2612.06417",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "99c9c06c3c9b"
+ },
+ {
+  "title": "The One Half Threshold for Local Additivity of R\\'{e}nyi Output Entropy",
+  "summary": "arXiv:2612.06433v1 Announce Type: new Abstract: Recent counterexamples show that the minimum output R\\'{e}nyi entropy is globally nonadditive at every positive order. But how much entanglement does it take to lower the output entropy near a product of locally minimizing inputs? We show that the answer changes sharply at $\\alpha=1/2$. For $0<\\alpha<1/2$, arbitrarily weak entanglement can lower the entropy even when both factor minima are full rank and nondegenerate. For $1/2<\\alpha<1$, products o",
+  "link": "https://arxiv.org/abs/2612.06433",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "bc407743d9b2"
+ },
+ {
+  "title": "Circuit-dependent noise induces a non-variational bias in energy estimation on quantum computers",
+  "summary": "arXiv:2612.06436v1 Announce Type: new Abstract: Expectation-value-based quantum algorithms often rely on the variational principle, which bounds the energy of any quantum state from below by the ground-state energy. When a Hamiltonian is measured term by term with different circuits, circuit-dependent noise can break this bound. Using noise models and a superconducting quantum processor, we show that the resulting non-variational bias is controlled by the inhomogeneity of the noise across measur",
+  "link": "https://arxiv.org/abs/2612.06436",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "1dc17409e508"
+ },
+ {
+  "title": "Stochastic Decoding of Quantum LDPC Codes",
+  "summary": "arXiv:2612.06457v1 Announce Type: new Abstract: Stochastic low-density parity-check (LDPC) decoding has traditionally been developed as a low-complexity approximation of belief propagation (BP). We introduce flat tracking forecast memory (FTFM) for stochastic decoders, reversing that presumed relationship: a stochastic decoder with one-bit messages can substantially outperform BP in decoding quantum low-density parity-check (qLDPC) codes. We show that a tree-based tracking forecast memory (TFM) ",
+  "link": "https://arxiv.org/abs/2612.06457",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "4e6ba29e60b8"
+ },
+ {
+  "title": "Approaching Tsirelson's Bound on Ising Half-Chains Near Criticality",
+  "summary": "arXiv:2612.06468v1 Announce Type: new Abstract: At the critical field strength of the transverse-field quantum Ising chain, the ground-state supremum of the Clauser--Horne--Shimony--Holt (CHSH) expectation on complementary half-chains is known to equal Tsirelson's bound $2\\sqrt2$. Our aim is to bound the number of spins next to the cut that each observer needs to control to resolve the difference between $2\\sqrt2$ and the optimal half-chain expectation. Approaching criticality from the disordere",
+  "link": "https://arxiv.org/abs/2612.06468",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "ca90e1d22441"
+ },
+ {
+  "title": "Counting Quantum Emitters by Spatial Number and Brightness Analysis",
+  "summary": "arXiv:2612.06470v1 Announce Type: new Abstract: Determining the number of quantum emitters in an ensemble is essential for optimizing fabrication processes and for ensemble-based quantum technologies, yet existing approaches either fail beyond a few emitters or require external calibration. Inspired by Number and Brightness (N&B) analysis in fluorescence microscopy, we introduce spatial N&B (sN&B) to estimate the number of solid-state quantum emitters without an absolute single-emitter brightnes",
+  "link": "https://arxiv.org/abs/2612.06470",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "63bc54bd1f22"
+ },
+ {
+  "title": "Efficient estimation and verification of quantum properties by stopping early",
+  "summary": "arXiv:2612.06471v1 Announce Type: new Abstract: Accurately estimating properties of complex quantum systems with minimal resources is essential for quantum computing. In applications that require a prescribed accuracy and failure probability, preallocating a fixed number of shots based on universal concentration bounds can lead to excess sampling. Using recent statistical techniques for confidence sequences, which generalize confidence intervals to be valid uniformly over time, we introduce adap",
+  "link": "https://arxiv.org/abs/2612.06471",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "a88bad3c1c26"
+ },
+ {
+  "title": "Continuum scattering from discrete networks",
+  "summary": "arXiv:2612.06485v1 Announce Type: new Abstract: In this paper, we show that the most general unitary S-matrix for scattering of a 1D non-relativistic particle with arbitrary many input/output channels (or polarizations) can be obtained from a simple class of discrete models. First, we describe the most general self-adjoint Hamiltonian for a Hilbert space that is the direct sum of $N$ semi-infinite free non-relativistic particle systems and an arbitrary central Hilbert space to which these leads ",
+  "link": "https://arxiv.org/abs/2612.06485",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "f163d6c2b3cc"
+ },
+ {
+  "title": "Quantum Trust",
+  "summary": "arXiv:2612.06519v1 Announce Type: new Abstract: Social interactions ensure trust through signals and mechanisms such as escrows, contracts, voting protocols, and encrypted messages. Unfortunately, information disclosed during these interactions remains retrievable due to leaked keys, dishonest participants, or being hacked by clever algorithms or quantum computers. To improve trust in such situations, we introduce quantum mechanisms that permanently destroy the intermediate information used to d",
+  "link": "https://arxiv.org/abs/2612.06519",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "971dcf0d06f8"
+ },
+ {
+  "title": "VQuEST: A Benchmarking Protocol for Optimizing Quantum Circuit Compilation",
+  "summary": "arXiv:2612.06541v1 Announce Type: new Abstract: Evaluating quantum circuit optimizers on noisy hardware is confounded by calibration drift, differences in qubit placement, and gates added by routing. Here, we introduce VQuEST, a five-step, same-job hardware benchmarking protocol that verifies every output circuit, quantifies gate counts with open-source tools, executes the jobs on hardware, separates the measured gain by stage, and tests how well a per-gate error model fitted to the baseline pre",
+  "link": "https://arxiv.org/abs/2612.06541",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "b63a9ab1dc53"
+ },
+ {
+  "title": "Quantum sensing with two-qubit beat revivals: Tunable sensitivity via residual detuning",
+  "summary": "arXiv:2612.06561v1 Announce Type: new Abstract: We analyze a quantum clock formed by two resonantly coupled qubits with the anisotropic exchange interaction $\\hbar g\\,\\sigma_{1x}\\sigma_{2y}$. The counter-rotating piece of the coupling retains a residual detuning $f=\\omega/g$ even when the qubits are tuned to resonance. The single-qubit inversion then exhibits an exact two-frequency beat whose envelope period $\\tau_p(f)$ depends only on this residual detuning. Differentiating the exact amplitudes",
+  "link": "https://arxiv.org/abs/2612.06561",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "8a2ced497b73"
+ },
+ {
+  "title": "Resolution of the BB84 bound-secrecy problem and exact limits of classical key distillation",
+  "summary": "arXiv:2612.06566v1 Announce Type: new Abstract: With two-way classical post-processing, BB84 gives a secret key up to a bit-error rate of 20%, while the underlying state stays entangled up to 25%. Whether a cleverer classical protocol can close this gap has been open for more than two decades. We prove that none can. More generally, we show that repetition-code advantage distillation is optimal among all classical protocols in two settings. The first is every qubit source produced by a Pauli cha",
+  "link": "https://arxiv.org/abs/2612.06566",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "e8582b057048"
+ },
+ {
+  "title": "Exploiting Pauli Commutation Don't-Cares for Global Clifford+T Optimization",
+  "summary": "arXiv:2612.06602v1 Announce Type: new Abstract: T-count optimization is a central problem in quantum compilation, both for reducing fault-tolerant execution costs and for understanding non-Clifford resource requirements of quantum computing. Many existing methods exploit phase-polynomial identities but restrict optimization to commuting blocks. Recent work on multiproduct commutation relations (MCR) exposes optimization opportunities across Clifford frames by allowing certain blocks to be reorde",
+  "link": "https://arxiv.org/abs/2612.06602",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "6645df2998eb"
+ },
+ {
+  "title": "Spin-Driven Polarization Encoding for Quantum Communication by Four-Wave Mixing in CdSe Quantum Dots",
+  "summary": "arXiv:2612.06604v1 Announce Type: new Abstract: Quantum communication protocols are commonly implemented using attenuated laser pulses whose polarization states are prepared through external optical modulation. Here, we demonstrate that colloidal CdSe quantum dots can serve as a material-intrinsic source of polarization-encoded photons whose ellipticities emerge directly from exciton spin dynamics governing the nonlinear optical response. Circularly polarized laser pulses prepare a nonequilibriu",
+  "link": "https://arxiv.org/abs/2612.06604",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "37269da70987"
+ },
+ {
+  "title": "Near-optimal learning of observable dynamics in digital quantum simulation",
+  "summary": "arXiv:2612.06634v1 Announce Type: new Abstract: Digital quantum simulation (DQS) harnesses the power of programmable quantum processors to probe complex quantum many-body dynamics, bringing previously inaccessible physical phenomena within experimental reach. However, systematically exploring these dynamics across broad Hamiltonian parameter spaces remains prohibitively costly for quantum experiments and classical simulations. Here, we address this challenge by developing a classical surrogate, ",
+  "link": "https://arxiv.org/abs/2612.06634",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "d2df0d0a8b4e"
+ },
+ {
+  "title": "Action analysis of feedback-controlled quantum systems",
+  "summary": "arXiv:2612.06639v1 Announce Type: new Abstract: Feedback control can stabilize a quantum system to a target state by adjusting dynamics in real time based on measurement outcomes. We present a stochastic action analysis of feedback stabilization for a continuously monitored two-level quantum system, which highlights its geometric structure in phase space. We compare feedback protocols based on the dynamics obtained via ensemble averaging and extremizing the stochastic action to obtain the most l",
+  "link": "https://arxiv.org/abs/2612.06639",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "f4e94e220ba6"
+ },
+ {
+  "title": "SNAP: a global synthesis protocol for quantum circuits",
+  "summary": "arXiv:2612.06657v1 Announce Type: new Abstract: In fault-tolerant quantum computation, one often needs to synthesize arbitrary single-qubit rotations into a discrete gate set such as Clifford+T. It is commonly stated in the literature that these rotations are costly, especially when they need to be approximated to high precision. We introduce a synthesis method that can substantially reduce the cost of rotations for many applications of interest, such as state preparation and Trotterized time ev",
+  "link": "https://arxiv.org/abs/2612.06657",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "9debf3f3d8e5"
+ },
+ {
+  "title": "Structural blind spots and certified logical risk in postselected quantum decoding",
+  "summary": "arXiv:2612.06668v1 Announce Type: new Abstract: A local decoder can assign zero error probability to a wrong logical prediction. At fixed syndrome, the interior class is unique exactly when $\\ker H_U\\subseteq\\ker L_U$. Minimum fault weights determine the low-noise limit of conditional failure. Canonical recomposition gives simultaneous risk bounds for multiple local solvers. In three-round surface memory, $R_5/R_7\\ge 2.90$ at equal acceptance for three rules at p=0.0005. We study standard predic",
+  "link": "https://arxiv.org/abs/2612.06668",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "4a396499e4bb"
+ },
+ {
+  "title": "A nonlinear lower bound of concurrence induced by conical 2-designs",
+  "summary": "arXiv:2612.06679v1 Announce Type: new Abstract: We derive a nonlinear lower bound for concurrence based on conical 2-designs. We prove that, for any bipartite state, our lower bound is tighter than several existing lower bounds. Moreover, the bound is independent of the choice of conical 2-designs, and it can be experimentally accessed without full state reconstruction via quantum measurements constituting conical 2-designs.",
+  "link": "https://arxiv.org/abs/2612.06679",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "18265917df5a"
+ },
+ {
+  "title": "Engineering Bright Nonclassical Steady States through Occupation-Selective Transport",
+  "summary": "arXiv:2612.06688v1 Announce Type: new Abstract: Maintaining a bright quantum field through continuous excitation and dissipation requires controlling the fluctuations introduced by the very processes that sustain it. We develop a theory of occupation-selective dissipative transport that separates the physical mechanisms responsible for number squeezing and localization in Fock space. While occupation-dependent pair injection can suppress number fluctuations, the concentration of population aroun",
+  "link": "https://arxiv.org/abs/2612.06688",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "a39fdc3157cf"
+ },
+ {
+  "title": "The Information Cost of Generalization in Quantum Learning of Cyclic Thresholds",
+  "summary": "arXiv:2612.06689v1 Announce Type: new Abstract: We determine the exact finite-sample information optimum for proper learners of noiseless cyclic thresholds on $2L$ points with uniform inputs, at a prescribed expected population risk. The information cost is the expected relative entropy of the prediction law to a uniform reference. As $m\\to\\infty$ with $L/m^2\\to\\infty$, the expected training--test gap and the excess cost over a predictor that knows the target both decrease as $m^{-2}$ at fixed e",
+  "link": "https://arxiv.org/abs/2612.06689",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "e93b007dcb2d"
+ },
+ {
+  "title": "Wide-field Quantum Imaging with Undetected Photons Using Bright Squeezed Vacuum",
+  "summary": "arXiv:2612.06783v1 Announce Type: new Abstract: Quantum imaging with undetected photons (QIUP) has attracted considerable attention, in part because of its seemingly counterintuitive properties. Early work on QIUP was limited to the use of weak pumping, where the light generated by the nonlinear interaction consists of individual photon pairs. At stronger pumping the generated light constitutes bright squeezed vacuum, which has very different statistical properties. We present laboratory results",
+  "link": "https://arxiv.org/abs/2612.06783",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "ee4759592ec5"
+ },
+ {
+  "title": "Optimal Control of Spin Qubit Shuttling in Silicon Devices",
+  "summary": "arXiv:2612.06832v1 Announce Type: new Abstract: Scalable silicon quantum processors require coherent connections between spatially separated qubits, and spin qubit shuttling offers a promising means of transmitting quantum information. However, current shuttling schemes based on adiabatic control are often limited by nonadiabatic excitations and spin decoherence during shuttling, so an approach that combines local adiabatic control with optimization of the final spin fidelity is highly desirable",
+  "link": "https://arxiv.org/abs/2612.06832",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "b86219ed0fc6"
+ },
+ {
+  "title": "Agent Is All You Need: An Adaptive Learner for Code Distance Certification at Scale",
+  "summary": "arXiv:2612.06857v1 Announce Type: new Abstract: Code distance quantifies the protection provided by a quantum error-correcting code, yet computing it exactly is NP-hard in general. For large quantum low-density parity-check codes, exact distances often remain unresolved. We introduce a language-model agent that analyzes code structures to design and implement tailored algorithms on the fly, reformulating both search strategies and pruning rules for each code. Across 30 codes with up to 32,768 qu",
+  "link": "https://arxiv.org/abs/2612.06857",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "3683de8a0e3d"
+ },
+ {
+  "title": "More on the cancellation controversy in the time-dependent Aharonov-Bohm effect",
+  "summary": "arXiv:2612.07025v1 Announce Type: new Abstract: Whether the time-dependent Aharonov-Bohm (AB) effect ever exists or not has been a subject of long-standing debate. What makes the problem difficult is the complicated function of the induced electric field generated by the time-dependent magnetic field. Based on the 4-dimensional Stokes theorem, Singleton et al. claim that the effect of the induced electric field precisely cancels the time-dependent part of the AB phase shift. On the other hand, i",
+  "link": "https://arxiv.org/abs/2612.07025",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "7bd4d22fab0f"
+ },
+ {
+  "title": "SynQBench: Hardware-Grounded Synthetic Benchmarks for Neural Quantum Error Correction Decoders",
+  "summary": "arXiv:2612.07034v1 Announce Type: new Abstract: Neural decoders for quantum error correction (QEC) rely heavily on synthetic data for both training and evaluation. However, the field currently lacks standardized, hardware-grounded benchmarks. Consequently, existing studies commonly depend on custom datasets with simplified noise assumptions, compromising the data quality and limiting the hardware relevance of resulting conclusions. In this work, we introduce SynQBench, a hardware-grounded synthe",
+  "link": "https://arxiv.org/abs/2612.07034",
+  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1796689258.4700272,
+  "id": "d2baed979293"
+ },
+ {
+  "title": "QuantWare Releases Technical Whitepaper Detailing VIO 3D QPU Scaling Benchmarks and 2027-2028 Hardware Roadmap",
+  "summary": "QuantWare has released a whitepaper detailing their VIO 3D QPU architecture, which aims to overcome limitations in current quantum processors. The VIO architecture uses vertically integrated multi-chip modules to achieve high qubit density and improved performance. QuantWare plans to release a 250-qubit processor in 2027 and a 10,000-qubit processor in 2028. The post QuantWare Releases Technical Whitepaper Detailing VIO 3D QPU Scaling Benchmarks and 2027-2028 Hardware Roadmap appeared first on Q",
+  "link": "https://quantumcomputingreport.com/quantware-releases-technical-whitepaper-detailing-vio-3d-qpu-scaling-benchmarks-and-2027-2028-hardware-roadmap/",
+  "published": "Mon, 07 Dec 2026 01:18:05 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796689258.4700272,
+  "id": "00af0ce5eea5"
+ },
+ {
+  "title": "IonQ Wins £12.9 Million ($16.7 Million USD) UK ProQure Contract to Build 256-Qubit OCTET System at NQCC",
+  "summary": "IonQ has secured a £12.9 million (US$16.7 million) contract from the UK government to build a 256-qubit quantum computer called OCTET at the National Quantum Computing Centre (NQCC). This system, built in Oxford, will be accessible to UK researchers, businesses, and public agencies. OCTET aims for high gate fidelity and operational stability, building on IonQ's previous QuARTET system. The post IonQ Wins £12.9 Million ($16.7 Million USD) UK ProQure Contract to Build 256-Qubit OCTET System at NQC",
+  "link": "https://quantumcomputingreport.com/ionq-wins-12-9-million-16-7-million-usd-uk-proqure-contract-to-build-256-qubit-octet-system-at-nqcc/",
+  "published": "Mon, 07 Dec 2026 00:48:25 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796689258.4700272,
+  "id": "db1e51601e8d"
+ },
+ {
+  "title": "Infleqtion Wins £14 Million ($18.2 Million USD) UK ProQure Contract to Build 1,000-Qubit Dual-Species Neutral-Atom System",
+  "summary": "Infleqtion secured a £14 million (US$18.2 million) contract from Innovate UK to build a 1,000-qubit neutral-atom quantum computer in the UK, expanding on their previous 100-qubit system. This project, which involves collaborations with academic and industry partners, aims to accelerate mid-circuit readout and quantum error correction. The initiative supports Infleqtion's global Sqale deployments and will focus on materials modeling, pharmaceutical simulation, and post-quantum cryptography in its",
+  "link": "https://quantumcomputingreport.com/infleqtion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-build-1000-qubit-dual-species-neutral-atom-system/",
+  "published": "Mon, 07 Dec 2026 00:28:47 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796689258.4700272,
+  "id": "4efe516d4332"
+ },
+ {
   "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
   "summary": "Insider Brief PRESS RELEASE — Quantinuum (Nasdaq: QNT), a leading full-stack quantum computing company, today announced that the UK government has awarded it a contract to develop a quantum computing development platform in the UK market. The project is intended as a first step toward a future large-scale, fault-tolerant quantum computer based in the UK, […]",
   "link": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/",
@@ -16,7 +496,7 @@
   "published": "Sun, 06 Dec 2026 04:51:33 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1796583840.713738,
+  "fetched_at": 1796689258.4700272,
   "id": "a36e61047764"
  },
  {
@@ -26,7 +506,7 @@
   "published": "Sun, 06 Dec 2026 04:13:24 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1796583840.713738,
+  "fetched_at": 1796689258.4700272,
   "id": "e1e15bad7d7b"
  },
  {
@@ -1386,7 +1866,7 @@
   "published": "Mon, 23 Nov 2026 23:46:12 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796583840.713738,
+  "fetched_at": 1796689258.4700272,
   "id": "3ab016542103"
  },
  {
@@ -1396,7 +1876,7 @@
   "published": "Wed, 18 Nov 2026 12:00:00 +0000",
   "source": "NIST",
   "category": "Government",
-  "fetched_at": 1796583840.713738,
+  "fetched_at": 1796689258.4700272,
   "id": "0d5ab9d7147d"
  },
  {
@@ -1406,7 +1886,7 @@
   "published": "Mon, 16 Nov 2026 19:20:40 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796583840.713738,
+  "fetched_at": 1796689258.4700272,
   "id": "d2727c0a8b0e"
  },
  {
@@ -1416,7 +1896,7 @@
   "published": "Fri, 13 Nov 2026 00:26:41 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796583840.713738,
+  "fetched_at": 1796689258.4700272,
   "id": "91ae39dd3186"
  },
  {
@@ -1426,7 +1906,7 @@
   "published": "Wed, 11 Nov 2026 21:35:20 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796583840.713738,
+  "fetched_at": 1796689258.4700272,
   "id": "e15cdaf63282"
  },
  {
@@ -1436,7 +1916,7 @@
   "published": "Wed, 04 Nov 2026 22:47:09 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796583840.713738,
+  "fetched_at": 1796689258.4700272,
   "id": "f8800e3ec056"
  },
  {
@@ -1446,7 +1926,7 @@
   "published": "Tue, 27 Oct 2026 12:00:00 +0000",
   "source": "NIST",
   "category": "Government",
-  "fetched_at": 1796583840.713738,
+  "fetched_at": 1796689258.4700272,
   "id": "fc4af51dc82a"
  },
  {
@@ -1456,7 +1936,7 @@
   "published": "Sun, 25 Oct 2026 21:42:48 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796583840.713738,
+  "fetched_at": 1796689258.4700272,
   "id": "7536d8cf95ef"
  },
  {
@@ -1466,7 +1946,7 @@
   "published": "Fri, 23 Oct 2026 06:22:55 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796583840.713738,
+  "fetched_at": 1796689258.4700272,
   "id": "31295dfc3e91"
  },
  {
@@ -1476,7 +1956,7 @@
   "published": "Mon, 19 Oct 2026 23:02:41 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796583840.713738,
+  "fetched_at": 1796689258.4700272,
   "id": "d14f6681eb78"
  },
  {
@@ -1486,7 +1966,7 @@
   "published": "Tue, 13 Oct 2026 05:47:22 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796583840.713738,
+  "fetched_at": 1796689258.4700272,
   "id": "361040e238ee"
  },
  {
@@ -1496,7 +1976,7 @@
   "published": "Tue, 06 Oct 2026 17:48:30 +0000",
   "source": "DARPA",
   "category": "Government",
-  "fetched_at": 1796583840.713738,
+  "fetched_at": 1796689258.4700272,
   "id": "84898508af38"
  },
  {
@@ -1506,7 +1986,7 @@
   "published": "Thu, 01 Oct 2026 09:17:13 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796583840.713738,
+  "fetched_at": 1796689258.4700272,
   "id": "3eb370930bab"
  },
  {
@@ -1516,417 +1996,7 @@
   "published": "Wed, 30 Sep 2026 23:06:56 EDT",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1796583840.713738,
+  "fetched_at": 1796689258.4700272,
   "id": "e34e7c1a31b9"
- },
- {
-  "title": "Podcast: New quantum-enabled materials",
-  "summary": "NSF-supported researcher Morteza Kayyalha discusses his work developing quantum-enabled materials and devices...",
-  "link": "https://www.nsf.gov/news/podcast-new-quantum-enabled-materials",
-  "published": "Wed, 30 Sep 2026 12:11:09 -0400",
-  "source": "NSF",
-  "category": "Government",
-  "fetched_at": 1796583840.713738,
-  "id": "f7af435c4c36"
- },
- {
-  "title": "Quantum teleportation breakthrough: Scientists crack a 25-year entanglement challenge",
-  "summary": "Scientists have developed and experimentally demonstrated a long-sought method for identifying W states, an important form of multi-photon quantum entanglement. The technique could make complex entangled systems much easier to measure, opening new possibilities for quantum teleportation, communication, and computing.",
-  "link": "https://www.sciencedaily.com/releases/2026/09/260929053550.htm",
-  "published": "Tue, 29 Sep 2026 08:02:30 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "47977778ffec"
- },
- {
-  "title": "Quantum computing’s “dark horse” just proved it can go universal",
-  "summary": "Researchers have shown that exotic quantum particles called non-Abelian anyons can perform the full range of operations needed for universal quantum computing. Using 54 qubits on Quantinuum’s H2 processor, they combined braiding and fusion to unlock capabilities that braiding alone could not provide.",
-  "link": "https://www.sciencedaily.com/releases/2026/09/260924020403.htm",
-  "published": "Fri, 25 Sep 2026 08:45:04 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "f962959d5eb5"
- },
- {
-  "title": "For the first time, scientists watch sound jump between quantum states",
-  "summary": "Stanford researchers have recorded the first real-time quantum jumps of sound, watching single phonons abruptly vanish from one energy state to another. The breakthrough could open new paths for quantum computing, error correction, highly sensitive biological sensors, and next-generation sound-based devices.",
-  "link": "https://www.sciencedaily.com/releases/2026/09/260921081054.htm",
-  "published": "Tue, 22 Sep 2026 09:17:20 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "80705d52b7c3"
- },
- {
-  "title": "Scientists are building a microscope powered by a quantum computer",
-  "summary": "Scientists are combining an electron microscope with a quantum computer to squeeze far more information from each electron. The approach could reveal faint details with fewer electrons, helping protect fragile samples that conventional microscopy can damage.",
-  "link": "https://www.sciencedaily.com/releases/2026/09/260912220038.htm",
-  "published": "Sun, 13 Sep 2026 08:03:59 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "17f4dd984af4"
- },
- {
-  "title": "Physicists discover a hidden “curveball” in quantum light",
-  "summary": "Researchers have experimentally demonstrated the optical Magnus effect for the first time, revealing that a tightly focused laser interacts most strongly with an atom slightly away from the beam’s center. The unexpected shift is similar to the physics that makes a spinning table tennis ball curve through the air. Because lasers are used to control qubits, the effect could create errors in quantum computers, but it might also provide a new way to couple qubits together.",
-  "link": "https://www.sciencedaily.com/releases/2026/09/260912220025.htm",
-  "published": "Sun, 13 Sep 2026 07:22:01 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "72276549d61f"
- },
- {
-  "title": "Tiny sound waves could help solve a major quantum computing problem",
-  "summary": "Researchers at Harvard have demonstrated a way to protect quantum information using microscopic sound waves. By continuously surrounding a diamond-based qubit with mechanical vibrations, they extended its coherence time by roughly threefold. The same phonons could eventually both transmit and protect quantum information, opening the door to compact sound-based quantum networks on chips.",
-  "link": "https://www.sciencedaily.com/releases/2026/09/260911214245.htm",
-  "published": "Sat, 12 Sep 2026 10:08:20 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "f6bdbbab27b9"
- },
- {
-  "title": "Scientists just made quantum computer operations 1,000 times faster",
-  "summary": "Researchers have found a way to perform certain quantum operations more than 1,000 times faster, cutting thousands of repeated control cycles down to just one. The advance could reduce errors and bring reliable, fault-tolerant quantum computers closer to reality.",
-  "link": "https://www.sciencedaily.com/releases/2026/09/260911003845.htm",
-  "published": "Fri, 11 Sep 2026 07:52:30 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "0bce200f926e"
- },
- {
-  "title": "NIST-Developed Quantum Sensors Improve Nuclear Monitoring",
-  "summary": "New X-ray measurements will allow scientists to more accurately monitor nuclear material at power plants and weapons facilities.",
-  "link": "https://www.nist.gov/news-events/news/2026/09/nist-developed-quantum-sensors-improve-nuclear-monitoring",
-  "published": "Thu, 10 Sep 2026 12:00:00 +0000",
-  "source": "NIST",
-  "category": "Government",
-  "fetched_at": 1796583840.713738,
-  "id": "f07e8993b12e"
- },
- {
-  "title": "A “quantum bath” puts quantum entanglement on autopilot",
-  "summary": "Physicists have demonstrated a new way to entangle distant quantum bits without the constant measurements and active control normally required. The team created a “quantum bath,” a shared environment filled with correlated microwave photons that automatically pushes separated qubits into an entangled state and helps keep them there. The experiment confirms a theoretical prediction made more than 20 years ago and could offer a simpler way to connect modules in future quantum computers.",
-  "link": "https://www.sciencedaily.com/releases/2026/08/260830000002.htm",
-  "published": "Mon, 31 Aug 2026 09:08:37 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "2ad8efced1fd"
- },
- {
-  "title": "IBM quantum computer solves classically intractable problem in 15 minutes",
-  "summary": "IBM and University of Chicago researchers have completed a quantum computation that leading classical methods could not practically reproduce. The system used 70 error-corrected logical qubits and finished the task in roughly 15 minutes while also providing statistical evidence that the result was reliable.",
-  "link": "https://www.sciencedaily.com/releases/2026/08/260829035219.htm",
-  "published": "Sun, 30 Aug 2026 10:08:13 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "17fd5267bb9e"
- },
- {
-  "title": "NIST Researchers Supersize Quantum Technology to Help Detect Faint Photons",
-  "summary": "For cutting-edge technology, from quantum computing to deep-tissue imaging, detecting every single photon counts.",
-  "link": "https://www.nist.gov/news-events/news/2026/08/nist-researchers-supersize-quantum-technology-help-detect-faint-photons",
-  "published": "Mon, 24 Aug 2026 12:00:00 +0000",
-  "source": "NIST",
-  "category": "Government",
-  "fetched_at": 1796583840.713738,
-  "id": "a6c33e649014"
- },
- {
-  "title": "World’s first superconducting quantum heat engine could help unlock massive quantum computers",
-  "summary": "A tiny superconducting engine has successfully converted heat near absolute zero into useful work, demonstrating the first cyclic quantum heat engine of its kind. Future versions could operate autonomously inside quantum computers, potentially eliminating huge numbers of costly, noise-producing microwave cables.",
-  "link": "https://www.sciencedaily.com/releases/2026/08/260814011041.htm",
-  "published": "Fri, 14 Aug 2026 08:56:01 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "ca4b56a52530"
- },
- {
-  "title": "‘Spooky’ Particles Transit DC Suburbs, a Step Toward a Quantum Network",
-  "summary": "The achievement shows that fragile quantum entanglement can survive even in tough, real-world conditions.",
-  "link": "https://www.nist.gov/news-events/news/2026/08/spooky-particles-transit-dc-suburbs-step-toward-quantum-network",
-  "published": "Wed, 05 Aug 2026 12:00:00 +0000",
-  "source": "NIST",
-  "category": "Government",
-  "fetched_at": 1796583840.713738,
-  "id": "920a5fe2ff21"
- },
- {
-  "title": "An ordinary laptop solved a problem thought to require a quantum computer",
-  "summary": "A quantum problem once described as impossible for classical computers has now been solved using relatively modest hardware. Researchers used tensor networks to compress the overwhelming wave function created by hundreds of entangled qubits, allowing some calculations to run on a laptop. Their results matched both theoretical predictions and simulations performed with a quantum computer. The method could open new paths for exploring quantum dynamics and materials.",
-  "link": "https://www.sciencedaily.com/releases/2026/07/260719040000.htm",
-  "published": "Mon, 20 Jul 2026 03:40:09 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "6369bd536783"
- },
- {
-  "title": "Tiny magnetic waves could unlock quantum computers the size of a penny",
-  "summary": "A major breakthrough in quantum technology has turned magnons, tiny magnetic waves once considered too short-lived for practical use, into promising carriers of quantum information. Researchers extended their lifetime by nearly 100 times, reaching up to 18 microseconds, and discovered that the main limitation is not a law of physics but the purity of the material itself. That means future improvements could come from better manufacturing rather than entirely new discoveries.",
-  "link": "https://www.sciencedaily.com/releases/2026/06/260626030431.htm",
-  "published": "Thu, 02 Jul 2026 02:48:14 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "65363ffd6263"
- },
- {
-  "title": "NIST Launches Center to Drive the Manufacture of Quantum Technologies",
-  "summary": "NIST has announced an agreement with SRI International to establish the Quantum Manufacturing Engineering Center (QMEC).",
-  "link": "https://www.nist.gov/news-events/news/2026/06/nist-launches-center-drive-manufacture-quantum-technologies",
-  "published": "Mon, 29 Jun 2026 12:00:00 +0000",
-  "source": "NIST",
-  "category": "Government",
-  "fetched_at": 1796583840.713738,
-  "id": "3930663e43c4"
- },
- {
-  "title": "Oxford physicists just made Schrödinger’s cat even stranger",
-  "summary": "Oxford physicists have created an entirely new type of Schrödinger’s cat-like quantum state using components that are themselves highly quantum in nature. The advance could open new possibilities for more resilient quantum computers and deeper insights into the strange rules that govern the quantum universe.",
-  "link": "https://www.sciencedaily.com/releases/2026/06/260614011848.htm",
-  "published": "Mon, 15 Jun 2026 03:29:46 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "af6329e0507b"
- },
- {
-  "title": "Brain-inspired chip runs near absolute zero and could transform quantum computing",
-  "summary": "Scientists at the University of Hong Kong have created a remarkable new type of brain-inspired chip that can function just above absolute zero, one of the coldest environments imaginable. By using a standard silicon carbide transistor in a completely new way, the team made a single device behave like an energy-efficient neuron, firing electrical “spikes” similar to those in the human brain.",
-  "link": "https://www.sciencedaily.com/releases/2026/06/260612032024.htm",
-  "published": "Fri, 12 Jun 2026 06:38:54 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "e518b55b5049"
- },
- {
-  "title": "New light-powered chip could accelerate AI and quantum computing",
-  "summary": "Scientists have created a tiny chip that can generate, steer, and read light-based information all in one device, marking a major leap toward ultra-fast, energy-efficient computing. The breakthrough uses atomically thin materials and nanoscale structures to control a unique quantum property of light called the “valley” degree of freedom, allowing information to be encoded in new ways.",
-  "link": "https://www.sciencedaily.com/releases/2026/06/260601025343.htm",
-  "published": "Tue, 02 Jun 2026 00:30:26 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "ca2db63a29b5"
- },
- {
-  "title": "Stanford quantum computing breakthrough uses twisted light to work without extreme cooling",
-  "summary": "A new room-temperature quantum device uses twisted light to entangle photons and electrons, overcoming one of the biggest hurdles in quantum technology. The breakthrough could pave the way for smaller, cheaper quantum systems with applications ranging from secure communications to future AI and computing platforms.",
-  "link": "https://www.sciencedaily.com/releases/2026/05/260528074028.htm",
-  "published": "Sat, 30 May 2026 01:08:07 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "42efa7015c19"
- },
- {
-  "title": "Quantum breakthrough could revolutionize teleportation and computing",
-  "summary": "Scientists in Japan have developed a new way to instantly detect elusive quantum “W states,” a major milestone for quantum technology. The breakthrough could help unlock faster quantum communication, teleportation, and powerful new computing systems.",
-  "link": "https://www.sciencedaily.com/releases/2026/05/260513034640.htm",
-  "published": "Wed, 13 May 2026 03:55:23 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "2f75aca2d1fe"
- },
- {
-  "title": "New quantum algorithm solves “impossible” materials problem in seconds",
-  "summary": "A new quantum-inspired algorithm has cracked a problem so massive that conventional supercomputers struggle to even approach it. Researchers used the method to simulate extraordinarily complex quantum materials known as quasicrystals, opening the door to powerful new quantum devices and ultra-efficient electronics. The work could help scientists design advanced topological qubits and materials for future quantum computers.",
-  "link": "https://www.sciencedaily.com/releases/2026/05/260512202355.htm",
-  "published": "Wed, 13 May 2026 03:33:27 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "95263c5d083a"
- },
- {
-  "title": "JUPITER supercomputer breaks world record with 50-qubit quantum simulation",
-  "summary": "Scientists in Germany have pulled off a staggering computing feat by fully simulating a 50-qubit quantum computer for the first time ever using Europe’s new exascale supercomputer, JUPITER. The breakthrough shatters the previous 48-qubit record and highlights just how powerful next-generation supercomputers have become.",
-  "link": "https://www.sciencedaily.com/releases/2026/05/260510234715.htm",
-  "published": "Sun, 10 May 2026 23:47:15 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "fc3b4676fccf"
- },
- {
-  "title": "Scientists just sent unhackable quantum keys across 120 kilometers",
-  "summary": "Scientists have taken a major step toward ultra-secure quantum communication by demonstrating a remarkably stable quantum encryption system that worked across more than 120 kilometers of optical fiber. Using tiny semiconductor quantum dots that emit single particles of light on demand, the team achieved one of the highest secure key rates yet for this type of technology while maintaining continuous operation for over six hours without manual adjustments.",
-  "link": "https://www.sciencedaily.com/releases/2026/05/260508003129.htm",
-  "published": "Sat, 09 May 2026 19:19:54 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "0c4278a20739"
- },
- {
-  "title": "Scientists just created exotic new forms of matter that shouldn’t exist",
-  "summary": "A new quantum physics study reveals that simply changing a magnetic field over time can unlock entirely new forms of matter that don’t exist under normal conditions. By carefully “driving” materials with timed magnetic shifts, researchers created exotic quantum states that could be far more stable and resistant to errors—one of the biggest challenges in quantum computing. This breakthrough suggests that the future of quantum technology may depend not just on what materials are made of, but how t",
-  "link": "https://www.sciencedaily.com/releases/2026/05/260504154014.htm",
-  "published": "Mon, 04 May 2026 22:48:12 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "78d46e9f3dcb"
- },
- {
-  "title": "A photon was teleported across 270 meters in stunning quantum breakthrough",
-  "summary": "Scientists have pulled off a first: teleporting a photon’s state between two separate quantum dots. This was done over a 270-meter open-air link, proving quantum information can travel between independent devices. The achievement marks a key step toward building quantum networks for ultra-secure communication. It also sets the stage for more advanced systems like quantum relays.",
-  "link": "https://www.sciencedaily.com/releases/2026/04/260429102030.htm",
-  "published": "Thu, 30 Apr 2026 02:08:37 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "8ed0e1186932"
- },
- {
-  "title": "Quantum AI just got shockingly good at predicting chaos",
-  "summary": "Researchers have shown that blending quantum computing with AI can dramatically improve predictions of complex, chaotic systems. By letting a quantum computer identify hidden patterns in data, the AI becomes more accurate and stable over time. The method outperformed standard models while using far less memory. This could have big implications for fields like climate science, energy, and medicine.",
-  "link": "https://www.sciencedaily.com/releases/2026/04/260417224455.htm",
-  "published": "Fri, 17 Apr 2026 23:51:09 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "0aaf7f0eb034"
- },
- {
-  "title": "“Giant superatoms” could finally solve quantum computing’s biggest problem",
-  "summary": "In the pursuit of powerful and stable quantum computers, researchers at Chalmers University of Technology, Sweden, have developed the theory for an entirely new quantum system – based on the novel concept of ‘giant superatoms’. This breakthrough enables quantum information to be protected, controlled, and distributed in new ways and could be a key step towards building quantum computers at scale.",
-  "link": "https://www.sciencedaily.com/releases/2026/04/260413043155.htm",
-  "published": "Mon, 13 Apr 2026 08:38:46 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "7579013d5317"
- },
- {
-  "title": "Quantum computers keep losing data. This breakthrough finally tracks it",
-  "summary": "Quantum computers struggle with a major flaw: their information vanishes unpredictably. Scientists have now created a new method that can measure this loss over 100 times faster than before. By tracking changes in near real time, researchers can finally see what’s going wrong inside these systems. This could be a big step toward making quantum computers stable and practical.",
-  "link": "https://www.sciencedaily.com/releases/2026/04/260407193857.htm",
-  "published": "Wed, 08 Apr 2026 01:02:44 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "8b3e48508ccd"
- },
- {
-  "title": "Scientists used 7,000 GPUs to simulate a tiny quantum chip in extreme detail",
-  "summary": "Researchers have pushed quantum chip design into a new era by simulating every physical detail before fabrication. Using a supercomputer with nearly 7,000 GPUs, they modeled how signals travel and interact inside an ultra-tiny chip. Unlike earlier “black box” approaches, this method captures real materials, layouts, and qubit behavior. The result is a powerful new way to spot problems early and build better quantum hardware faster.",
-  "link": "https://www.sciencedaily.com/releases/2026/03/260317064504.htm",
-  "published": "Tue, 17 Mar 2026 23:35:04 EDT",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "9233c8a2a4ee"
- },
- {
-  "title": "Quantum computer breakthrough tracks qubit fluctuations in real time",
-  "summary": "Qubits, the heart of quantum computers, can change performance in fractions of a second — but until now, scientists couldn’t see it happening. Researchers at NBI have built a real-time monitoring system that tracks these rapid fluctuations about 100 times faster than previous methods. Using fast FPGA-based control hardware, they can instantly identify when a qubit shifts from “good” to “bad.” The discovery opens a new path toward stabilizing and scaling future quantum processors.",
-  "link": "https://www.sciencedaily.com/releases/2026/02/260219040756.htm",
-  "published": "Fri, 20 Feb 2026 09:03:48 EST",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "f236f7f548df"
- },
- {
-  "title": "Majorana qubits decoded in quantum computing breakthrough",
-  "summary": "Scientists have developed a new way to read the hidden states of Majorana qubits, which store information in paired quantum modes that resist noise. The results confirm their protected nature and show millisecond scale coherence, bringing robust quantum computers closer to reality.",
-  "link": "https://www.sciencedaily.com/releases/2026/02/260216084525.htm",
-  "published": "Mon, 16 Feb 2026 08:45:25 EST",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "e345d453d91d"
- },
- {
-  "title": "A clever quantum trick brings practical quantum computers closer",
-  "summary": "Quantum computers struggle because their qubits are incredibly easy to disrupt, especially during calculations. A new experiment shows how to perform quantum operations while continuously fixing errors, rather than pausing protection to compute. The team used a method called lattice surgery to split a protected qubit into two entangled ones without losing control. This breakthrough moves quantum machines closer to scaling up into something truly powerful.",
-  "link": "https://www.sciencedaily.com/releases/2026/02/260206012208.htm",
-  "published": "Fri, 06 Feb 2026 09:10:15 EST",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "8f1ba11be8d6"
- },
- {
-  "title": "A tiny light trap could unlock million qubit quantum computers",
-  "summary": "A new light-based breakthrough could help quantum computers finally scale up. Stanford researchers created miniature optical cavities that efficiently collect light from individual atoms, allowing many qubits to be read at once. The team has already demonstrated working arrays with dozens and even hundreds of cavities. The approach could eventually support massive quantum networks with millions of qubits.",
-  "link": "https://www.sciencedaily.com/releases/2026/02/260201223737.htm",
-  "published": "Mon, 02 Feb 2026 00:01:14 EST",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "93d35f7a5ebc"
- },
- {
-  "title": "Scientists found a way to cool quantum computers using noise",
-  "summary": "Quantum computers need extreme cold to work, but the very systems that keep them cold also create noise that can destroy fragile quantum information. Scientists in Sweden have now flipped that problem on its head by building a tiny quantum refrigerator that actually uses noise to drive cooling instead of fighting it. By carefully steering heat at unimaginably small scales, the device can act as a refrigerator, heat engine, or energy amplifier inside quantum circuits.",
-  "link": "https://www.sciencedaily.com/releases/2026/01/260129080418.htm",
-  "published": "Thu, 29 Jan 2026 08:42:30 EST",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "1e0edd4298cf"
- },
- {
-  "title": "Scientists say quantum tech has reached its transistor moment",
-  "summary": "Quantum technology has reached a turning point, echoing the early days of modern computing. Researchers say functional quantum systems now exist, but scaling them into truly powerful machines will require major advances in engineering and manufacturing. By comparing different quantum platforms, the study reveals both impressive progress and steep challenges ahead. History suggests the payoff could be enormous—but not immediate.",
-  "link": "https://www.sciencedaily.com/releases/2026/01/260127010136.htm",
-  "published": "Tue, 27 Jan 2026 06:17:54 EST",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "8e07dae91ce1"
- },
- {
-  "title": "Unbreakable? Researchers warn quantum computers have serious security flaws",
-  "summary": "Quantum computers could revolutionize everything from drug discovery to business analytics—but their incredible power also makes them surprisingly vulnerable. New research from Penn State warns that today’s quantum machines are not just futuristic tools, but potential gold mines for hackers. The study reveals that weaknesses can exist not only in software, but deep within the physical hardware itself, where valuable algorithms and sensitive data may be exposed.",
-  "link": "https://www.sciencedaily.com/releases/2026/01/260120000330.htm",
-  "published": "Tue, 20 Jan 2026 09:03:36 EST",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "b98da23e970d"
- },
- {
-  "title": "Quantum structured light could transform secure communication and computing",
-  "summary": "Scientists are learning to engineer light in rich, multidimensional ways that dramatically increase how much information a single photon can carry. This leap could make quantum communication more secure, quantum computers more efficient, and sensors far more sensitive. Recent advances have turned what was once an experimental curiosity into compact, chip-based technologies with real-world potential. Researchers say the field is hitting a turning point where impact may soon follow discovery.",
-  "link": "https://www.sciencedaily.com/releases/2026/01/260106001911.htm",
-  "published": "Tue, 06 Jan 2026 20:28:28 EST",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "ade0c0d3f187"
- },
- {
-  "title": "Tiny 3D-printed light cages could unlock the quantum internet",
-  "summary": "A new chip-based quantum memory uses nanoprinted “light cages” to trap light inside atomic vapor, enabling fast, reliable storage of quantum information. The structures can be fabricated with extreme precision and filled with atoms in days instead of months. Multiple memories can operate side by side on a single chip, all performing nearly identically. The result is a powerful, scalable building block for future quantum communication and computing.",
-  "link": "https://www.sciencedaily.com/releases/2026/01/260106001907.htm",
-  "published": "Tue, 06 Jan 2026 02:14:34 EST",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "1be10d0f3be2"
- },
- {
-  "title": "This tiny chip could change the future of quantum computing",
-  "summary": "A new microchip-sized device could dramatically accelerate the future of quantum computing. It controls laser frequencies with extreme precision while using far less power than today’s bulky systems. Crucially, it’s made with standard chip manufacturing, meaning it can be mass-produced instead of custom-built. This opens the door to quantum machines far larger and more powerful than anything possible today.",
-  "link": "https://www.sciencedaily.com/releases/2025/12/251226045341.htm",
-  "published": "Fri, 26 Dec 2025 10:38:10 EST",
-  "source": "ScienceDaily",
-  "category": "Research",
-  "fetched_at": 1796583840.713738,
-  "id": "c27c4517d1da"
  }
 ]
