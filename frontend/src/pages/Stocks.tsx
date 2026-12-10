@@ -25,14 +25,14 @@ function StockRow({ c }: { c: CompanyRecord }) {
             {CATEGORY_LABELS[c.category] ? ` · ${CATEGORY_LABELS[c.category]}` : ''}
           </div>
         </div>
-        <div className="flex items-center gap-4 shrink-0">
+        <div className="flex items-center gap-4 shrink-0 -my-1.5 sm:my-0">
           {symbol ? (
             <button
               type="button"
               onClick={() => setOpen(o => !o)}
               aria-expanded={open}
               aria-controls={panelId}
-              className="text-sm text-gray-600 hover:text-brand-700 flex items-center gap-1"
+              className="min-h-11 sm:min-h-0 text-sm text-gray-600 hover:text-brand-700 flex items-center gap-1"
             >
               Price history
               <ChevronDown className={`w-3.5 h-3.5 transition-transform ${open ? 'rotate-180' : ''}`} />
@@ -44,7 +44,7 @@ function StockRow({ c }: { c: CompanyRecord }) {
             href={quoteUrl(c.ticker, c.exchange)}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-sm text-brand-700 hover:text-brand-800 flex items-center gap-1"
+            className="min-h-11 sm:min-h-0 text-sm text-brand-700 hover:text-brand-800 flex items-center gap-1"
           >
             Live quote <ExternalLink className="w-3.5 h-3.5" />
           </a>

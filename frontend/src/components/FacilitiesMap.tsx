@@ -21,7 +21,9 @@ export default function FacilitiesMap({ facilities, onSelect }: {
 
   useEffect(() => {
     if (!el.current || map.current) return
-    const m = L.map(el.current, { worldCopyJump: true, scrollWheelZoom: false, minZoom: 1 })
+    // On touch screens one finger scrolls the page, as it does everywhere else; two fingers
+    // move and zoom the map. Otherwise a phone user gets stuck on the map trying to scroll past it.
+    const m = L.map(el.current, { worldCopyJump: true, scrollWheelZoom: false, minZoom: 1, dragging: !L.Browser.mobile })
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
       maxZoom: 18,
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
@@ -42,7 +44,7 @@ export default function FacilitiesMap({ facilities, onSelect }: {
       if (typeof f.lat !== 'number' || typeof f.lon !== 'number') continue
       const t = FACILITY_TYPES[f.type]
       const marker = L.circleMarker([f.lat, f.lon], {
-        radius: 7,
+        radius: L.Browser.mobile ? 9 : 7, // a larger pin is easier to tap
         color: '#ffffff',
         weight: 2,
         fillColor: t.color,

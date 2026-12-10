@@ -117,7 +117,7 @@ function SiteSearch({ onGo, autoFocus = false }: { onGo?: () => void; autoFocus?
           else if (e.key === 'Enter' && hits[active]) go(hits[active])
           else if (e.key === 'Escape') { setOpen(false); (e.target as HTMLInputElement).blur() }
         }}
-        placeholder="Search companies and pages"
+        placeholder="Search companies, pages"
         aria-label="Search companies and pages"
         role="combobox"
         aria-expanded={open && hits.length > 0}

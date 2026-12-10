@@ -153,7 +153,7 @@ export default function Facilities() {
         <Suspense fallback={<div className="h-72 sm:h-96 xl:h-[32rem] rounded-xl border border-gray-200 bg-gray-100" />}>
           <FacilitiesMap facilities={shown} onSelect={select} />
         </Suspense>
-        <p className="text-xs text-gray-400">Pins mark the town or campus, not the exact building. Click a pin to jump to its entry.</p>
+        <p className="text-xs text-gray-400">Pins mark the town or campus, not the exact building. Select a pin to jump to its entry. On a phone, move the map with two fingers.</p>
       </div>
 
       {shown.length === 0 ? (

@@ -24,7 +24,7 @@ export function Card({ title, subtitle, children, id }: { title: string; subtitl
   )
 }
 
-function Tooltip({ x, y, width, children }: { x: number; y: number; width: number; children: ReactNode }) {
+export function Tooltip({ x, y, width, children }: { x: number; y: number; width: number; children: ReactNode }) {
   return (
     <div
       className="absolute pointer-events-none bg-surface border border-gray-200 rounded-lg shadow-sm px-2.5 py-1.5 text-xs z-10 break-words"
@@ -37,7 +37,7 @@ function Tooltip({ x, y, width, children }: { x: number; y: number; width: numbe
 }
 
 /** Anchor a 4-digit year label so it stays inside the plot at either end. */
-function edgeAnchor(x: number, w: number): 'start' | 'middle' | 'end' {
+export function edgeAnchor(x: number, w: number): 'start' | 'middle' | 'end' {
   if (x < 14) return 'start'
   if (x > w - 14) return 'end'
   return 'middle'
@@ -46,7 +46,7 @@ function edgeAnchor(x: number, w: number): 'start' | 'middle' | 'end' {
 function SourceLink({ url, name }: { url?: string; name?: string }) {
   if (!url) return null
   return (
-    <a href={url} target="_blank" rel="noopener noreferrer" className="text-brand-700 hover:text-brand-800 inline-flex items-center gap-1">
+    <a href={url} target="_blank" rel="noopener noreferrer" className="text-brand-700 hover:text-brand-800 inline-flex items-center gap-1 py-1">
       {name || 'Source'} <ExternalLink className="w-3 h-3" />
     </a>
   )

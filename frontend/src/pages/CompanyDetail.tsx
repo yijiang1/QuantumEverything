@@ -9,7 +9,7 @@ import {
 } from '../lib/data'
 import { TypeLabel } from '../components/FacilityType'
 import { DealRow } from './Funding'
-import { MachineRows, Roadmap } from './Hardware'
+import { MachineCards, MachineRows, Roadmap } from './Hardware'
 import { formatDay } from '../lib/format'
 import type { Paper } from '../components/PaperCard'
 import {
@@ -114,7 +114,10 @@ function CompanyExtras({ slug, deals, hardware, jobs, names }: {
         <section className="bg-surface border border-gray-200 rounded-xl p-4 sm:p-5 space-y-3">
           {header('Hardware', '/hardware', 'Hardware tracker')}
           {machines.length > 0 && (
-            <div className="overflow-x-auto">
+            <div className="md:hidden"><MachineCards machines={machines} names={names} showBuilder={false} /></div>
+          )}
+          {machines.length > 0 && (
+            <div className="overflow-x-auto hidden md:block">
               <table className="w-full text-sm">
                 <thead className="text-xs text-gray-500 border-b border-gray-200">
                   <tr>
@@ -231,8 +234,8 @@ export default function CompanyDetail() {
       {back}
 
       {/* Header */}
-      <div className="bg-surface border border-gray-200 rounded-xl p-5 space-y-4">
-        <div className="flex items-start justify-between gap-4">
+      <div className="bg-surface border border-gray-200 rounded-xl p-4 sm:p-5 space-y-4">
+        <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 sm:gap-4">
           <div className="min-w-0">
             <div className="flex items-center gap-2 flex-wrap">
               <h1 className="text-2xl font-bold text-gray-900">{company.name}</h1>
@@ -252,7 +255,7 @@ export default function CompanyDetail() {
               href={company.website}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-1 text-sm text-brand-700 hover:text-brand-800 shrink-0"
+              className="flex items-center gap-1 self-start min-h-11 sm:min-h-0 text-sm text-brand-700 hover:text-brand-800 shrink-0"
             >
               Website <ExternalLink className="w-3.5 h-3.5" />
             </a>
