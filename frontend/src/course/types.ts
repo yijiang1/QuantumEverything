@@ -96,8 +96,14 @@ export type Level = 'beginner' | 'intermediate' | 'advanced'
 
 export interface SitePage { to: string; label: string }
 
+/** The three strands of the course: quantum computing itself, and the math and physics it rests on. */
+export type Track = 'quantum' | 'math' | 'physics'
+
+export interface ExternalLink { label: string; url: string }
+
 export interface UnitPlan {
   id: string
+  track: Track
   title: string
   summary: string
   /** Lesson titles in order. A lesson is playable once it has content in lessons/. */
@@ -108,6 +114,8 @@ export interface UnitPlan {
   resources: string[]
   /** Pages of this site the unit draws on. */
   pages?: SitePage[]
+  /** Free math and physics material that isn't on the Learn page. */
+  extra?: ExternalLink[]
 }
 
 export interface SectionPlan {

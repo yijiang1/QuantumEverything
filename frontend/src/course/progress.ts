@@ -1,6 +1,9 @@
 // Learner progress, kept in this browser only (localStorage), since the site has no server.
-// Three things are tracked:
-// - XP, a daily goal and a streak of days with at least one finished lesson or review.
+// Four things are tracked:
+// - XP, minutes spent each day against a daily goal (10 minutes by default, about one lesson),
+//   and a streak of days with at least one finished lesson or review. Every 7 days in a row
+//   earns a rest day (up to 2), which covers a missed day instead of breaking the streak.
+// - Badges earned, with the date (the rules are in achievements.ts).
 // - Mistakes: every exercise answered wrong goes into a review pile and comes back on an
 //   expanding schedule (Leitner boxes: 1, 3, 7, 14 and 30 days) until it is right five times.
 // - Concept strength: each concept has a memory half-life h in days, and its strength is
@@ -32,15 +35,27 @@ export interface ConceptMemory {
 export interface Progress {
   version: 1
   xp: number
-  goal: number
+  goal: number                        // minutes a day
   days: Record<string, number>        // XP earned per local date (last 60 days)
-  streak: { count: number; last: string }
+  minutes: Record<string, number>     // minutes spent per local date (last 60 days)
+  totalMinutes: number
+  streak: { count: number; last: string; best: number; freezes: number }
+  reviews: number                     // review sessions finished
+  perfect: number                     // lessons finished with no mistakes
+  badges: Record<string, string>      // badge id -> date earned
   lessons: Record<string, { best: number; runs: number; last: string }>
   mistakes: Record<string, Mistake>   // key: lessonId:exerciseId
   concepts: Partial<Record<ConceptId, ConceptMemory>>
 }
 
-const EMPTY: Progress = { version: 1, xp: 0, goal: 20, days: {}, streak: { count: 0, last: '' }, lessons: {}, mistakes: {}, concepts: {} }
+export const GOAL_MINUTES = [5, 10, 15, 20]
+export const MAX_FREEZES = 2
+
+const EMPTY: Progress = {
+  version: 1, xp: 0, goal: 10, days: {}, minutes: {}, totalMinutes: 0,
+  streak: { count: 0, last: '', best: 0, freezes: 0 }, reviews: 0, perfect: 0, badges: {},
+  lessons: {}, mistakes: {}, concepts: {},
+}
 
 export function today(d = new Date()) {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
@@ -48,6 +63,11 @@ export function today(d = new Date()) {
 export function addDays(day: string, n: number) {
   const [y, m, d] = day.split('-').map(Number)
   return today(new Date(y, m - 1, d + n))
+}
+/** Whole days from one local date to another. */
+export function daysBetween(from: string, to: string) {
+  const [a, b] = [from, to].map(x => { const [y, m, d] = x.split('-').map(Number); return Date.UTC(y, m - 1, d) })
+  return Math.round((b - a) / DAY)
 }
 
 let cached: Progress | null = null
@@ -58,7 +78,7 @@ function read(): Progress {
   try {
     const raw = localStorage.getItem(KEY)
     const p = raw ? JSON.parse(raw) : null
-    cached = p?.version === 1 ? { ...EMPTY, ...p } : EMPTY
+    cached = p?.version === 1 ? { ...EMPTY, ...p, streak: { ...EMPTY.streak, ...p.streak } } : EMPTY
   } catch {
     cached = EMPTY
   }
@@ -83,10 +103,12 @@ export function useProgress(): Progress {
   )
 }
 
-/** Days in a row, counting today or yesterday as still alive. */
+/** Days in a row. It is still alive if the last day was today or yesterday, or if the days
+ *  missed since then can be covered by saved rest days. */
 export function streakNow(p: Progress) {
-  const t = today()
-  return p.streak.last === t || p.streak.last === addDays(t, -1) ? p.streak.count : 0
+  if (!p.streak.last) return 0
+  const missed = daysBetween(p.streak.last, today()) - 1
+  return missed <= p.streak.freezes ? p.streak.count : 0
 }
 
 export function strength(m: ConceptMemory | undefined, now = Date.now()) {
@@ -129,22 +151,48 @@ export function recordAnswer(key: string, concepts: ConceptId[], right: boolean,
   write({ ...p, concepts: nextConcepts, mistakes })
 }
 
-/** A finished lesson or review: XP, streak and the lesson's best score. */
-export function finishSession(lessonId: string | null, xp: number, accuracy: number) {
+/** A finished lesson or review: XP, minutes, streak and the lesson's best score. */
+export function finishSession(lessonId: string | null, xp: number, accuracy: number, minutes: number) {
   const p = read()
   const t = today()
+  const cutoff = addDays(t, -60)
   const days = { ...p.days, [t]: (p.days[t] ?? 0) + xp }
-  for (const d of Object.keys(days)) if (d < addDays(t, -60)) delete days[d]
+  const mins = { ...p.minutes, [t]: (p.minutes[t] ?? 0) + minutes }
+  for (const d of Object.keys(days)) if (d < cutoff) delete days[d]
+  for (const d of Object.keys(mins)) if (d < cutoff) delete mins[d]
   const s = p.streak
-  const streak = s.last === t ? s : { count: s.last === addDays(t, -1) ? s.count + 1 : 1, last: t }
+  let streak = s
+  let usedFreezes = 0
+  if (s.last !== t) {
+    const missed = s.last ? daysBetween(s.last, t) - 1 : Infinity
+    const alive = missed <= s.freezes
+    usedFreezes = alive ? missed : 0
+    const count = alive ? s.count + 1 : 1
+    const earned = count % 7 === 0 ? 1 : 0
+    streak = { count, last: t, best: Math.max(s.best, count), freezes: Math.min(MAX_FREEZES, (alive ? s.freezes - usedFreezes : s.freezes) + earned) }
+  }
   const lessons = { ...p.lessons }
   if (lessonId) {
     const prev = lessons[lessonId]
     lessons[lessonId] = { best: Math.max(prev?.best ?? 0, accuracy), runs: (prev?.runs ?? 0) + 1, last: t }
   }
-  write({ ...p, xp: p.xp + xp, days, streak, lessons })
-  return { streak: streak.count, extended: s.last !== t }
+  write({
+    ...p, xp: p.xp + xp, days, minutes: mins, totalMinutes: p.totalMinutes + minutes, streak, lessons,
+    reviews: p.reviews + (lessonId ? 0 : 1),
+    perfect: p.perfect + (lessonId && accuracy === 100 ? 1 : 0),
+  })
+  return { streak: streak.count, extended: s.last !== t, usedFreezes, earnedFreeze: streak.freezes > s.freezes - usedFreezes }
 }
+
+/** Badges are judged in achievements.ts; this stores the ones newly earned. */
+export function grantBadges(ids: string[]) {
+  if (!ids.length) return
+  const p = read()
+  const t = today()
+  write({ ...p, badges: { ...p.badges, ...Object.fromEntries(ids.map(id => [id, t])) } })
+}
+
+export function getProgress() { return read() }
 
 export function setGoal(goal: number) { write({ ...read(), goal }) }
 

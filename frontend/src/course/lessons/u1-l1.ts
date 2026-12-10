@@ -83,6 +83,14 @@ export const lesson: Lesson = {
       explain: 'The first measurement left the qubit in |1⟩, so the second one gives 1. The 50/50 odds only apply to a freshly prepared qubit.',
     },
     {
+      kind: 'fill', id: 'count-30', concepts: ['shots', 'amplitude'],
+      prompt: 'A qubit gives 1 with a chance of 30%. You prepare and measure it 200 times. About how many 1s do you expect?',
+      after: 'ones',
+      accept: [60], tolerance: 0.5,
+      hint: 'Multiply the chance by the number of shots.',
+      explain: '30% of 200 is 60. A real run gives a number near 60, not exactly 60, because every shot is random.',
+    },
+    {
       kind: 'order', id: 'order-shots', concepts: ['shots', 'collapse'],
       prompt: 'Put the steps for estimating a qubit’s probabilities in order. One card doesn’t belong.',
       steps: ['Prepare a fresh qubit in the state', 'Measure it and note 0 or 1', 'Repeat many times', 'Divide the counts by the number of shots'],

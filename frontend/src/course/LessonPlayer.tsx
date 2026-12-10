@@ -1,8 +1,10 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { Check, Flame, RotateCcw, X, Zap } from 'lucide-react'
+import { Check, Coffee, Flame, RotateCcw, X, Zap } from 'lucide-react'
 import type { Exercise, Step } from './types'
 import { dueMistakes, finishSession, recordAnswer, useProgress, today } from './progress'
+import { awardBadges, type Badge } from './achievements'
+import { BadgeMedal } from './BadgeView'
 import type { Answer } from './exercises/common'
 import Choice from './exercises/Choice'
 import Fill from './exercises/Fill'
@@ -53,7 +55,8 @@ export default function LessonPlayer({ title, items, lessonId, buildsOn, nextTo 
   const [quitting, setQuitting] = useState(false)
   const [firstRight, setFirstRight] = useState(0)
   const [missed, setMissed] = useState(0)
-  const [result, setResult] = useState<{ xp: number; accuracy: number; streak: number; extended: boolean } | null>(null)
+  const [result, setResult] = useState<{ xp: number; accuracy: number; streak: number; extended: boolean; minutes: number; usedFreezes: number; earnedFreeze: boolean; badges: Badge[] } | null>(null)
+  const started = useRef(Date.now())
   const tries = useRef(new Map<string, number>())
   const progress = useProgress()
   const exerciseCount = useMemo(() => items.filter(i => i.step.kind !== 'teach').length, [items])
@@ -90,8 +93,10 @@ export default function LessonPlayer({ title, items, lessonId, buildsOn, nextTo 
     const accuracy = exerciseCount ? Math.round((firstRight / exerciseCount) * 100) : 100
     const replay = lessonId !== null && !!progress.lessons[lessonId]
     const xp = lessonId === null ? 10 : replay ? 5 : 10 + (accuracy === 100 ? 5 : 0)
-    const r = finishSession(lessonId, xp, accuracy)
-    setResult({ xp, accuracy, ...r })
+    // Time on task, in whole minutes, capped so a tab left open doesn't count as study.
+    const minutes = Math.min(15, Math.max(1, Math.round((Date.now() - started.current) / 60_000)))
+    const r = finishSession(lessonId, xp, accuracy, minutes)
+    setResult({ xp, accuracy, minutes, ...r, badges: awardBadges() })
   }, [pos, queue.length, exerciseCount, firstRight, lessonId, progress.lessons])
 
   useEffect(() => {
@@ -107,7 +112,7 @@ export default function LessonPlayer({ title, items, lessonId, buildsOn, nextTo 
   }, [isTeach, checked, check, next, quitting, result])
 
   if (result) {
-    const todayXp = progress.days[today()] ?? 0
+    const todayMin = progress.minutes[today()] ?? 0
     const pile = dueMistakes(progress).length
     return (
       <div className="max-w-xl mx-auto text-center space-y-6 py-6 animate-fade-up">
@@ -122,9 +127,27 @@ export default function LessonPlayer({ title, items, lessonId, buildsOn, nextTo 
           <div className="rounded-xl border border-gray-200 bg-surface p-3"><div className="text-2xl font-bold text-orange-600 tabular-nums flex items-center justify-center gap-1"><Flame className="w-5 h-5" />{result.streak}</div><div className="text-xs text-gray-500">{result.extended ? 'day streak, +1 today' : 'day streak'}</div></div>
         </div>
         <div className="text-left space-y-1">
-          <div className="flex justify-between text-sm"><span className="text-gray-700">Today’s goal</span><span className="tabular-nums text-gray-500">{Math.min(todayXp, progress.goal)} / {progress.goal} XP</span></div>
-          <div className="h-3 rounded-full bg-gray-100 overflow-hidden"><div className="h-full bg-amber-400 rounded-full" style={{ width: `${Math.min(100, (todayXp / progress.goal) * 100)}%` }} /></div>
+          <div className="flex justify-between text-sm"><span className="text-gray-700">{todayMin >= progress.goal ? 'Today’s goal met' : 'Today’s goal'}</span><span className="tabular-nums text-gray-500">{Math.min(todayMin, progress.goal)} / {progress.goal} minutes</span></div>
+          <div className="h-3 rounded-full bg-gray-100 overflow-hidden"><div className="h-full bg-amber-400 rounded-full" style={{ width: `${Math.min(100, (todayMin / progress.goal) * 100)}%` }} /></div>
         </div>
+        {(result.usedFreezes > 0 || result.earnedFreeze) && (
+          <p className="text-sm text-gray-600 flex items-center justify-center gap-2">
+            <Coffee className="w-4 h-4 text-orange-600 shrink-0" />
+            {result.usedFreezes > 0
+              ? `A saved rest day covered ${result.usedFreezes === 1 ? 'the day' : `the ${result.usedFreezes} days`} you missed, so your streak is safe.`
+              : 'A week in a row! You earned a rest day: miss a day and it keeps your streak going.'}
+          </p>
+        )}
+        {result.badges.length > 0 && (
+          <div className="rounded-xl border border-amber-300 bg-amber-50 p-4 space-y-3 text-left">
+            <h2 className="font-semibold text-gray-900 text-center">{result.badges.length === 1 ? 'New badge' : `${result.badges.length} new badges`}</h2>
+            <ul className="space-y-2">
+              {result.badges.map(b => (
+                <li key={b.id} className="flex items-center gap-3"><BadgeMedal icon={b.icon} earned /><span><span className="block font-medium text-gray-900">{b.title}</span><span className="block text-xs text-gray-600">{b.blurb}</span></span></li>
+              ))}
+            </ul>
+          </div>
+        )}
         {missed > 0 && (
           <p className="text-sm text-gray-600">
             {missed === 1 ? 'One question you missed is' : `${missed} questions you missed are`} in your review pile. They’ll come back today, then after 1, 3, 7, 14 and 30 days until they stick.

@@ -1,6 +1,6 @@
 # Quantum path: course plan
 
-A long, Duolingo-style course on the site, from a first qubit to current research. Lessons take about five minutes, mix short ideas with practice, keep bringing back earlier ideas, and save every mistake for spaced review. The site is static, so progress lives in the learner's browser.
+A long, Duolingo-style course on the site, from a first qubit to current research. Lessons take about 10 minutes, one a day, mix short ideas with practice, keep bringing back earlier ideas, and save every mistake for spaced review. The site is static, so progress lives in the learner's browser.
 
 The course page is `#/course`; lessons are `#/course/u1-l1` and so on; review is `#/course/review`. Two lessons are written as samples. The rest of the outline is in `frontend/src/course/outline.ts` and shows on the course page as "coming soon".
 
@@ -18,36 +18,44 @@ The course page is `#/course`; lessons are `#/course/u1-l1` and so on; review is
 
 ## 2. The plan
 
-Six sections, 31 units, about 150 lessons. Each unit ends with a unit review; each section ends with a checkpoint that lets a learner test out of it. The "Go deeper" links come from the site's Learn page, so the course points to the best free material rather than copying it.
+Seven parts, 55 units, 281 lessons. At one 10-minute lesson a day that is 281 days: about 40 weeks, or 9 months. A learner who sets a 20-minute goal finishes in about 20 weeks.
 
-| Section | Level | Units |
-| --- | --- | --- |
-| 1. First steps | Beginner | Bits and qubits · The math toolkit · Single-qubit gates · Two qubits and entanglement · Your first real circuits |
-| 2. Circuits and first algorithms | Beginner | Interference · Quantum protocols · Oracle algorithms · Universality and compiling |
-| 3. Core algorithms | Intermediate | Quantum Fourier transform · Phase estimation · Shor's algorithm · Grover's search · Simulating physics · What a speedup means |
-| 4. Noise and error correction | Intermediate | Mixed states · Noise · Error mitigation · Error-correcting codes · The surface code · Fault tolerance |
-| 5. Building quantum computers | Intermediate | Superconducting qubits · Atoms and ions · Photons, spins and topology · Measuring progress · Simulating quantum computers |
-| 6. Applications and the frontier | Advanced | Chemistry and materials · Optimization and machine learning · Cryptography · Quantum advantage · The research frontier |
+Quantum mechanics needs a lot of math and physics, so the plan has three tracks. Thirty units teach quantum computing itself (147 lessons). Fourteen math units (77 lessons) and eleven physics units (57 lessons) teach the foundations. Each foundation unit sits just before the first quantum unit that needs it, not in a block at the start, so the learner meets each tool when it is about to be used (complex numbers just before the Bloch sphere, eigenvalues just before phase estimation, number theory just before Shor). No background is assumed beyond school algebra.
+
+Each unit ends with a unit review; each part ends with a checkpoint that lets a learner test out of it. The "Go deeper" links come from the site's Learn page. The foundation units also link to free math and physics material that the Learn page doesn't cover (3Blue1Brown, MIT OpenCourseWare 18.05, 18.06 and 8.04, and the Feynman Lectures).
+
+| Part | Level | Lessons, weeks at 10 min a day | Units (**M** math, **P** physics) |
+| --- | --- | --- | --- |
+| 1. First steps | Beginner | 27, ~4 | Bits and qubits · **M** Probability and shots · **M** Angles, waves and exponents · **P** Light and polarization · **M** Complex numbers |
+| 2. The language of qubits | Beginner | 43, ~6 | **M** Vectors and states · **M** Matrices and gates · **P** Spin and magnets · Single-qubit gates · **M** Tensor products · Two qubits and entanglement · **P** Bell's theorem · Your first real circuits |
+| 3. Circuits and first algorithms | Beginner | 29, ~4 | **P** Waves and the double slit · Interference · Quantum protocols · **M** Bits, logic and cost · Oracle algorithms · Universality and compiling |
+| 4. Core algorithms | Intermediate | 54, ~8 | **M** Fourier analysis · Quantum Fourier transform · **M** Eigenvalues and eigenvectors · **P** Observables and uncertainty · Phase estimation · **M** Number theory for Shor · Shor's algorithm · Grover's search · **P** Energy and time evolution · Simulating physics · What a speedup means |
+| 5. Noise and error correction | Intermediate | 54, ~8 | **M** The operator toolkit · Mixed states · **P** The environment and decoherence · Noise · **M** Statistics for experiments · Error mitigation · **M** Information and classical codes · Error-correcting codes · The surface code · Fault tolerance |
+| 6. Building quantum computers | Intermediate | 39, ~6 | **P** Oscillators and superconductors · Superconducting qubits · **P** Atoms and light · **P** Trapping and cooling · Atoms and ions · Photons, spins and topology · Measuring progress · Simulating quantum computers |
+| 7. Applications and the frontier | Advanced | 35, ~5 | **P** Electrons in molecules · Chemistry and materials · **M** Optimization and gradients · Optimization and machine learning · Cryptography · Quantum advantage · The research frontier |
 
 How it draws on the rest of the site: Hardware and Trends feed the noise, hardware and progress units; Applications feeds Shor's resource estimates, chemistry, optimisation and the advantage unit; Policy feeds the cryptography unit; Facilities feeds the hardware units; Papers feeds the last unit, which will write a few questions about a new paper each week.
 
 ## 3. Lesson format
 
-- About 5 minutes: two to four idea cards and eight to ten questions.
+- About 10 minutes: two to four idea cards and nine to eleven questions, plus up to two warm-up questions from the review pile. `estimateMinutes()` in `tracker.ts` gives a rough check (the two sample lessons come to about 9 and 10 minutes before warm-ups and retries).
 - Question types built so far: multiple choice (and true or false), fill in a number, match pairs, put cards in order (with a card that doesn't belong, tap or drag), circuit puzzles (drag or tap gates onto a wire, see the state after each gate, run 100 shots), and a lab (turn a dial or drag the state arrow, measure once to see the collapse, run shots).
 - Planned types: spot the error in a worked calculation, predict-then-run with a simulator, Bloch-sphere targets ("rotate the arrow to |−⟩"), syndrome puzzles, and short code-reading questions for Qiskit.
 - Check, then feedback with the reason, right or wrong. A wrong answer comes back at the end of the lesson (up to three tries) and goes into the review pile.
 - Lessons unlock in order. A finished lesson can be replayed for practice.
 
-## 4. Progress (kept in the browser)
+## 4. Progress, streaks and badges (kept in the browser)
 
 Stored under one `localStorage` key, `qe-course-v1`. Nothing is sent anywhere.
 
+- **Daily goal in minutes:** 5, 10 (default, about one lesson), 15 or 20. Time on task is measured per lesson, capped at 15 minutes so a tab left open doesn't count.
+- **Streak:** days in a row with at least one finished lesson or review. Every 7 days in a row earns a rest day (up to 2). A rest day covers a missed day instead of breaking the streak, which suits a 10-minutes-a-day habit with the odd busy day. The best streak is kept.
 - **XP:** 10 for a new lesson, 5 more for no mistakes, 5 for a replay, 10 for a review session.
-- **Daily goal:** 10, 20 (default), 30 or 50 XP.
-- **Streak:** days in a row with at least one finished lesson or review. It counts as alive until the end of the next day.
+- **Course tracker:** percent of the path done, lessons and units done, and the days left at the learner's own goal, with a finish month. Progress bars for each track (quantum, math, physics), and a course map with one square per unit, coloured by track: outlined (not started), faded (started), ticked (done) or crowned (mastered). Tapping a square opens that unit.
+- **Mastery:** a unit is done when all its lessons are done, and mastered when every question missed in it has also come back right five times in spaced review. So mastery reflects the review pile, not just finishing.
+- **Badges (29):** first lesson; perfect lessons (1 and 10); streaks (3, 7, 30, 100 days); time learning (1 and 10 hours); review sessions (1 and 25); 10 missed questions reviewed until they stick; first unit done; units mastered (1 and 10); first math unit and all math foundations; first physics unit and all physics foundations; one for each of the seven parts; XP (500 and 2,000); and the whole path. Locked badges show how close they are ("4/7 days"). New badges appear on the finish screen of the lesson that earned them.
 - **Best score** per lesson, shown on the path (a star for 100%).
-- Later: a "copy my progress" code to move between devices, a streak freeze, and unit "legendary" challenges.
+- Later: a "copy my progress" code to move between devices.
 
 ## 5. Mistake tracker and spaced review
 
@@ -85,7 +93,7 @@ One per unit, placed where it teaches the idea:
 
 ## 8. Building it out
 
-1. Finish unit 1 (three more lessons and the unit review), then section 1. That is about 25 lessons and covers the beginner material most learners start with.
+1. Finish unit 1 (three more lessons and the unit review), then part 1 with its probability, angles, light and complex-number units. That is 27 lessons, about four weeks of daily learning.
 2. Add the Bloch sphere and two-qubit simulators, which sections 1 and 2 need.
 3. Write content in the same TypeScript format (`frontend/src/course/lessons/`), one file per lesson, each question tagged with concepts.
 4. Add the progress code for moving devices, and consider FSRS for review timing once the course is longer.
