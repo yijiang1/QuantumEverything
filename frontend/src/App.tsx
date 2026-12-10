@@ -16,6 +16,8 @@ import Applications from './pages/Applications'
 import EventsJobs from './pages/EventsJobs'
 import Trends from './pages/Trends'
 import Learn from './pages/Learn'
+import Course from './pages/Course'
+import CourseLesson, { CourseReview } from './pages/CourseLesson'
 import ReadingList from './pages/ReadingList'
 import { AnalysesList, AnalysisDetail } from './pages/Analyses'
 
@@ -56,6 +58,9 @@ export default function App() {
             <Route path="/events" element={<EventsJobs />} />
             <Route path="/trends" element={<Trends />} />
             <Route path="/learn" element={<Learn />} />
+            <Route path="/course" element={<Course />} />
+            <Route path="/course/review" element={<CourseReview />} />
+            <Route path="/course/:lessonId" element={<CourseLesson />} />
             <Route path="/news" element={<News />} />
             <Route path="/analyses" element={<AnalysesList />} />
             <Route path="/analyses/:slug" element={<AnalysisDetail />} />

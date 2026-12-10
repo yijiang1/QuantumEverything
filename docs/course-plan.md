@@ -1,0 +1,91 @@
+# Quantum path: course plan
+
+A long, Duolingo-style course on the site, from a first qubit to current research. Lessons take about five minutes, mix short ideas with practice, keep bringing back earlier ideas, and save every mistake for spaced review. The site is static, so progress lives in the learner's browser.
+
+The course page is `#/course`; lessons are `#/course/u1-l1` and so on; review is `#/course/review`. Two lessons are written as samples. The rest of the outline is in `frontend/src/course/outline.ts` and shows on the course page as "coming soon".
+
+## 1. What the research says, and what we borrow
+
+| Idea | Evidence | How the course uses it |
+| --- | --- | --- |
+| Questions inside the reading, then spaced review | Quantum Country (Matuschak and Nielsen): readers who had recalled an answer over 5+ days were still right about 95% of the time months later, and the median full-year reader lapsed on about 2% of reviews (10 of 463) ([notes](https://notes.andymatuschak.org/z2Rv4RAjXUrwa3fMYn9Q1iR)). Prompts inside the essay lifted one-month recall on the hardest cards from 42% to about 70% ([notes](https://notes.andymatuschak.org/zHMuXkWrGpDVQ6j82YNK2iD)). | Every lesson alternates one-idea cards with questions. Missed questions go into a review pile on an expanding schedule. |
+| Spaced and interleaved practice beats blocked practice | Rohrer et al. (2020): seventh-graders given mostly interleaved maths practice scored 61% on a surprise test a month later, against 38% for blocked practice; spacing also helped college precalculus ([Rohrer and Hartwig summary](https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-spaced-and-interleaved-mathematics-practice-rohrer-hartwig.pdf)). | Each lesson reuses earlier concepts inside new questions, and review sessions shuffle items from different lessons so the learner has to recognise which idea applies. |
+| Model forgetting per item | Duolingo's half-life regression (Settles and Meeder, ACL 2016): recall p = 2^(−Δ/h), with half-life h learned from a learner's history; it cut prediction error by 45% or more against Leitner boxes ([paper](https://preview.aclanthology.org/fix_video/P16-1174.pdf)). FSRS is an open, MIT-licensed successor used by Anki, with a TypeScript port ([repo](https://www.github.com/open-spaced-repetition/free-spaced-repetition-scheduler)). | Mistakes use simple Leitner boxes (1, 3, 7, 14, 30 days). Each concept also has a half-life that doubles on a right answer on a new day and halves on a wrong one; concepts whose strength drops under 50% are pulled into review. FSRS is the upgrade path once there is enough data. |
+| Target the known misconceptions, and have learners commit to an answer first | Hu, Li and Singh (Pittsburgh) found students confuse N with 2^N, call any superposition entangled, think one qubit's measurement yields more than one bit, forget collapse after a first measurement, and propose non-unitary "gates". Their guided-inquiry tutorial, which asks students to commit to an answer before explaining, improved most of these ([arXiv:2408.04859](https://arxiv.org/pdf/2408.04859)). | Wrong options are the real misconceptions, and "Predict first" questions come before the explanation. Lesson 1 already covers one-bit readout, collapse and squaring amplitudes. |
+| Work through gates step by step before shortcuts | Plueger, Wilcox, Pollock and Passante (2026): students over-applied "CNOT doesn't change the control qubit" to superposed inputs; applying the gate state by state was the reliable base to build shortcuts on ([arXiv:2604.16624](https://arxiv.org/pdf/2604.16624)). | The circuit builder shows the state after every gate. Unit 4 will teach CNOT by stepping through inputs, then test the shortcut on cases where it fails. |
+| Playful, composable simulations | Quantum Flytrap's Virtual Lab builds experiments from drag-and-drop pieces and draws amplitudes so size shows probability and hue shows phase, which also works for colour-blind users ([arXiv:2203.13300](https://ar5iv.labs.arxiv.org/html/2203.13300)). A review of nine quantum games and tools, including Hello Quantum, Quantum Odyssey and ScienceAtHome, gives guidelines for using them in teaching ([arXiv:2202.07756](https://arxiv.org/abs/2202.07756v3)). IBM's interactive Qiskit textbook found readers wanted to change values and see results, and also wanted a short maths refresher ([arXiv:2012.09629](https://ar5iv.labs.arxiv.org/html/2012.09629)). | Each unit gets one interactive demo or game (list below). Unit 2 is the maths refresher, kept optional for learners who test out. |
+| Short lessons, a visible path, streaks and built-in review | Duolingo's method: learn by doing, personalised practice, bite-sized lessons with points and streaks ([blog](https://blog.duolingo.com/duolingo-teaching-method)); its path mixes new lessons with review and ends units with harder challenges ([blog](https://blog.duolingo.com/new-duolingo-home-screen-design)). | A path of lesson circles per unit, XP, a daily goal and a streak, a unit review at the end of every unit and a checkpoint at the end of every section. |
+
+## 2. The plan
+
+Six sections, 31 units, about 150 lessons. Each unit ends with a unit review; each section ends with a checkpoint that lets a learner test out of it. The "Go deeper" links come from the site's Learn page, so the course points to the best free material rather than copying it.
+
+| Section | Level | Units |
+| --- | --- | --- |
+| 1. First steps | Beginner | Bits and qubits · The math toolkit · Single-qubit gates · Two qubits and entanglement · Your first real circuits |
+| 2. Circuits and first algorithms | Beginner | Interference · Quantum protocols · Oracle algorithms · Universality and compiling |
+| 3. Core algorithms | Intermediate | Quantum Fourier transform · Phase estimation · Shor's algorithm · Grover's search · Simulating physics · What a speedup means |
+| 4. Noise and error correction | Intermediate | Mixed states · Noise · Error mitigation · Error-correcting codes · The surface code · Fault tolerance |
+| 5. Building quantum computers | Intermediate | Superconducting qubits · Atoms and ions · Photons, spins and topology · Measuring progress · Simulating quantum computers |
+| 6. Applications and the frontier | Advanced | Chemistry and materials · Optimization and machine learning · Cryptography · Quantum advantage · The research frontier |
+
+How it draws on the rest of the site: Hardware and Trends feed the noise, hardware and progress units; Applications feeds Shor's resource estimates, chemistry, optimisation and the advantage unit; Policy feeds the cryptography unit; Facilities feeds the hardware units; Papers feeds the last unit, which will write a few questions about a new paper each week.
+
+## 3. Lesson format
+
+- About 5 minutes: two to four idea cards and eight to ten questions.
+- Question types built so far: multiple choice (and true or false), fill in a number, match pairs, put cards in order (with a card that doesn't belong, tap or drag), circuit puzzles (drag or tap gates onto a wire, see the state after each gate, run 100 shots), and a lab (turn a dial or drag the state arrow, measure once to see the collapse, run shots).
+- Planned types: spot the error in a worked calculation, predict-then-run with a simulator, Bloch-sphere targets ("rotate the arrow to |−⟩"), syndrome puzzles, and short code-reading questions for Qiskit.
+- Check, then feedback with the reason, right or wrong. A wrong answer comes back at the end of the lesson (up to three tries) and goes into the review pile.
+- Lessons unlock in order. A finished lesson can be replayed for practice.
+
+## 4. Progress (kept in the browser)
+
+Stored under one `localStorage` key, `qe-course-v1`. Nothing is sent anywhere.
+
+- **XP:** 10 for a new lesson, 5 more for no mistakes, 5 for a replay, 10 for a review session.
+- **Daily goal:** 10, 20 (default), 30 or 50 XP.
+- **Streak:** days in a row with at least one finished lesson or review. It counts as alive until the end of the next day.
+- **Best score** per lesson, shown on the path (a star for 100%).
+- Later: a "copy my progress" code to move between devices, a streak freeze, and unit "legendary" challenges.
+
+## 5. Mistake tracker and spaced review
+
+- Every question answered wrong on its first try goes into the review pile under `lessonId:questionId`.
+- A fresh mistake can be reviewed the same day. Each right answer in review moves it up a box: it comes back after 1, 3, 7, 14 and then 30 days, and after five right answers it counts as mastered. A wrong answer in review sends it back to the start.
+- Starting a new lesson pulls in up to two due mistakes from earlier lessons as a warm-up, so mistakes come back even for learners who never open review.
+- Review sessions take every due mistake, top up to eight items with questions on the concepts that are fading, and shuffle them.
+- The course page shows the pile (due, learning, mastered) and a "How well you remember" bar per concept.
+
+## 6. Reusing earlier lessons
+
+Every question is tagged with the concepts it uses. Each new lesson declares what it builds on and practises the earlier concepts inside its new questions, the way a language course keeps reusing old words in new sentences. In the sample, lesson 2 opens with a lesson 1 warm-up, asks for the probability of a minus-sign amplitude (lesson 1's squaring rule on lesson 2's H gate), uses shots to check a circuit, and ends on a question that only works if you remember that measuring collapses the state. Those questions carry a small "From lesson 1" label.
+
+## 7. Interactive demos and games
+
+One per unit, placed where it teaches the idea:
+
+| Unit | Demo or game |
+| --- | --- |
+| Bits and qubits | Quantum coin lab (built) and the one-wire circuit builder (built) |
+| The math toolkit | Matrix machine: drop a state in, watch the matrix act on it |
+| Single-qubit gates | Rotatable Bloch sphere; gates animate the arrow |
+| Two qubits | Correlation game: measure two qubits many times and spot entanglement |
+| First real circuits | Drag-and-drop builder for up to three qubits |
+| Interference | Interferometer puzzle: place beam splitters so the photon always reaches the target |
+| Protocols | Eavesdropper game for BB84 |
+| Oracle algorithms | Guess the hidden string, classical against one quantum query |
+| Universality | Gate golf: rebuild a target gate in as few moves as possible |
+| QFT | Clock-hand view of the QFT on three qubits |
+| Shor | Period finder for small numbers |
+| Grover | Amplitude bars that grow round by round, with an overshoot warning |
+| Noise | Noisy coin: turn up the noise and watch a Bell pair fade |
+| Codes and surface code | Syndrome puzzle, then a small surface-code decoder game |
+| Atoms and ions | Tweezer puzzle: rearrange atoms into a full grid |
+
+## 8. Building it out
+
+1. Finish unit 1 (three more lessons and the unit review), then section 1. That is about 25 lessons and covers the beginner material most learners start with.
+2. Add the Bloch sphere and two-qubit simulators, which sections 1 and 2 need.
+3. Write content in the same TypeScript format (`frontend/src/course/lessons/`), one file per lesson, each question tagged with concepts.
+4. Add the progress code for moving devices, and consider FSRS for review timing once the course is longer.
