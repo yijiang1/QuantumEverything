@@ -1,5 +1,205 @@
 [
  {
+  "title": "Quantinuum Outlines Bidirectional AI and Quantum Architecture Linking LLM Algorithm Discovery and GenQAI Circuit Synthesis",
+  "summary": "Quantinuum outlined a bidirectional AI-quantum architecture that integrates classical multi-agent LLM algorithm synthesis with trapped-ion quantum processors. The framework leverages evolutionary models and transformer-based GenQAI to accelerate electronic-structure and combinatorial optimization workloads. The post Quantinuum Outlines Bidirectional AI and Quantum Architecture Linking LLM Algorithm Discovery and GenQAI Circuit Synthesis appeared first on Quantum Computing Report .",
+  "link": "https://quantumcomputingreport.com/quantinuum-outlines-bidirectional-ai-and-quantum-architecture-linking-llm-algorithm-discovery-and-genqai-circuit-synthesis/",
+  "published": "Wed, 09 Dec 2026 20:28:31 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796865539.3317497,
+  "id": "90adf1cbb71b"
+ },
+ {
+  "title": "Quantinuum Details Fault-Tolerance Scaling Benchmarks Comparing Helios Trapped-Ion Architecture Against Superconducting and Neutral-Atom Systems",
+  "summary": "Quantinuum published benchmarks comparing its Helios trapped-ion processor against superconducting and neutral-atom systems, highlighting a superior logical fidelity of 99.9995% and a 12x error suppression factor. The technical analysis contrasts these results with Google Willow's 2.14x suppression factor and outlines structural constraints facing neutral-atom architectures at utility scale. The post Quantinuum Details Fault-Tolerance Scaling Benchmarks Comparing Helios Trapped-Ion Architecture ",
+  "link": "https://quantumcomputingreport.com/quantinuum-details-fault-tolerance-scaling-benchmarks-comparing-helios-trapped-ion-architecture-against-superconducting-and-neutral-atom-systems/",
+  "published": "Wed, 09 Dec 2026 20:13:42 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796865539.3317497,
+  "id": "d1deeb12575e"
+ },
+ {
+  "title": "QTensor Wins Quantinuum 2026 Singapore Grand Challenge With 1-Million-Amplitude State Preparation on Helios",
+  "summary": "Team QTensor won Quantinuum's 2026 Singapore Grand Challenge by using their Q-MERGE protocol in Guppy to prepare approximate quantum states of over 1 million amplitudes on the Helios processor. The collaboration between the University of Western Australia and PEACCEL successfully addressed the quantum data-loading bottleneck for biomedical imaging workloads using dynamic mid-circuit measurement and conditional retry logic. The post QTensor Wins Quantinuum 2026 Singapore Grand Challenge With 1-Mi",
+  "link": "https://quantumcomputingreport.com/qtensor-wins-quantinuum-2026-singapore-grand-challenge-with-1-million-amplitude-state-preparation-on-helios/",
+  "published": "Wed, 09 Dec 2026 20:07:13 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796865539.3317497,
+  "id": "9f1d35c19285"
+ },
+ {
+  "title": "Wellcome Leap Launches $40 Million Quantum for Bio 2.0 Program With IBM, Quantinuum, QuEra, AstraZeneca, and Novartis",
+  "summary": "Wellcome Leap has launched the $40 million Quantum for Bio 2.0 program, backed by industry leaders like IBM, Quantinuum, QuEra, AstraZeneca, and Novartis. The three-year initiative focuses on using quantum-classical computing to model human drug metabolism and predict cytochrome P450 enzyme interactions. Ultimately, the program aims to reduce computational overhead by 1,000 times to accelerate pharmaceutical development. The post Wellcome Leap Launches $40 Million Quantum for Bio 2.0 Program Wit",
+  "link": "https://quantumcomputingreport.com/wellcome-leap-launches-40-million-quantum-for-bio-2-0-program-with-ibm-quantinuum-quera-astrazeneca-and-novartis/",
+  "published": "Wed, 09 Dec 2026 19:23:46 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796865539.3317497,
+  "id": "a4749b931915"
+ },
+ {
+  "title": "IBM Expands Quantum Healthcare Footprint as Supporting Partner for Wellcome Leap’s $40 Million Q4Bio 2.0 Program",
+  "summary": "IBM has joined Wellcome Leap’s $40 million Q4Bio 2.0 program as a supporting hardware partner, providing research teams with access to quantum processors and technical support. Building on its success in the inaugural challenge, IBM will help tackle complex biomedical workloads where classical predictive reliability falls short. The three-year initiative aims to drive industrial utility by benchmarking quantum-classical predictions against classical methods and wet-lab assays. The post IBM Expan",
+  "link": "https://quantumcomputingreport.com/ibm-expands-quantum-healthcare-footprint-as-supporting-partner-for-wellcome-leaps-40-million-q4bio-2-0-program/",
+  "published": "Wed, 09 Dec 2026 19:20:03 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796865539.3317497,
+  "id": "dc0a8648b7b7"
+ },
+ {
+  "title": "QuEra Computing Joins Wellcome Leap’s $40 Million Quantum for Bio 2.0 Program to Align Drug Metabolism Algorithms With Fault-Tolerant Neutral-Atom Hardware",
+  "summary": "QuEra Computing has joined Wellcome Leap’s $40 million Quantum for Bio 2.0 program as a hardware partner to support drug metabolism simulations using neutral-atom quantum computers. Through a three-stage engagement funnel, QuEra will provide compute hours and algorithm co-design leading up to its 2028 Libra processor launch. The initiative aims to align pharmaceutical research needs with its fault-tolerant hardware roadmap through 2029. The post QuEra Computing Joins Wellcome Leap’s $40 Million ",
+  "link": "https://quantumcomputingreport.com/quera-computing-joins-wellcome-leaps-40-million-quantum-for-bio-2-0-program-to-align-drug-metabolism-algorithms-with-fault-tolerant-neutral-atom-hardware/",
+  "published": "Wed, 09 Dec 2026 19:17:50 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796865539.3317497,
+  "id": "89f02498f8ce"
+ },
+ {
+  "title": "Atom Computing Raises $355 Million Series D at $5.9 Billion Valuation to Scale Fault-Tolerant Quantum System Manufacturing",
+  "summary": "Boulder-based neutral-atom quantum computing company Atom Computing raised $355 million in a Series D round at a $5.9 billion valuation, bringing its total 2026 capital to over $780 million. The funding will expand manufacturing capacity in Boulder, scale production of next-generation fault-tolerant hardware, and advance quantum application software development. The post Atom Computing Raises $355 Million Series D at $5.9 Billion Valuation to Scale Fault-Tolerant Quantum System Manufacturing app",
+  "link": "https://quantumcomputingreport.com/atom-computing-raises-355-million-series-d-at-5-9-billion-valuation-to-scale-fault-tolerant-quantum-system-manufacturing/",
+  "published": "Wed, 09 Dec 2026 18:25:53 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796865539.3317497,
+  "id": "9ac591e6fa1d"
+ },
+ {
+  "title": "QTREX Partners with AmTechs to Expand in Japan’s Quantum Market",
+  "summary": "Insider Brief QTREX has entered a commercial collaboration with Tokyo-based AmTechs Corporation to market and distribute its additively manufactured cryogenic interconnects in Japan. AmTechs will provide local engineering support and use its existing relationships with Japanese research institutions, government agencies and quantum hardware companies to support QTREX‘s market access. The collaboration forms part of QTREX‘s […]",
+  "link": "https://thequantuminsider.com/2026/12/09/qtrex-amtechs-partnership-japan-quantum-market/",
+  "published": "Wed, 09 Dec 2026 16:43:45 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796865539.3317497,
+  "id": "b418cbec4b44"
+ },
+ {
+  "title": "Rhonexum Launches Cryo-CMOS Switch Matrix for Quantum Computers",
+  "summary": "Insider Brief Rhonexum has introduced the Bernina Switch Matrix Baseband (SM-BB), its first commercial product, designed to multiplex quantum computer control lines inside cryogenic refrigerators. The cryo-CMOS switch matrix supports multiplexing ratios of 2, 4 and 16 and is designed to work across five major quantum computing modalities. SM-BB is available in limited quantities through […]",
+  "link": "https://thequantuminsider.com/2026/12/09/rhonexum-launches-first-commercial-product-bernina-sm-bb/",
+  "published": "Wed, 09 Dec 2026 16:35:41 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796865539.3317497,
+  "id": "c7fb2cb94de6"
+ },
+ {
+  "title": "PsiQuantum and GlobalFoundries Extend Silicon Photonics Partnership",
+  "summary": "Insider Brief PsiQuantum and GlobalFoundries have extended and expanded their silicon photonics partnership by three years to advance manufacturing for utility-scale, fault-tolerant quantum computers. PsiQuantum expects its total investment in the programme to reach approximately $360 million by the end of 2029, covering the development and manufacturing of photonic and electronic integrated circuits. The expanded […]",
+  "link": "https://thequantuminsider.com/2026/12/09/psiquantum-globalfoundries-extend-silicon-photonics-partnership/",
+  "published": "Wed, 09 Dec 2026 15:24:22 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796865539.3317497,
+  "id": "df735862e522"
+ },
+ {
+  "title": "Quantum Computing Study Cuts Bitcoin Key-Recovery Estimate to 21 Seconds",
+  "summary": "Insider Brief Researchers estimate that a fleet of future quantum computers could recover a Bitcoin private key in about 21 seconds, down from nearly five minutes in an earlier estimate. The study puts the chance of recovering a Bitcoin key before the next block at about 97%, up from 61%, assuming access to fast, fault-tolerant […]",
+  "link": "https://thequantuminsider.com/2026/12/09/quantum-computing-study-cuts-bitcoin-key-recovery-estimate-to-21-seconds/",
+  "published": "Wed, 09 Dec 2026 14:14:13 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796865539.3317497,
+  "id": "0f2bc13ff6c9"
+ },
+ {
+  "title": "memQ Selects Infleqtion Technology for Quantum Networking Interoperability Testbed",
+  "summary": "Insider Brief memQ has selected Infleqtion‘s magneto-optical trap (MOT) technology as the initial qubit platform for its quantum networking interoperability and validation testbed. The Chicago-based testbed will combine Infleqtion‘s neutral-atom hardware with memQ‘s xQNA technology to test connectivity between quantum computing systems. The companies plan to publish research papers detailing their experiments and results, with […]",
+  "link": "https://thequantuminsider.com/2026/12/09/memq-selects-infleqtion-technology-quantum-networking-testbed/",
+  "published": "Wed, 09 Dec 2026 13:02:37 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796865539.3317497,
+  "id": "c1beec57ea6a"
+ },
+ {
+  "title": "Infleqtion Partners with Strathclyde Professor on Next-Generation Sqale System",
+  "summary": "Insider Brief Infleqtion has partnered with University of Strathclyde professor Jonathan Pritchard to support development of its next-generation Sqale neutral-atom quantum computing platform. Pritchard will work with Infleqtion‘s team on the system being developed under its £14 million Phase 1 ProQure contract, focusing on improving precision in individual qubit control. The collaboration will also explore […]",
+  "link": "https://thequantuminsider.com/2026/12/09/infleqtion-strathclyde-professor-next-generation-sqale-system/",
+  "published": "Wed, 09 Dec 2026 12:16:20 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796865539.3317497,
+  "id": "134fa4981ad9"
+ },
+ {
+  "title": "Toobit Launches $5 Million Fund for Post-Quantum Security Research",
+  "summary": "Insider Brief Toobit has announced a $5 million post-quantum research fund and a dedicated research team to address quantum computing threats to cryptocurrency security. The fund will support independent developers, academic researchers and security firms working on open-source wallet tools, security audits and migration research. Toobit will also assess its own custody systems and infrastructure […]",
+  "link": "https://thequantuminsider.com/2026/12/09/toobit-5-million-post-quantum-security-research-fund/",
+  "published": "Wed, 09 Dec 2026 12:10:04 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796865539.3317497,
+  "id": "05dfb5cf58e8"
+ },
+ {
+  "title": "Laser-Written Photon Sources Could Help Build Quantum Communication Chips",
+  "summary": "Insider Brief Researchers at Lithuania’s Center for Physical Sciences and Technology created near-infrared single-photon sources at predetermined locations in hexagonal boron nitride, a step toward integrating them into quantum communication devices. The team used ultrashort laser pulses to mark where the emitters would form, then heated the crystals in oxygen to produce near-infrared emission. Measurements […]",
+  "link": "https://thequantuminsider.com/2026/12/09/laser-written-photon-sources-could-help-build-quantum-communication-chips/",
+  "published": "Wed, 09 Dec 2026 12:03:16 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796865539.3317497,
+  "id": "02e01d9a9d3e"
+ },
+ {
+  "title": "Google Quantum Computer to be Installed at MIT’s New Quantum Systems Laboratory",
+  "summary": "Insider Brief Google Quantum AI plans to install its first on-premises quantum computer at MIT, where it is expected to be available when the university’s Quantum Systems Laboratory opens in 2028. The shared facility will give MIT researchers, students and eligible outside collaborators access to specialized quantum hardware. Google and MIT researchers will work together […]",
+  "link": "https://thequantuminsider.com/2026/12/09/google-quantum-computer-to-be-installed-at-mits-bew-quantum-systems-laboratory/",
+  "published": "Wed, 09 Dec 2026 11:50:06 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796865539.3317497,
+  "id": "40db3669e226"
+ },
+ {
+  "title": "Ethereum Foundation Enters ‘War Mode,’ Backs Q1 2027 Quantum Security Upgrade",
+  "summary": "Insider Brief The Ethereum Foundation made defenses against quantum and AI-related cryptographic threats its top priority and backed a first-quarter 2027 network upgrade. The proposed Hegotá upgrade would let users adopt quantum-resistant digital signatures without automatically migrating existing accounts. Developers are testing quantum-resistant signatures for transactions and validators, and the foundation is exploring whether validator […]",
+  "link": "https://thequantuminsider.com/2026/12/09/ethereum-foundation-enters-war-mode-backs-q1-2027-quantum-security-upgrade/",
+  "published": "Wed, 09 Dec 2026 09:31:58 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796865539.3317497,
+  "id": "9bb8c47efe97"
+ },
+ {
+  "title": "University of Toronto Researchers Demonstrate Three-User Twin-Field QKD Network Over 127 Kilometers Without Active Phase Stabilization",
+  "summary": "University of Toronto researchers demonstrated a three-user twin-field quantum key distribution network across 127 kilometers of optical fiber without active phase stabilization. By utilizing a Sagnac interferometer loop and a single central laser, the system successfully achieved secure key rates between user pairs over long distances. The post University of Toronto Researchers Demonstrate Three-User Twin-Field QKD Network Over 127 Kilometers Without Active Phase Stabilization appeared first on",
+  "link": "https://quantumcomputingreport.com/university-of-toronto-researchers-demonstrate-three-user-twin-field-qkd-network-over-127-kilometers-without-active-phase-stabilization/",
+  "published": "Wed, 09 Dec 2026 04:49:41 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796865539.3317497,
+  "id": "d0a7f79a43e2"
+ },
+ {
+  "title": "Simon Fraser, Waterloo, and McMaster Researchers Model Thin-Film Lithium Niobate Photonic Chip for Hybrid Quantum Networking",
+  "summary": "Researchers from Simon Fraser, Waterloo, and McMaster have designed a thin-film lithium niobate photonic chip that generates hybrid-entangled photon pairs for both free-space and fiber-optic quantum networks. By utilizing a single-layer film thickness and specialized waveguides, the monolithic chip routes polarization-encoded 790 nm photons for atmospheric channels and time-bin-encoded 1550 nm photons for telecom fibers. This conservative simulation establishes a fabrication baseline for upcomin",
+  "link": "https://quantumcomputingreport.com/simon-fraser-waterloo-and-mcmaster-researchers-model-thin-film-lithium-niobate-photonic-chip-for-hybrid-quantum-networking/",
+  "published": "Wed, 09 Dec 2026 04:45:22 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796865539.3317497,
+  "id": "f32be2db0484"
+ },
+ {
+  "title": "QT Sense and DeepCyte Partner to Combine Nanodiamond Quantum Sensing and Single-Cell Metabolomics for Drug Toxicity Screening",
+  "summary": "QT Sense and DeepCyte are partnering to combine nanodiamond quantum sensing with single-cell metabolomics for advanced drug toxicity screening. The collaboration integrates QT Sense's Quantum Nuova platform with DeepCyte's DeeTox system to track intracellular oxidative stress and cellular metabolic profiles at high resolution. This combined approach aims to detect early mitochondrial dysfunction, refine toxicology reference atlases, and improve predictive AI models for preclinical drug safety. T",
+  "link": "https://quantumcomputingreport.com/qt-sense-and-deepcyte-partner-to-combine-nanodiamond-quantum-sensing-and-single-cell-metabolomics-for-drug-toxicity-screening/",
+  "published": "Wed, 09 Dec 2026 04:27:58 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796865539.3317497,
+  "id": "6bcc8c9dbc33"
+ },
+ {
   "title": "Parade of Champions: The Elemental Teams Competing for the Qubit Cup",
   "summary": "Insider Brief Quantum computing has no single “right” qubit. Trapped ions, superconducting circuits, silicon spin, photons, neutral atoms and diamond defects each trade coherence, speed, scale and operating temperature differently. The material behind a qubit decides its strengths and its failure modes, so materials choice is a strategic bet rather than a lab detail. Gold […]",
   "link": "https://thequantuminsider.com/2026/12/08/parade-of-champions-the-elemental-teams-competing-for-the-qubit-cup/",
@@ -46,7 +246,7 @@
   "published": "Tue, 08 Dec 2026 11:00:06 -0500",
   "source": "NSF",
   "category": "Government",
-  "fetched_at": 1796768047.598708,
+  "fetched_at": 1796865539.3317497,
   "id": "19822e3e91a1"
  },
  {
@@ -1798,205 +1998,5 @@
   "category": "Industry",
   "fetched_at": 1795891304.224376,
   "id": "011b04c1ff43"
- },
- {
-  "title": "QuTech Launches Quantum Systems Integration Unit to Build Open-Architecture Superconducting Systems",
-  "summary": "QuTech has launched a new Quantum Systems Integration Unit to build open-architecture superconducting quantum computers using a European supply chain. The unit aims to standardize modular system interfaces and integrate various hardware and software components, with a planned commercial spinout in 2028. This initiative builds on QuTech's Quantum Inspire platform and incorporates recent research from the DiCarlo Lab to advance quantum error correction.\nThe post QuTech Launches Quantum Systems Int",
-  "link": "https://quantumcomputingreport.com/qutech-launches-quantum-systems-integration-unit-to-build-open-architecture-superconducting-systems/",
-  "published": "Sat, 28 Nov 2026 03:13:18 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1795891304.224376,
-  "id": "894a0c1ef5db"
- },
- {
-  "title": "QuTech Coordinates €47.5 Million ($52 Million USD) European Quantum Internet Alliance Phase to Build Full-Stack Prototype",
-  "summary": "QuTech is coordinating the next 3.5-year phase of the Quantum Internet Alliance (QIA), backed by €47.5 million ($52 million USD) from the European Commission. The program will integrate quantum repeaters, integrated photonics, control electronics, and network software into a programmable full-stack quantum internet prototype.\nThe post QuTech Coordinates €47.5 Million ($52 Million USD) European Quantum Internet Alliance Phase to Build Full-Stack Prototype appeared first on Quantum Computing Repor",
-  "link": "https://quantumcomputingreport.com/qutech-coordinates-e47-5-million-52-million-usd-european-quantum-internet-alliance-phase-to-build-full-stack-prototype/",
-  "published": "Sat, 28 Nov 2026 02:40:53 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1795891304.224376,
-  "id": "7821e8c8266a"
- },
- {
-  "title": "Dutch HAIQ Consortium Awarded €7.4 Million ($8.1 Million USD) NWO Grant to Combine Human Intuition and AI for Quantum Control and Circuit Optimization",
-  "summary": "The Dutch HAIQ Consortium, led by Leiden University, secured a €7.4 million NWO grant for a project combining human intuition and AI to optimize quantum control and circuits. The 28-partner initiative will use human-in-the-loop gamification and machine learning to address quantum computing optimization challenges and upgrade QuTech's Quantum Inspire platform.\nThe post Dutch HAIQ Consortium Awarded €7.4 Million ($8.1 Million USD) NWO Grant to Combine Human Intuition and AI for Quantum Control and",
-  "link": "https://quantumcomputingreport.com/dutch-haiq-consortium-awarded-e7-4-million-8-1-million-usd-nwo-grant-to-combine-human-intuition-and-ai-for-quantum-control-and-circuit-optimization/",
-  "published": "Sat, 28 Nov 2026 02:33:50 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1795891304.224376,
-  "id": "d2d005862078"
- },
- {
-  "title": "TU Delft Demonstrates First Hybrid HPC-Quantum Workflow Linking DelftBlue Supercomputer and Tuna-17 Processor",
-  "summary": "TU Delft and QuTech have successfully linked the DelftBlue supercomputer with QuTech's Tuna-17 quantum processor, demonstrating the first hybrid HPC-quantum workflow. This integration was tested with an electrical power-flow calculation, utilizing the Quantum Approximate Optimization Algorithm (QAOA) to optimize circuit parameters and process quantum circuits.\nThe post TU Delft Demonstrates First Hybrid HPC-Quantum Workflow Linking DelftBlue Supercomputer and Tuna-17 Processor appeared first on ",
-  "link": "https://quantumcomputingreport.com/tu-delft-demonstrates-first-hybrid-hpc-quantum-workflow-linking-delftblue-supercomputer-and-tuna-17-processor/",
-  "published": "Sat, 28 Nov 2026 02:19:12 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1795891304.224376,
-  "id": "4c796b045524"
- },
- {
-  "title": "QuTech and TU Delft Researchers Awarded ERC Synergy Grant to Co-Integrate Spin Qubits and Cryo-CMOS Electronics",
-  "summary": "QuTech and TU Delft researchers received a six-year ERC Synergy Grant for their UniQ project to scale semiconductor spin-qubit processors. The project aims to overcome wiring and control bottlenecks by co-integrating spin qubits and cryo-CMOS electronics, enabling simplified control and increased qubit connectivity.\nThe post QuTech and TU Delft Researchers Awarded ERC Synergy Grant to Co-Integrate Spin Qubits and Cryo-CMOS Electronics appeared first on Quantum Computing Report.",
-  "link": "https://quantumcomputingreport.com/qutech-and-tu-delft-researchers-awarded-erc-synergy-grant-to-co-integrate-spin-qubits-and-cryo-cmos-electronics/",
-  "published": "Sat, 28 Nov 2026 02:12:48 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1795891304.224376,
-  "id": "bc943eda1499"
- },
- {
-  "title": "QuTech Demonstrates Coherent Control of a Majorana-Based Qubit in Coupled Kitaev Chains",
-  "summary": "Researchers at QuTech have successfully demonstrated coherent control of a Majorana-based qubit using coupled Kitaev chains. This qubit, fabricated in an indium antimonide nanowire, operates at 20 mK and exhibits Rabi frequencies of approximately 113-117 MHz. While current coherence times are limited, the team is working on extending the platform to longer chains to improve decoherence and enable advanced operations.\nThe post QuTech Demonstrates Coherent Control of a Majorana-Based Qubit in Coup",
-  "link": "https://quantumcomputingreport.com/qutech-demonstrates-coherent-control-of-a-majorana-based-qubit-in-coupled-kitaev-chains/",
-  "published": "Sat, 28 Nov 2026 01:22:22 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1795891304.224376,
-  "id": "cd5a3c5e07b2"
- },
- {
-  "title": "Quantum Computing 101: Can a Cat be Alive and Dead at The Same Time?",
-  "summary": "What is a qubit, why do quantum computers need to be colder than outer space, and what will they really be able to do? A plain-English guide to quantum computing, from Schrödinger’s cat to post-quantum cryptography.",
-  "link": "https://thequantuminsider.com/2026/11/27/quantum-computing-101-can-a-cat-be-alive-and-dead-at-the-same-time/",
-  "published": "Fri, 27 Nov 2026 16:51:24 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796082963.7703393,
-  "id": "7b89e550aa90"
- },
- {
-  "title": "Gyeonggi Province Holds Forum on Quantum and Semiconductor Industry Cooperation",
-  "summary": "Insider Brief PRESS RELEASE &#8212; The ‘Gyeonggi Quantum Innovation Forum and 2026 Gyeonggi Quantum-Semiconductor Convergence Industry Networking Day’, hosted by Gyeonggi Province and the Gyeonggi Business and Science Accelerator and organised by Sungkyunkwan University’s Anchor Project Group and the Korea Nanotechnology Institute, was held on the 25th at the Novotel Ambassador Suwon. The event brought [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/11/27/gyeonggi-province-quantum-industry-development-forum/",
-  "published": "Fri, 27 Nov 2026 16:07:06 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796082963.7703393,
-  "id": "d1ea87a6fbcf"
- },
- {
-  "title": "Equal1 Selected to Advance in EIC STEP Scale Up Program For Potential Equity Investment of up to €30 Million",
-  "summary": "Insider Brief PRESS RELEASE &#8212; Equal1 today announced it has been selected to advance to the due-diligence phase with the European Innovation Council (EIC) Fund under the Strategic Technologies for Europe Platform (STEP) Scale Up program. The selection opens the path for a potential equity investment of up to €30 million. The prospective EIC investment [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/11/27/equal1-selected-to-advance-in-eic-step-scale-up-program-for-potential-equity-investment-of-up-to-e30-million/",
-  "published": "Fri, 27 Nov 2026 15:13:24 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796082963.7703393,
-  "id": "3f4c521dd034"
- },
- {
-  "title": "Guest Post: The Encryption Upgrade Needs a Backup Plan",
-  "summary": "Guest Post By Companies preparing for quantum computers may have to confront a threat that requires no quantum computer at all. For the operators of critical infrastructure, from electric utilities and water systems to hospitals and telecom networks, the lesson is simple: keep the move to quantum-resistant cryptography on schedule, but buy systems that can [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/11/27/encryption-upgrade-needs-backup-plan/",
-  "published": "Fri, 27 Nov 2026 13:27:38 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796082963.7703393,
-  "id": "9ec2e2bd0574"
- },
- {
-  "title": "Diraq Finalizes $38 Million CHIPS R&D Award with U.S. Department of Commerce for Silicon Spin Quantum Chips",
-  "summary": "Diraq secured a $38 million CHIPS R&#038;D award from the U.S. Department of Commerce to advance silicon spin quantum chips, establishing U.S. facilities and aiming for over two million physical qubits by 2031. This funding will accelerate U.S.-based fabrication, testing, and research for their CMOS-compatible quantum processors.\nThe post Diraq Finalizes $38 Million CHIPS R&#038;D Award with U.S. Department of Commerce for Silicon Spin Quantum Chips appeared first on Quantum Computing Report.",
-  "link": "https://quantumcomputingreport.com/diraq-finalizes-38-million-chips-rd-award-with-u-s-department-of-commerce-for-silicon-spin-quantum-chips/",
-  "published": "Fri, 27 Nov 2026 11:09:19 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1795808976.6570985,
-  "id": "e13e0eb7b0a5"
- },
- {
-  "title": "Wellington Community Foundation Receives $20,000 Quantum Foundation Grant",
-  "summary": "Insider Brief The Wellington Community Foundation (WCF) received a $20,000 grant at the sixth annual Quantum in the Community Breakfast on Tuesday, Nov. 17, the Town-Crier reported. The foundation was one of the nonprofit organizations recognized at the event. Nonprofit leaders, community advocates and philanthropic partners attended the breakfast. According to the source, the gathering [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/11/27/wellington-community-foundation-20000-quantum-foundation-grant/",
-  "published": "Fri, 27 Nov 2026 11:04:00 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1795978852.689634,
-  "id": "d051bf292b18"
- },
- {
-  "title": "planqc Expands into the UK with Double-Digit Million-Euro Cambridge Optical-Lattice Facility",
-  "summary": "planqc, a German quantum computing company, has opened a new UK subsidiary in Cambridge with a multi-million euro investment. This facility will develop next-generation optical-lattice architectures for scaling neutral-atom processors.\nThe post planqc Expands into the UK with Double-Digit Million-Euro Cambridge Optical-Lattice Facility appeared first on Quantum Computing Report.",
-  "link": "https://quantumcomputingreport.com/planqc-expands-into-the-uk-with-double-digit-million-euro-cambridge-optical-lattice-facility/",
-  "published": "Fri, 27 Nov 2026 10:59:04 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1795808976.6570985,
-  "id": "94d6bbc01005"
- },
- {
-  "title": "Ethereum Plans Shift to Hash-Based Signatures for Post-Quantum Security",
-  "summary": "Insider Brief Ethereum&#8217;s core developers are preparing to phase out the elliptic-curve cryptography that secures the network and switch to hash-based signatures, a change meant to protect against attacks powered by quantum computers or by advances in artificial intelligence, Crypto Briefing reported. The plan was set out in a series of blog posts under the [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/11/27/ethereum-shift-hash-based-signatures-post-quantum-security/",
-  "published": "Fri, 27 Nov 2026 10:51:41 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796082963.7703393,
-  "id": "719cb35376be"
- },
- {
-  "title": "SAP and planqc Demonstrate Enterprise Software Integration and Quantum Agents at Quantum Day Munich",
-  "summary": "SAP and planqc showcased an end-to-end cloud integration at Quantum Day Munich, connecting SAP's enterprise software with planqc's quantum computing stack. They demonstrated a multi-constraint bin-packing logistics workflow optimized by planqc's quantum simulator, and SAP introduced Quantum Agents to manage business constraints and hybrid solvers.\nThe post SAP and planqc Demonstrate Enterprise Software Integration and Quantum Agents at Quantum Day Munich appeared first on Quantum Computing Repor",
-  "link": "https://quantumcomputingreport.com/sap-and-planqc-demonstrate-enterprise-software-integration-and-quantum-agents-at-quantum-day-munich/",
-  "published": "Fri, 27 Nov 2026 10:49:59 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1795808976.6570985,
-  "id": "01c7b16f8dfc"
- },
- {
-  "title": "Bank of England Urges Firms to Move Faster on Quantum Security",
-  "summary": "Insider Brief The Bank of England urged financial firms with the greatest impact on the stability of the U.K. financial system to move faster than the national timetable for adopting quantum-resistant cryptography, warning that delays at a single technology provider could disrupt services at several firms at once. In its November Financial Stability Report, the [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/11/27/bank-of-england-urges-firms-to-move-faster-on-quantum-security/",
-  "published": "Fri, 27 Nov 2026 09:12:21 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1795978852.689634,
-  "id": "3afbbe10ddee"
- },
- {
-  "title": "SAP and planqc Expand Quantum Computing Partnership, Plan Hardware Tests in 2027",
-  "summary": "Insider Brief PRESS RELEASE &#8212; SAP and planqc are expanding their collaboration in quantum computing. At the Quantum Day Munich by SAP, the two companies demonstrated the first live integration of a planqc neutral-atom quantum computer into an SAP environment. This marks an important step towards making quantum computing capabilities directly accessible to business applications.&#160; [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/11/26/sap-and-planqc-expand-quantum-computing-partnership-plan-hardware-tests-in-2027/",
-  "published": "Thu, 26 Nov 2026 14:30:00 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1795978852.689634,
-  "id": "505c7669b29d"
- },
- {
-  "title": "Stanford Physicist Uses AI to Tackle Quantum Gravity Problem",
-  "summary": "Insider Brief A Stanford physicist has proposed a quantum theory of gravity that uses the paths of light to get a finite answer for a calculation that can otherwise run to infinity. If the approach holds up, it could help reconcile quantum mechanics, which governs the behavior of matter and energy at small scales, with [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/11/26/stanford-physicist-uses-ai-to-tackle-quantum-gravity-problem/",
-  "published": "Thu, 26 Nov 2026 12:32:21 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1795978852.689634,
-  "id": "5f8d539e065a"
- },
- {
-  "title": "European Quantum Community Reacts to New Quantum Strategy",
-  "summary": "The European Commission proposed a Quantum Act yesterday to commercialize European quantum research, strengthen supply chains and coordinate the transition to post-quantum cryptography. The proposal would bring EU and national programs together to fund research, expand access to shared facilities and help companies bring quantum technologies to market. The act would also lay the groundwork [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/11/26/european-quantum-community-reacts-to-new-quantum-strategy/",
-  "published": "Thu, 26 Nov 2026 09:40:04 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1795978852.689634,
-  "id": "79e68f78d850"
- },
- {
-  "title": "Global Investors to Explore Australia’s Quantum Industry at 2027 Conference",
-  "summary": "Insider Brief PRESS RELEASE &#8212; The foundation behind Ozempic and an early Canva backer are expected to join a growing lineup of international investment heavyweights heading to Sydney to scout Australia’s quantum industry for investment opportunities. Denmark’s Novo Nordisk Foundation is expected to join Bill Tai’s US-based ACTAI Ventures, Singapore’s Serendipity Capital, Silicon Valley’s Playground [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/11/26/global-investors-explore-australia-quantum-industry-2027-conference/",
-  "published": "Thu, 26 Nov 2026 09:21:40 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1795978852.689634,
-  "id": "507fbe9f90ac"
  }
 ]

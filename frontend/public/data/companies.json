@@ -15,7 +15,7 @@
   "aliases": [
    "1QBit"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": []
@@ -36,7 +36,7 @@
   "aliases": [
    "Agnostiq"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": []
@@ -57,7 +57,7 @@
   "aliases": [
    "Algorithmiq"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": [
@@ -84,7 +84,7 @@
    "Alice & Bob",
    "Alice&Bob"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": [
@@ -108,7 +108,7 @@
    "Aliro Quantum",
    "Aliro"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": []
@@ -132,7 +132,7 @@
    "Alpine Quantum Technologies",
    "AQT"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": []
@@ -159,7 +159,7 @@
    "Amazon Web Services",
    "AWS"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": true,
   "paper_ids": [
    455,
@@ -185,7 +185,7 @@
   "aliases": [
    "Arqit"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": true,
   "paper_ids": [],
   "news_ids": []
@@ -208,10 +208,11 @@
   "aliases": [
    "Atom Computing"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": [
+   "9ac591e6fa1d",
    "4eb0b95c6dfc",
    "4b648b320aca"
   ]
@@ -233,7 +234,7 @@
    "Bluefors",
    "BlueFors"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": [
@@ -258,7 +259,7 @@
   "aliases": [
    "Classiq"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": [
@@ -285,9 +286,10 @@
   "aliases": [
    "D-Wave"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": true,
   "paper_ids": [
+   769,
    439,
    362,
    159,
@@ -316,14 +318,13 @@
   "aliases": [
    "Diraq"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": [
    "03563b282bee",
    "a291a1c401f6",
-   "60b851e98b2c",
-   "e13e0eb7b0a5"
+   "60b851e98b2c"
   ]
  },
  {
@@ -344,7 +345,7 @@
   "aliases": [
    "eleQtron"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": []
@@ -367,12 +368,11 @@
   "aliases": [
    "Equal1"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": [
-   "c2da2e307dfe",
-   "3f4c521dd034"
+   "c2da2e307dfe"
   ]
  },
  {
@@ -393,7 +393,7 @@
   "aliases": [
    "Fujitsu"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": []
@@ -419,7 +419,7 @@
    "Willow processor",
    "Sycamore processor"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": true,
   "paper_ids": [
    727,
@@ -432,6 +432,8 @@
    348
   ],
   "news_ids": [
+   "d1deeb12575e",
+   "40db3669e226",
    "86b794784f99",
    "42d948fd14ab"
   ]
@@ -454,7 +456,7 @@
   "aliases": [
    "Honeywell"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": true,
   "paper_ids": [],
   "news_ids": []
@@ -475,7 +477,7 @@
   "aliases": [
    "Horizon Quantum"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": true,
   "paper_ids": [],
   "news_ids": []
@@ -500,11 +502,16 @@
    "IBM",
    "Qiskit"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": true,
   "paper_ids": [
+   772,
+   796,
+   804,
    758,
    759,
+   782,
+   785,
    754,
    724,
    653,
@@ -551,6 +558,8 @@
    381
   ],
   "news_ids": [
+   "a4749b931915",
+   "dc0a8648b7b7",
    "c022e11c7029",
    "e67c7a4ca961",
    "db120f1c3ac5",
@@ -580,7 +589,7 @@
    "ID Quantique",
    "IDQ"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": []
@@ -604,10 +613,12 @@
    "Infleqtion",
    "ColdQuanta"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": true,
   "paper_ids": [],
   "news_ids": [
+   "c1beec57ea6a",
+   "134fa4981ad9",
    "4efe516d4332",
    "21800b75f3a4"
   ]
@@ -631,7 +642,7 @@
    "Intel",
    "Tunnel Falls"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": true,
   "paper_ids": [],
   "news_ids": []
@@ -654,7 +665,7 @@
   "aliases": [
    "IonQ"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": true,
   "paper_ids": [
    674,
@@ -690,7 +701,7 @@
    "IQM Quantum Computers",
    "IQM"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": true,
   "paper_ids": [
    724,
@@ -727,7 +738,7 @@
    "Microsoft",
    "Majorana 1"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": true,
   "paper_ids": [
    713,
@@ -754,7 +765,7 @@
   "aliases": [
    "Multiverse Computing"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": [
@@ -780,7 +791,7 @@
   "aliases": [
    "Nord Quantique"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": [
@@ -806,7 +817,7 @@
    "CUDA-Q",
    "cuQuantum"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": true,
   "paper_ids": [
    512,
@@ -845,7 +856,7 @@
   "aliases": [
    "ORCA Computing"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": [
@@ -870,7 +881,7 @@
   "aliases": [
    "Origin Quantum"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": []
@@ -891,7 +902,7 @@
   "aliases": [
    "Oxford Instruments"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": true,
   "paper_ids": [],
   "news_ids": []
@@ -914,7 +925,7 @@
   "aliases": [
    "Oxford Ionics"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [
    348
@@ -940,7 +951,7 @@
    "Oxford Quantum Circuits",
    "OQC"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": [
@@ -967,7 +978,7 @@
    "Pasqal",
    "PASQAL"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": [
@@ -993,7 +1004,7 @@
   "aliases": [
    "Phasecraft"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": [
@@ -1022,7 +1033,7 @@
    "Photonic Inc",
    "Photonic Inc."
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": [
@@ -1048,15 +1059,12 @@
   "aliases": [
    "planqc"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": [
    "7fcf6f6a5db0",
-   "91da111340d5",
-   "94d6bbc01005",
-   "01c7b16f8dfc",
-   "505c7669b29d"
+   "91da111340d5"
   ]
  },
  {
@@ -1075,7 +1083,7 @@
   "aliases": [
    "PQShield"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": [
@@ -1100,10 +1108,12 @@
   "aliases": [
    "PsiQuantum"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
-  "news_ids": []
+  "news_ids": [
+   "df735862e522"
+  ]
  },
  {
   "slug": "q-ctrl",
@@ -1121,7 +1131,7 @@
   "aliases": [
    "Q-CTRL"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": [
@@ -1145,7 +1155,7 @@
   "aliases": [
    "Qblox"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": []
@@ -1166,7 +1176,7 @@
   "aliases": [
    "QC Ware"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": []
@@ -1187,7 +1197,7 @@
   "aliases": [
    "Qedma"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": [
@@ -1212,7 +1222,7 @@
   "aliases": [
    "Qnami"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": []
@@ -1235,7 +1245,7 @@
   "aliases": [
    "Quandela"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": []
@@ -1260,7 +1270,7 @@
    "Honeywell Quantum Solutions",
    "Cambridge Quantum"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": true,
   "paper_ids": [
    711,
@@ -1274,6 +1284,10 @@
    348
   ],
   "news_ids": [
+   "90adf1cbb71b",
+   "d1deeb12575e",
+   "9f1d35c19285",
+   "a4749b931915",
    "0cc4ef5ca8af",
    "2d8cc93f3621",
    "2a1bbe47643b",
@@ -1299,7 +1313,7 @@
   "aliases": [
    "Quantum Art"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": []
@@ -1322,7 +1336,7 @@
   "aliases": [
    "Quantum Brilliance"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": []
@@ -1347,7 +1361,7 @@
    "Quantum Circuits Inc",
    "Quantum Circuits, Inc"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": []
@@ -1371,7 +1385,7 @@
    "Quantum Computing Inc",
    "QCi"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": true,
   "paper_ids": [],
   "news_ids": []
@@ -1392,7 +1406,7 @@
   "aliases": [
    "Quantum Machines"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": [
@@ -1419,7 +1433,7 @@
   "aliases": [
    "Quantum Motion"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": [
@@ -1444,12 +1458,14 @@
   "aliases": [
    "QuEra"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [
    348
   ],
   "news_ids": [
+   "a4749b931915",
+   "89f02498f8ce",
    "27d83991df39",
    "4d26aacb4cd3",
    "4d4611e6ad71"
@@ -1473,7 +1489,7 @@
   "aliases": [
    "QuiX Quantum"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": []
@@ -1494,7 +1510,7 @@
   "aliases": [
    "Qunnect"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": []
@@ -1515,7 +1531,7 @@
   "aliases": [
    "QuSecure"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": []
@@ -1538,7 +1554,7 @@
   "aliases": [
    "Rigetti"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": true,
   "paper_ids": [
    599,
@@ -1570,7 +1586,7 @@
   "aliases": [
    "Riverlane"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": [
@@ -1599,7 +1615,7 @@
    "SandboxAQ",
    "Sandbox AQ"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": []
@@ -1622,7 +1638,7 @@
   "aliases": [
    "SEEQC"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": []
@@ -1645,7 +1661,7 @@
   "aliases": [
    "Silicon Quantum Computing"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": [
@@ -1668,7 +1684,7 @@
   "aliases": [
    "Strangeworks"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": []
@@ -1689,7 +1705,7 @@
   "aliases": [
    "Terra Quantum"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": []
@@ -1710,7 +1726,7 @@
   "aliases": [
    "Toshiba"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": []
@@ -1733,7 +1749,7 @@
   "aliases": [
    "Universal Quantum"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [
    459,
@@ -1760,7 +1776,7 @@
    "Xanadu",
    "PennyLane"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": true,
   "paper_ids": [
    367,
@@ -1788,7 +1804,7 @@
   "aliases": [
    "Zurich Instruments"
   ],
-  "updated_at": 1796768047.60383,
+  "updated_at": 1796865539.336173,
   "is_public": false,
   "paper_ids": [],
   "news_ids": []
