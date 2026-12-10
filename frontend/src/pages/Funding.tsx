@@ -81,21 +81,21 @@ function YearChart({ deals }: { deals: Deal[] }) {
         <h2 className="text-sm font-medium text-gray-900">Capital raised per year</h2>
         <p className="text-xs text-gray-500">Disclosed US dollar rounds, offerings, IPOs and SPAC mergers in this list. Deals in other currencies aren't included.</p>
       </div>
-      <div className="flex items-end gap-2 h-44" role="img" aria-label={years.map(([y, e]) => `${y}: ${formatMillions(e.total)} across ${e.count} deals`).join('; ')}>
-        {years.map(([y, e]) => (
+      <div className="flex items-end gap-1 sm:gap-2 h-44" role="img" aria-label={years.map(([y, e]) => `${y}: ${formatMillions(e.total)} across ${e.count} deals`).join('; ')}>
+        {years.map(([y, e], i) => (
           <div
             key={y}
-            className="flex-1 flex flex-col items-center justify-end h-full gap-1 relative"
+            className="flex-1 min-w-0 flex flex-col items-center justify-end h-full gap-1 relative"
             onMouseEnter={() => setHover(y)}
             onMouseLeave={() => setHover(null)}
           >
-            <span className="text-xs text-gray-600 tabular-nums">{formatMillions(e.total)}</span>
+            <span className="text-[11px] sm:text-xs text-gray-600 tabular-nums whitespace-nowrap">{formatMillions(e.total)}</span>
             <div
               className={`w-full max-w-12 rounded-t ${hover === y ? 'bg-brand-solid-hover' : 'bg-brand-solid'}`}
               style={{ height: `${Math.max(2, (e.total / max) * 100)}%` }}
             />
             {hover === y && (
-              <div className="absolute bottom-full mb-1 bg-surface border border-gray-200 rounded-lg shadow-sm px-2 py-1 text-xs whitespace-nowrap z-10">
+              <div className={`absolute bottom-full mb-1 ${i < years.length / 2 ? 'left-0' : 'right-0'} bg-surface border border-gray-200 rounded-lg shadow-sm px-2 py-1 text-xs whitespace-nowrap z-10`}>
                 <div className="font-semibold text-gray-900">{y}: {formatMillions(e.total)}</div>
                 <div className="text-gray-500">{e.count} deal{e.count === 1 ? '' : 's'}</div>
               </div>
@@ -103,8 +103,8 @@ function YearChart({ deals }: { deals: Deal[] }) {
           </div>
         ))}
       </div>
-      <div className="flex gap-2 border-t border-gray-200 pt-1">
-        {years.map(([y]) => <span key={y} className="flex-1 text-center text-xs text-gray-400">{y}</span>)}
+      <div className="flex gap-1 sm:gap-2 border-t border-gray-200 pt-1">
+        {years.map(([y]) => <span key={y} className="flex-1 min-w-0 text-center text-[11px] sm:text-xs text-gray-400">{y}</span>)}
       </div>
     </section>
   )

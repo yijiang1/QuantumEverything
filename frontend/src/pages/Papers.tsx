@@ -92,7 +92,7 @@ export default function Papers() {
               id="paper-search"
               value={search}
               onChange={e => { setSearch(e.target.value); setShown(PAGE_SIZE) }}
-              placeholder="Search title, authors, abstract…"
+              placeholder="Title, author or abstract"
               className="w-full bg-surface border border-gray-300 rounded-lg pl-9 pr-4 py-2 text-gray-900 placeholder-gray-400 focus:outline-none focus:border-brand-500"
             />
           </div>

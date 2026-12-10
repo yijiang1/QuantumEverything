@@ -76,7 +76,7 @@ export default function Overview() {
 
   return (
     <div className="space-y-8">
-      <section className="relative overflow-hidden rounded-2xl border border-gray-200 bg-surface/80 px-5 py-6 sm:px-8 sm:py-8 grid grid-cols-[minmax(0,1fr)_5.5rem] sm:grid-cols-[minmax(0,1fr)_12rem] lg:grid-cols-[minmax(0,1fr)_15rem] items-center gap-4 sm:gap-8 animate-fade-up">
+      <section className="relative overflow-hidden rounded-2xl border border-gray-200 bg-surface/80 px-4 py-6 min-[400px]:px-5 sm:px-8 sm:py-8 grid grid-cols-[minmax(0,1fr)_4.5rem] min-[400px]:grid-cols-[minmax(0,1fr)_5.5rem] sm:grid-cols-[minmax(0,1fr)_12rem] lg:grid-cols-[minmax(0,1fr)_15rem] items-center gap-3 min-[400px]:gap-4 sm:gap-8 animate-fade-up">
         <div className="min-w-0">
           <p className="font-mono text-xs sm:text-sm text-brand-700 tracking-wide" aria-hidden="true">|ψ⟩ = α|0⟩ + β|1⟩</p>
           <h1 className="mt-2 text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-gray-900">

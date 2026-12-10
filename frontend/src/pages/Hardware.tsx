@@ -1,8 +1,9 @@
-import { useMemo, useRef, useState, useEffect } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ExternalLink, ArrowDown, ArrowUp } from 'lucide-react'
 import { loadData, useData, formatMonthOrDay, type CompanyRecord, type HardwareRecord, type Machine, type Milestone } from '../lib/data'
 import { PLATFORM_LABELS } from '../lib/companies'
+import { Tooltip, edgeAnchor } from '../components/TrendCharts'
 
 export const STATUS_LABEL: Record<Machine['status'], string> = {
   available: 'Available',
@@ -19,7 +20,7 @@ function BuilderLink({ r, names }: { r: { company: string; builder: string }; na
 function SourceLink({ url, name }: { url: string; name: string }) {
   if (!url) return null
   return (
-    <a href={url} target="_blank" rel="noopener noreferrer" className="text-brand-700 hover:text-brand-800 inline-flex items-center gap-0.5" aria-label={`Source: ${name}`}>
+    <a href={url} target="_blank" rel="noopener noreferrer" className="text-brand-700 hover:text-brand-800 inline-flex items-center p-2 -m-2" aria-label={`Source: ${name}`}>
       <ExternalLink className="w-3.5 h-3.5" />
     </a>
   )
@@ -35,7 +36,8 @@ function QubitChart({ machines }: { machines: Machine[] }) {
   const enough = pts.length >= 3
   useEffect(() => {
     if (!ref.current) return
-    const ro = new ResizeObserver(([e]) => setWidth(Math.max(260, e.contentRect.width)))
+    // no floor above the card's own width: a 320px phone leaves about 256px inside the card
+    const ro = new ResizeObserver(([e]) => setWidth(Math.max(200, e.contentRect.width)))
     ro.observe(ref.current)
     return () => ro.disconnect()
   }, [enough])
@@ -52,7 +54,9 @@ function QubitChart({ machines }: { machines: Machine[] }) {
   const yMax = Math.log10(Math.max(yTicks[yTicks.length - 1], maxQ))
   const x = (v: number) => ((v - x0) / (x1 - x0)) * w
   const y = (q: number) => h - (Math.log10(q) / yMax) * h
-  const yearTicks = Array.from({ length: x1 - x0 + 1 }, (_, i) => x0 + i)
+  // at least ~40px per year label, so they never run into each other on a phone
+  const yearStep = [1, 2, 5, 10].find(s => (w / Math.max(1, x1 - x0)) * s >= 40) ?? 10
+  const yearTicks = Array.from({ length: x1 - x0 + 1 }, (_, i) => x0 + i).filter(v => v % yearStep === 0)
   return (
     <section className="bg-surface border border-gray-200 rounded-xl p-4 sm:p-5 space-y-2">
       <div>
@@ -69,7 +73,7 @@ function QubitChart({ machines }: { machines: Machine[] }) {
               </g>
             ))}
             {yearTicks.map(v => (
-              <text key={v} x={x(v)} y={h + 17} fontSize={11} style={{ fill: 'var(--chart-tick)' }} textAnchor="middle">{v}</text>
+              <text key={v} x={x(v)} y={h + 17} fontSize={11} style={{ fill: 'var(--chart-tick)' }} textAnchor={edgeAnchor(x(v), w)}>{v}</text>
             ))}
             {pts.map(m => (
               <circle
@@ -88,16 +92,13 @@ function QubitChart({ machines }: { machines: Machine[] }) {
           </g>
         </svg>
         {hover && (
-          <div
-            className="absolute pointer-events-none bg-surface border border-gray-200 rounded-lg shadow-sm px-2.5 py-1.5 text-xs"
-            style={{ left: Math.min(pad.left + x(t(hover.date)) + 10, width - 180), top: Math.max(0, pad.top + y(hover.qubits!) - 40) }}
-          >
+          <Tooltip x={pad.left + x(t(hover.date))} y={pad.top + y(hover.qubits!)} width={width}>
             <div className="font-semibold text-gray-900">{hover.builder} {hover.name}</div>
             <div className="text-gray-500">{hover.qubits!.toLocaleString('en-US')} qubits · {PLATFORM_LABELS[hover.platform] ?? hover.platform} · {formatMonthOrDay(hover.date)}</div>
-          </div>
+          </Tooltip>
         )}
       </div>
-      <div className="flex gap-4 text-xs text-gray-600">
+      <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-gray-600">
         <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-full bg-brand-solid" /> Available</span>
         <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-full border-2 border-brand-600" /> Announced or research result</span>
       </div>
@@ -108,7 +109,7 @@ function QubitChart({ machines }: { machines: Machine[] }) {
 // ── Machines table ────────────────────────────────────────────────────────────
 
 /** Phone layout: one card per machine instead of a wide table. */
-function MachineCards({ machines, names }: { machines: Machine[]; names: Map<string, string> }) {
+export function MachineCards({ machines, names, showBuilder = true }: { machines: Machine[]; names: Map<string, string>; showBuilder?: boolean }) {
   return (
     <div className="divide-y divide-gray-100">
       {machines.map(m => (
@@ -116,7 +117,7 @@ function MachineCards({ machines, names }: { machines: Machine[]; names: Map<str
           <div className="flex items-start justify-between gap-3">
             <div className="min-w-0">
               <div className="text-sm font-medium text-gray-900">{m.name}</div>
-              <div className="text-xs text-gray-500"><BuilderLink r={m} names={names} /> · {m.date ? formatMonthOrDay(m.date) : ''}</div>
+              <div className="text-xs text-gray-500">{showBuilder && <><BuilderLink r={m} names={names} /> · </>}{m.date ? formatMonthOrDay(m.date) : ''}</div>
             </div>
             <div className="text-right shrink-0">
               <div className="text-sm font-semibold text-gray-900 tabular-nums">{m.qubits != null ? `${m.qubits.toLocaleString('en-US')} qubits` : '—'}</div>
