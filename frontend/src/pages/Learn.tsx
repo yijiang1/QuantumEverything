@@ -1,5 +1,6 @@
 import { useState } from 'react'
-import { ExternalLink, GraduationCap, Search } from 'lucide-react'
+import { Link } from 'react-router-dom'
+import { ExternalLink, GraduationCap, Route, Search } from 'lucide-react'
 import { loadData, useData, type LearnFormat, type LearnLevel, type LearnResource } from '../lib/data'
 
 export const LEVELS: Record<LearnLevel, { label: string; blurb: string }> = {
@@ -67,6 +68,14 @@ export default function Learn() {
           Free courses, lecture videos, notes and hands-on tutorials on quantum computing, from first steps to research level. Every link goes to the provider's own page.
         </p>
       </div>
+
+      <Link to="/course" className="flex items-center gap-3 rounded-xl border border-brand-300 bg-brand-50 p-3 hover:border-brand-500">
+        <Route className="w-6 h-6 text-brand-600 shrink-0" />
+        <span className="min-w-0">
+          <span className="block text-sm font-medium text-gray-900">Quantum path: learn step by step</span>
+          <span className="block text-xs text-gray-600">Five-minute lessons with practice, streaks and review of your mistakes, from your first qubit to current research.</span>
+        </span>
+      </Link>
 
       <div className="grid sm:grid-cols-3 gap-3 *:min-w-0">
         {(Object.keys(LEVELS) as LearnLevel[]).map(l => (

@@ -3,7 +3,7 @@ import { createPortal } from 'react-dom'
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom'
 import {
   Banknote, BookOpen, Building2, CalendarDays, ChevronDown, Cpu, FileText, GraduationCap, Landmark,
-  LayoutGrid, LineChart, MapPin, Menu, Moon, Newspaper, Rocket, Search, Sparkles, Sun, TrendingUp, X,
+  LayoutGrid, LineChart, MapPin, Menu, Moon, Newspaper, Rocket, Route, Search, Sparkles, Sun, TrendingUp, X,
 } from 'lucide-react'
 import { loadData, type CompanyRecord } from '../lib/data'
 import { useTheme } from '../lib/theme'
@@ -46,6 +46,7 @@ export const GROUPS: Group[] = [
   {
     label: 'Learn',
     pages: [
+      { to: '/course', label: 'Quantum path', icon: Route, blurb: 'A step-by-step course in short lessons' },
       { to: '/learn', label: 'Courses & lectures', icon: GraduationCap, blurb: 'Free courses, videos and notes' },
       { to: '/reading-list', label: 'Reading list', icon: BookOpen, blurb: 'Saved papers and links' },
     ],
