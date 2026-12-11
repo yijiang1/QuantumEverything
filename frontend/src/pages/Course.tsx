@@ -5,7 +5,7 @@ import { OUTLINE } from '../course/outline'
 import { LESSONS } from '../course/lessons'
 import { CONCEPTS } from '../course/concepts'
 import { BOX_DAYS, GOAL_MINUTES, MASTERED, addDays, dueMistakes, resetProgress, setGoal, streakNow, strength, today, useProgress, type Progress } from '../course/progress'
-import { MINUTES_PER_LESSON, TOTAL_LESSONS, TRACKS, UNITS, courseStats, planLength, trackTotals, unitProgress, type CourseStats, type UnitState } from '../course/tracker'
+import { CORE_LESSONS, CORE_UNITS, MINUTES_PER_LESSON, OPTIONAL_LESSONS, TRACKS, courseStats, unitLabel, planLength, trackTotals, unitProgress, type CourseStats, type UnitState } from '../course/tracker'
 import { badgeProgress } from '../course/achievements'
 import { BadgeMedal } from '../course/BadgeView'
 import { isUnlocked, nextLesson } from '../course/sessions'
@@ -79,11 +79,11 @@ function ProgressCard({ p, stats, onPick }: { p: Progress; stats: CourseStats; o
           <div className="text-xs text-gray-500">of the path done</div>
         </div>
         <div className="text-sm text-gray-700 space-y-0.5">
-          <div><span className="font-semibold tabular-nums">{stats.lessonsDone}</span> of {TOTAL_LESSONS} lessons · <span className="font-semibold tabular-nums">{stats.unitsComplete}</span> of {UNITS.length} units done · <span className="font-semibold tabular-nums">{stats.unitsMastered}</span> mastered</div>
+          <div><span className="font-semibold tabular-nums">{stats.lessonsDone}</span> of {stats.lessons} lessons · <span className="font-semibold tabular-nums">{stats.unitsComplete}</span> of {stats.unitCount} units done · <span className="font-semibold tabular-nums">{stats.unitsMastered}</span> mastered</div>
           <div className="text-gray-500">
             {started
               ? `About ${stats.daysLeft} days left at ${p.goal} minutes a day, so you’d finish around ${when2(stats.finishDate)}.`
-              : `The whole path is ${TOTAL_LESSONS} lessons of about ${MINUTES_PER_LESSON} minutes: roughly ${whole.weeks} weeks, or ${whole.months} months, at one lesson a day.`}
+              : `The whole path is ${CORE_LESSONS} lessons of about ${MINUTES_PER_LESSON} minutes: roughly ${whole.weeks} weeks, or ${whole.months} months, at one lesson a day.`}
           </div>
         </div>
       </div>
@@ -113,8 +113,8 @@ function ProgressCard({ p, stats, onPick }: { p: Progress; stats: CourseStats; o
                   <button
                     key={u.unit.id}
                     onClick={() => onPick(u.unit.id)}
-                    title={`Unit ${u.n}: ${u.unit.title} (${TRACKS[u.unit.track].short}) · ${u.done}/${u.total} lessons${u.state === 'mastered' ? ' · mastered' : ''}`}
-                    aria-label={`Unit ${u.n}, ${u.unit.title}, ${u.state === 'new' ? 'not started' : u.state === 'started' ? `${u.done} of ${u.total} lessons done` : u.state}`}
+                    title={`${unitLabel(u.n)}: ${u.unit.title} (${TRACKS[u.unit.track].short}) · ${u.done}/${u.total} lessons${u.state === 'mastered' ? ' · mastered' : ''}`}
+                    aria-label={`${unitLabel(u.n)}, ${u.unit.title}, ${u.state === 'new' ? 'not started' : u.state === 'started' ? `${u.done} of ${u.total} lessons done` : u.state}`}
                     className={`w-6 h-6 min-h-0 rounded border-2 flex items-center justify-center ${u.state === 'new' ? `bg-transparent ${TRACKS[u.unit.track].ring}` : `${TRACKS[u.unit.track].cell} ${CELL[u.state]}`}`}
                   >
                     {u.state === 'mastered' && <Crown className="w-3.5 h-3.5 text-white" />}
@@ -262,7 +262,7 @@ function Unit({ unit, n, p, nextId, resources, startOpen, focus }: { unit: UnitP
     <div ref={ref} id={`unit-${unit.id}`} className="rounded-xl border border-gray-200 bg-surface scroll-mt-20">
       <button onClick={() => setOpen(!open)} aria-expanded={open} className="w-full text-left p-4 flex items-start gap-3">
         <span className="flex flex-col items-center gap-1 shrink-0">
-          <span className={`text-xs font-semibold rounded-md px-2 py-1 tabular-nums ${track.chip}`}>Unit {n}</span>
+          <span className={`text-xs font-semibold rounded-md px-2 py-1 tabular-nums ${unit.optional ? 'bg-amber-100 text-amber-800' : track.chip}`}>{unitLabel(n)}</span>
           {unit.track !== 'quantum' && <span className="text-[11px] font-medium text-gray-500">{track.short}</span>}
         </span>
         <span className="flex-1 min-w-0">
@@ -272,6 +272,7 @@ function Unit({ unit, n, p, nextId, resources, startOpen, focus }: { unit: UnitP
             {state === 'complete' && <Check className="inline w-4 h-4 ml-1.5 -mt-0.5 text-emerald-600" aria-label="Done" />}
           </span>
           <span className="block text-sm text-gray-600">{unit.summary}</span>
+          {unit.optional && <span className="block text-sm text-amber-800 mt-0.5">Optional: skip it if you know the basics. Unit 1 is open either way.</span>}
           <span className="block text-xs text-gray-500 mt-1">
             {unit.lessons.length} lessons · about {unit.lessons.length * MINUTES_PER_LESSON} minutes{done ? ` · ${done} done` : ''}{written ? '' : ' · planned'}
             {state === 'complete' && pile > 0 ? ` · review ${pile} missed ${pile === 1 ? 'question' : 'questions'} to master it` : ''}
@@ -353,7 +354,7 @@ export default function Course() {
           A course in {MINUTES_PER_LESSON}-minute lessons, one a day, from your first qubit to today’s research. Every lesson mixes short ideas with practice, brings back what came before, and saves your mistakes for review.
         </p>
         <p className="text-sm text-gray-500 max-w-2xl">
-          {TOTAL_LESSONS} lessons in {UNITS.length} units, about {whole.months} months at {MINUTES_PER_LESSON} minutes a day. The math ({math.units} units) and physics ({physics.units} units) come just before the quantum units that need them, so no background is assumed beyond school algebra.
+          {CORE_LESSONS} lessons in {CORE_UNITS} units, about {whole.months} months at {MINUTES_PER_LESSON} minutes a day. It opens with a {OPTIONAL_LESSONS}-lesson picture book, all pictures and toys and no math, which you can skip if you know the basics. The math ({math.units} units) and physics ({physics.units} units) come just before the quantum units that need them, so no background is assumed beyond school algebra.
         </p>
         {next && LESSONS[next.id] && (
           <Link to={`/course/${next.id}`} className="inline-flex items-center gap-2 rounded-xl bg-brand-solid hover:bg-brand-solid-hover text-on-brand font-semibold px-5 min-h-12">
@@ -379,7 +380,7 @@ export default function Course() {
           </div>
           <div className="space-y-2">
             {section.units.map(unit => {
-              unitNo += 1
+              if (!unit.optional) unitNo += 1
               return <Unit key={unit.id} unit={unit} n={unitNo} p={p} nextId={next?.id} resources={resources} focus={focus} startOpen={unit.lessons.some(l => l.id === next?.id) || (unitNo === 1 && !next)} />
             })}
           </div>

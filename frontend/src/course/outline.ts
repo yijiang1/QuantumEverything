@@ -10,8 +10,15 @@ const u = (n: number | string, titles: string[]) => titles.map((title, i) => ({ 
 export const OUTLINE: SectionPlan[] = [
   {
     id: 's1', title: 'First steps', level: 'beginner',
-    summary: 'Qubits and measurement, with the probability, angles, light and complex numbers they rest on.',
+    summary: 'A picture book to start, then qubits and measurement, with the probability, angles, light and complex numbers they rest on.',
     units: [
+      {
+        id: 'pb', track: 'quantum', title: 'Quantum picture book', optional: true,
+        summary: 'Big pictures and toys, no math: tiny things, spinning coins, looking, waves that cancel and twin coins.',
+        lessons: u('pb', ['Tiny things', 'Spinning coins', 'Looking changes things', 'Waves that cancel', 'Twin coins']),
+        demo: 'Toys in every lesson: zoom into a ball, spin coins, slide waves and look at twin coins',
+        resources: ['quantum-computing-for-the-quantum-curious'],
+      },
       {
         id: 'u1', track: 'quantum', title: 'Bits and qubits',
         summary: 'What a qubit is, how measuring it works, and your first two gates.',

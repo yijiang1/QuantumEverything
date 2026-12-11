@@ -1,7 +1,9 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Check, Coffee, Flame, RotateCcw, X, Zap } from 'lucide-react'
-import type { Exercise, Step } from './types'
+import { isExercise, type Exercise, type Step } from './types'
+import { Art } from './art'
+import { Toy } from './toys'
 import { dueMistakes, finishSession, recordAnswer, useProgress, today } from './progress'
 import { awardBadges, type Badge } from './achievements'
 import { BadgeMedal } from './BadgeView'
@@ -59,17 +61,20 @@ export default function LessonPlayer({ title, items, lessonId, buildsOn, nextTo 
   const started = useRef(Date.now())
   const tries = useRef(new Map<string, number>())
   const progress = useProgress()
-  const exerciseCount = useMemo(() => items.filter(i => i.step.kind !== 'teach').length, [items])
+  const exerciseCount = useMemo(() => items.filter(i => isExercise(i.step)).length, [items])
+  const [played, setPlayed] = useState(0)
 
   const item = queue[pos]
   const step = item?.step
-  const isTeach = step?.kind === 'teach'
-  const key = item && step && step.kind !== 'teach' ? `${item.lessonId}:${step.id}` : ''
+  // A teaching page or a toy: nothing to check, just Continue (a toy once it has been played with).
+  const isTeach = !!step && !isExercise(step)
+  const canGoOn = !!step && (step.kind !== 'play' || played >= step.goal)
+  const key = item && step && isExercise(step) ? `${item.lessonId}:${step.id}` : ''
 
   const onAnswer = useCallback((a: Answer) => setAnswer(a), [])
 
   const check = useCallback(() => {
-    if (!item || !step || step.kind === 'teach' || !answer.ready || checked) return
+    if (!item || !step || !isExercise(step) || !answer.ready || checked) return
     setChecked(true)
     recordAnswer(key, step.concepts, answer.correct, { firstTry: item.firstTry, review: lessonId === null })
     if (item.firstTry) {
@@ -86,6 +91,7 @@ export default function LessonPlayer({ title, items, lessonId, buildsOn, nextTo 
   const next = useCallback(() => {
     if (pos + 1 < queue.length) {
       setPos(pos + 1)
+      setPlayed(0)
       setChecked(false)
       setAnswer({ ready: false, correct: false })
       return
@@ -104,12 +110,12 @@ export default function LessonPlayer({ title, items, lessonId, buildsOn, nextTo 
       if (e.key !== 'Enter' || quitting || result) return
       if (e.target instanceof HTMLButtonElement) return
       e.preventDefault()
-      if (isTeach || checked) next()
+      if ((isTeach && canGoOn) || checked) next()
       else check()
     }
     window.addEventListener('keydown', on)
     return () => window.removeEventListener('keydown', on)
-  }, [isTeach, checked, check, next, quitting, result])
+  }, [isTeach, canGoOn, checked, check, next, quitting, result])
 
   if (result) {
     const todayMin = progress.minutes[today()] ?? 0
@@ -189,15 +195,31 @@ export default function LessonPlayer({ title, items, lessonId, buildsOn, nextTo 
 
       <div key={pos} className="space-y-5 animate-fade-up">
         {pos === 0 && buildsOn && <p className="text-xs text-gray-500">Builds on: {buildsOn}</p>}
-        {(item.tag || (step.kind !== 'teach' && step.recall)) && (
+        {(item.tag || (isExercise(step) && step.recall)) && (
           <span className="inline-block text-xs font-medium px-2 py-0.5 rounded-full bg-amber-100 text-amber-800">
-            {item.tag ?? (step.kind !== 'teach' ? step.recall : '')}
+            {item.tag ?? (isExercise(step) ? step.recall : '')}
           </span>
         )}
-        {step.kind === 'teach' ? (
+        {step.kind === 'teach' && step.art ? (
+          // A picture-book page: a big picture and a line or two of large, friendly text.
+          <div className="rounded-3xl bg-amber-50 border border-amber-200 px-5 py-6 sm:px-8 text-center space-y-4">
+            <Art name={step.art} label={step.title} className="w-full max-w-sm mx-auto h-48 sm:h-56" />
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900">{step.title}</h2>
+            {step.lines.map((l, i) => <p key={i} className="text-xl leading-relaxed text-gray-800">{l}</p>)}
+          </div>
+        ) : step.kind === 'teach' ? (
           <div className="space-y-3">
             <h2 className="text-xl font-bold text-gray-900">{step.title}</h2>
             {step.lines.map((l, i) => l.startsWith('=') ? <Formula key={i} text={l.slice(1).trim()} /> : <p key={i} className="text-[17px] leading-relaxed text-gray-700">{l}</p>)}
+          </div>
+        ) : step.kind === 'play' ? (
+          <div className="rounded-3xl bg-cyan-50 border border-cyan-200 px-5 py-6 sm:px-8 space-y-4">
+            <div className="text-center space-y-2">
+              <span className="inline-block text-xs font-bold uppercase tracking-wider text-cyan-700">Play</span>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900">{step.title}</h2>
+              {step.lines.map((l, i) => <p key={i} className="text-lg text-gray-800">{l}</p>)}
+            </div>
+            <Toy play={step} onPlay={setPlayed} />
           </div>
         ) : (
           <>
@@ -210,7 +232,10 @@ export default function LessonPlayer({ title, items, lessonId, buildsOn, nextTo 
       <div className={`fixed inset-x-0 bottom-0 z-10 border-t-2 ${checked ? (answer.correct ? 'bg-emerald-50 border-emerald-200' : 'bg-rose-50 border-rose-200') : 'bg-surface border-gray-200'}`}>
         <div className="max-w-2xl mx-auto px-4 py-4 flex flex-col sm:flex-row sm:items-center gap-3" style={{ paddingBottom: 'max(1rem, env(safe-area-inset-bottom))' }}>
           <div className="flex-1 min-w-0" aria-live="polite">
-            {checked && step.kind !== 'teach' && (
+            {step.kind === 'play' && (
+              <p className={`font-semibold ${canGoOn ? 'text-emerald-700' : 'text-gray-500'}`}>{canGoOn ? step.done : step.goal > 1 ? `Have a go: ${Math.min(played, step.goal)} of ${step.goal}` : 'Have a go'}</p>
+            )}
+            {checked && isExercise(step) && (
               <>
                 <p className={`font-bold ${answer.correct ? 'text-emerald-700' : 'text-rose-700'}`}>{answer.correct ? praise : 'Not quite.'}</p>
                 <p className={`text-sm ${answer.correct ? 'text-emerald-900' : 'text-rose-900'}`}>{step.explain}</p>
@@ -218,7 +243,7 @@ export default function LessonPlayer({ title, items, lessonId, buildsOn, nextTo 
             )}
           </div>
           {isTeach || checked ? (
-            <button onClick={next} className={`rounded-xl font-semibold px-8 min-h-12 text-on-brand ${checked && !answer.correct ? 'bg-rose-600 hover:bg-rose-700' : 'bg-emerald-600 hover:bg-emerald-700'}`}>Continue</button>
+            <button onClick={next} disabled={isTeach && !canGoOn} className={`rounded-xl font-semibold px-8 min-h-12 text-on-brand disabled:bg-gray-200 disabled:text-gray-400 ${checked && !answer.correct ? 'bg-rose-600 hover:bg-rose-700' : 'bg-emerald-600 hover:bg-emerald-700'}`}>Continue</button>
           ) : (
             <button onClick={check} disabled={!answer.ready} className="rounded-xl font-semibold px-8 min-h-12 bg-emerald-600 hover:bg-emerald-700 text-on-brand disabled:bg-gray-200 disabled:text-gray-400">Check</button>
           )}
