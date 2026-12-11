@@ -22,8 +22,11 @@ const SECTION_NAMES: Record<string, string> = {
   s5: 'Error corrector', s6: 'Hardware insider', s7: 'At the frontier',
 }
 
+const PICTURE_BOOK = OUTLINE.flatMap(s => s.units.filter(u => u.optional).flatMap(u => u.lessons.map(l => l.id)))
+
 export const BADGES: Badge[] = [
   { id: 'first-lesson', title: 'First qubit', blurb: 'Finish your first lesson', icon: 'spark', measure: (_, s) => [s.lessonsDone, 1] },
+  { id: 'picture-book', title: 'Story time', blurb: 'Read the whole quantum picture book', icon: 'spark', measure: p => [PICTURE_BOOK.filter(id => p.lessons[id]).length, PICTURE_BOOK.length], unit: 'lessons' },
   { id: 'perfect-1', title: 'Spotless', blurb: 'Finish a lesson with no mistakes', icon: 'star', measure: p => [p.perfect, 1] },
   { id: 'perfect-10', title: 'Sharp eye', blurb: 'Finish 10 lessons with no mistakes', icon: 'star', measure: p => [p.perfect, 10], unit: 'lessons' },
   { id: 'streak-3', title: 'Warming up', blurb: 'Learn 3 days in a row', icon: 'flame', measure: p => [p.streak.best, 3], unit: 'days' },

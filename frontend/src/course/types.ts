@@ -3,8 +3,13 @@
 /** A concept a lesson teaches. Exercises are tagged with the concepts they practise, so later
  *  lessons can reuse earlier ones and review can pick the concepts that are fading. */
 export type ConceptId =
-  | 'qubit' | 'ket' | 'amplitude' | 'collapse' | 'shots' | 'readout'
-  | 'circuit' | 'x-gate' | 'h-gate' | 'interference'
+  | 'tiny' | 'qubit' | 'ket' | 'amplitude' | 'collapse' | 'shots' | 'readout'
+  | 'circuit' | 'x-gate' | 'h-gate' | 'interference' | 'entanglement'
+
+/** Pictures drawn in art.tsx, for the picture-book lessons. */
+export type ArtName =
+  | 'ball' | 'sand' | 'atoms' | 'atom' | 'hair' | 'coin-heads' | 'coin-tails' | 'coin-spin' | 'coin-lean'
+  | 'peek' | 'ripples' | 'waves-add' | 'waves-cancel' | 'twins' | 'twins-0' | 'twins-1' | 'far-apart' | 'chip' | 'book'
 
 export type GateName = 'X' | 'H' | 'Z'
 
@@ -23,6 +28,10 @@ export interface ChoiceExercise extends Base {
   prompt: string
   options: string[]
   answer: number
+  /** A picture shown above the question. */
+  art?: ArtName
+  /** One picture per option: the options show as big picture cards with the text as a caption. */
+  optionArt?: ArtName[]
 }
 
 export interface FillExercise extends Base {
@@ -74,14 +83,31 @@ export interface LabExercise extends Base {
 
 export type Exercise = ChoiceExercise | FillExercise | MatchExercise | OrderExercise | CircuitExercise | LabExercise
 
-/** A short teaching card between exercises. Lines are paragraphs; a line starting with "=" is a formula. */
+/** A short teaching card between exercises. Lines are paragraphs; a line starting with "=" is a formula.
+ *  With `art`, it shows as a picture-book page: a big picture and a line or two of large text. */
 export interface Teach {
   kind: 'teach'
   title: string
   lines: string[]
+  art?: ArtName
 }
 
-export type Step = Teach | Exercise
+/** A toy to play with, not graded: Continue unlocks once the learner has played `goal` times. */
+export interface Play {
+  kind: 'play'
+  title: string
+  lines: string[]
+  toy: 'zoom' | 'coin' | 'lean-coin' | 'waves' | 'twins'
+  goal: number
+  /** Said once the goal is reached. */
+  done: string
+}
+
+export type Step = Teach | Play | Exercise
+
+export function isExercise(s: Step): s is Exercise {
+  return s.kind !== 'teach' && s.kind !== 'play'
+}
 
 export interface Lesson {
   id: string
@@ -116,6 +142,8 @@ export interface UnitPlan {
   pages?: SitePage[]
   /** Free math and physics material that isn't on the Learn page. */
   extra?: ExternalLink[]
+  /** Can be skipped: later lessons don't wait for it. */
+  optional?: boolean
 }
 
 export interface SectionPlan {
