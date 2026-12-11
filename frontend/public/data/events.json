@@ -1,19 +1,5 @@
 [
  {
-  "id": "q2b-chicago-2026",
-  "name": "Q2B26 x Chicago Quantum Summit",
-  "start": "2026-12-08",
-  "end": "2026-12-10",
-  "city": "Chicago",
-  "country": "USA",
-  "format": "in_person",
-  "kind": "industry",
-  "url": "https://q2b.qcware.com/conference/2026-chicago",
-  "source_url": "https://q2b.qcware.com/conference/2026-chicago",
-  "confirmed": true,
-  "note": "Q2B's December US flagship (previously Q2B Silicon Valley) is in Chicago in 2026; Chicago Marriott Marquis"
- },
- {
   "id": "quantum-innovation-2026",
   "name": "Quantum Innovation 2026 (QI2026)",
   "start": "2026-12-08",

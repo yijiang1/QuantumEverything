@@ -1,5 +1,205 @@
 [
  {
+  "title": "IBM Projects Nearly $5 Billion Annual Quantum Book of Business by 2030 and $30 Billion Revenue Potential Within a Decade",
+  "summary": "During its Quantum Day 2026 event, IBM projected nearly $5 billion in annual quantum book of business by 2030 and $30 billion in revenue potential within a decade. The company also highlighted a network of 350 clients, a daily execution rate of 1.5 billion quantum circuits, and a hardware roadmap scaling toward a 2029 fault-tolerant target. The post IBM Projects Nearly $5 Billion Annual Quantum Book of Business by 2030 and $30 Billion Revenue Potential Within a Decade appeared first on Quantum C",
+  "link": "https://quantumcomputingreport.com/ibm-projects-nearly-5-billion-annual-quantum-book-of-business-by-2030-and-30-billion-revenue-potential-within-a-decade/",
+  "published": "Fri, 11 Dec 2026 03:54:59 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796962291.934189,
+  "id": "983277e0f252"
+ },
+ {
+  "title": "Illinois and Google.org Launch $3 Million Quantum Built in Illinois Talent (QBIT) Workforce Initiative",
+  "summary": "The State of Illinois and Google.org launched the $3 million Quantum Built in Illinois Talent (QBIT) initiative, administered by the Illinois EDC and CQE. The two-year statewide program aims to reach over 18,800 students, educators, and adult workers through a coalition of six organizations. It prepares a technical and operational workforce for the Illinois Quantum and Microelectronics Park and regional technology sector. The post Illinois and Google.org Launch $3 Million Quantum Built in Illino",
+  "link": "https://quantumcomputingreport.com/illinois-and-google-org-launch-3-million-quantum-built-in-illinois-talent-qbit-workforce-initiative/",
+  "published": "Fri, 11 Dec 2026 03:32:24 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796962291.934189,
+  "id": "80f71f978161"
+ },
+ {
+  "title": "Quantum eMotion Lists eShield-Q Post-Quantum VPN Gateway on AWS Marketplace and Google Cloud Marketplace",
+  "summary": "Quantum eMotion has listed its eShield-Q post-quantum VPN Gateway on AWS Marketplace and Google Cloud Marketplace, with Azure to follow. The virtual appliance provides hybrid post-quantum IPsec VPN and firewall capabilities designed to protect multi-cloud environments against harvest-now, decrypt-later attacks. It combines NIST-compliant algorithms with SecureKey runtime protection and optional quantum entropy seeding without requiring application code modifications. The post Quantum eMotion Lis",
+  "link": "https://quantumcomputingreport.com/quantum-emotion-lists-eshield-q-post-quantum-vpn-gateway-on-aws-marketplace-and-google-cloud-marketplace/",
+  "published": "Fri, 11 Dec 2026 02:33:30 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796962291.934189,
+  "id": "4cd6380b166a"
+ },
+ {
+  "title": "IonQ and Honeywell Aerospace Expand Quantum Inertial Navigation Partnership for GPS-Denied Aviation and Defense Missions",
+  "summary": "IonQ and Honeywell Aerospace have expanded their partnership via an MOU to advance quantum inertial navigation systems for GPS-denied aviation and defense missions. Building on successful flight tests and the integration of IonQ's photonic technologies, the collaboration targets further size, weight, and power (SWaP) reductions. Upcoming flight campaigns on Honeywell's Embraer 170 and military aircraft are planned for 2027. The post IonQ and Honeywell Aerospace Expand Quantum Inertial Navigation",
+  "link": "https://quantumcomputingreport.com/ionq-and-honeywell-aerospace-expand-quantum-inertial-navigation-partnership-for-gps-denied-aviation-and-defense-missions/",
+  "published": "Fri, 11 Dec 2026 02:09:30 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796962291.934189,
+  "id": "2f71fd44ec9a"
+ },
+ {
+  "title": "Tennessee Awards $43 Million Through QUBIT Program to Expand Statewide Quantum Networking and Computing Infrastructure",
+  "summary": "Tennessee has launched a statewide quantum initiative funded through TNECD’s QUBIT framework, establishing regional testbeds and fiber networks led by UTC, Tennessee Tech, ORNL, and MTSU. These hubs—partnering with utilities like EPB and MTE—are expanding quantum computing, networking, and workforce training opportunities across the state, including for rural and underserved institutions. The post Tennessee Awards $43 Million Through QUBIT Program to Expand Statewide Quantum Networking and Compu",
+  "link": "https://quantumcomputingreport.com/tennessee-awards-43-million-through-qubit-program-to-expand-statewide-quantum-networking-and-computing-infrastructure/",
+  "published": "Fri, 11 Dec 2026 01:49:52 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796962291.934189,
+  "id": "de7f04edb0f3"
+ },
+ {
+  "title": "PsiQuantum and GlobalFoundries Expand Silicon Photonics Partnership Under $360 Million Program Through 2029",
+  "summary": "PsiQuantum and GlobalFoundries have extended their silicon photonics partnership through a $360 million program spanning to 2029. Utilizing GlobalFoundries' 300mm facilities in New York, the agreement scales production of photonic and electronic integrated circuits to millions of chips. This hardware will supply PsiQuantum’s test systems and utility-scale quantum computing sites in the U.S. and Australia. The post PsiQuantum and GlobalFoundries Expand Silicon Photonics Partnership Under $360 Mil",
+  "link": "https://quantumcomputingreport.com/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership-under-360-million-program-through-2029/",
+  "published": "Thu, 10 Dec 2026 23:21:15 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796962291.934189,
+  "id": "6e698c57b5b1"
+ },
+ {
+  "title": "Google Quantum AI and MIT Announce First Commercial On-Premises Quantum Computer Deployment at MIT’s Quantum Systems Laboratory",
+  "summary": "Google Quantum AI and MIT have agreed to deploy Google's first commercial on-premises superconducting quantum computer at MIT's new Quantum Systems Laboratory, with installation set for 2027 and operations in 2028. The shared-use facility will support research in quantum simulation, error correction, and workforce training across various scientific disciplines. The post Google Quantum AI and MIT Announce First Commercial On-Premises Quantum Computer Deployment at MIT’s Quantum Systems Laboratory",
+  "link": "https://quantumcomputingreport.com/google-quantum-ai-and-mit-announce-first-commercial-on-premises-quantum-computer-deployment-at-mits-quantum-systems-laboratory/",
+  "published": "Thu, 10 Dec 2026 23:05:40 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796962291.934189,
+  "id": "ee5d74b95f23"
+ },
+ {
+  "title": "U.S. National Science Foundation Launches $33 Million Quantum+X Grand Research Challenge With Eight Industry Partners",
+  "summary": "The U.S. National Science Foundation launched the $33 million Quantum+X Grand Research Challenge, a three-year prize competition to accelerate quantum algorithm development across energy, biotechnology, and financial services. Developed in partnership with eight major industry collaborators, the milestone-based challenge is structured in multiple phases to foster practical quantum applications and hardware implementation. The post U.S. National Science Foundation Launches $33 Million Quantum+X G",
+  "link": "https://quantumcomputingreport.com/u-s-national-science-foundation-launches-33-million-quantumx-grand-research-challenge-with-eight-industry-partners/",
+  "published": "Thu, 10 Dec 2026 22:27:37 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796962291.934189,
+  "id": "0000efc2ae86"
+ },
+ {
+  "title": "Classiq and ParityQC Complete First Phase of EUREKA Project on Connectivity-Aware Compilation",
+  "summary": "Insider Brief Classiq and ParityQC have completed the first phase of their EUREKA project, testing ParityQC‘s connectivity-aware quantum Fourier transform (Twine QFT) within Classiq‘s synthesis engine. In an eight-qubit benchmark on a 3 × 3 grid with nearest-neighbour connectivity, the approach reduced circuit depth from 94 to 36 layers and two-qubit gate count from 76 […]",
+  "link": "https://thequantuminsider.com/2026/12/10/classiq-parityqc-connectivity-aware-quantum-compilation/",
+  "published": "Thu, 10 Dec 2026 17:10:42 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796962291.934189,
+  "id": "be1fa2658ac2"
+ },
+ {
+  "title": "JPMorganChase and Infleqtion Test Logical Qubits on a Mortgage Pooling Problem",
+  "summary": "Insider Brief Infleqtion and JPMorganChase used Infleqtion‘s Sqale quantum computer to test whether 30 logical qubits could help group simulated home loans into mortgage pools that meet specified requirements. The experiment used nine simulated loans and three pools, with the best valid result reaching 89.7% of the highest possible total value in the model. Applying […]",
+  "link": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling/",
+  "published": "Thu, 10 Dec 2026 17:04:17 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796962291.934189,
+  "id": "715c8715e171"
+ },
+ {
+  "title": "New Protocol ‘Purifies’ Qubits to Preserve Fragile States",
+  "summary": "Insider Brief MIT researchers developed a protocol called quantum purity amplification that reduces noise in qubits without requiring detailed knowledge of the noise or the quantum state. The protocol combines multiple noisy copies of the same quantum state to produce a cleaner state that can be used in further computations. In tests on IBM’s superconducting […]",
+  "link": "https://thequantuminsider.com/2026/12/10/new-protocol-purifies-qubits-to-preserve-fragile-states/",
+  "published": "Thu, 10 Dec 2026 15:58:34 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796962291.934189,
+  "id": "a82724edac9b"
+ },
+ {
+  "title": "IBM Projects Annual Revenue Potential of $30 Billion Within a Decade",
+  "summary": "Insider Brief IBM projects nearly $5 billion in annual quantum business by 2030 and says quantum could generate $30 billion in annual revenue within a decade. IBM plans to invest more than $10 billion in quantum computing over five years and says about 350 organizations already run workloads on its quantum systems. IBM plans to […]",
+  "link": "https://thequantuminsider.com/2026/12/10/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade/",
+  "published": "Thu, 10 Dec 2026 15:46:34 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796962291.934189,
+  "id": "065cbc0d4e5c"
+ },
+ {
+  "title": "How Quantum Companies Can Tap Europe’s Latest Round of Tech Financing",
+  "summary": "Insider Brief European quantum companies can seek equity or venture debt through financing routes backed by the European Investment Bank Group to help technology companies expand. The EQT-managed Scaleup Europe Fund typically invests €30 million to €300 million per company and is co-leading a Series B round for German quantum computer maker planqc. The EIB […]",
+  "link": "https://thequantuminsider.com/2026/12/10/how-quantum-companies-can-tap-europes-latest-round-of-tech-financing/",
+  "published": "Thu, 10 Dec 2026 14:31:28 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796962291.934189,
+  "id": "e8d035954209"
+ },
+ {
+  "title": "EIB Group Approves Up to €300 Million for Scaleup Europe Fund",
+  "summary": "Insider Brief The European Investment Bank Group approved financing to help European technology companies expand, alongside investments in infrastructure and development projects in Europe and abroad. The group approved an investment in a European fund focused on semiconductors, photonics and advanced computing, up to €300 million for the Scaleup Europe Fund and €1.5 billion in […]",
+  "link": "https://thequantuminsider.com/2026/12/10/eib-group-approves-up-to-e300-million-for-scaleup-europe-fund/",
+  "published": "Thu, 10 Dec 2026 13:57:16 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796962291.934189,
+  "id": "8b047e9a015c"
+ },
+ {
+  "title": "Universal Quantum Joins Japan’s Advanced Packaging Project",
+  "summary": "Insider Brief Universal Quantum has joined a Japan-backed Advanced Packaging Project with Kyocera Corporation and AIST’s G-QuAT to address engineering challenges in scaling quantum computing systems. Universal Quantum will provide quantum processing units (QPUs), while the project focuses on developing advanced packaging and interposer technologies for integrated quantum processors. The collaboration builds on Universal Quantum‘s […]",
+  "link": "https://thequantuminsider.com/2026/12/10/universal-quantum-japan-advanced-packaging-project/",
+  "published": "Thu, 10 Dec 2026 13:00:00 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796962291.934189,
+  "id": "3c8029e56f37"
+ },
+ {
+  "title": "Phantom Photonics Develops Quantum Sensors for Underwater Detection",
+  "summary": "Insider Brief Ontario-based Phantom Photonics is developing quantum-enhanced photonic sensors designed to detect objects in challenging environments, with an initial focus on underwater imaging. The company’s sensors use light detection technology to create 3D maps and detect weak signals, with reported detection ranges of up to 200 metres depending on water clarity. Founded by University […]",
+  "link": "https://thequantuminsider.com/2026/12/10/phantom-photonics-quantum-sensors-underwater-detection/",
+  "published": "Thu, 10 Dec 2026 11:25:27 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796962291.934189,
+  "id": "5795c608a2e0"
+ },
+ {
+  "title": "SEALSQ and Texas Instruments Sign Long-Term Technology Agreements",
+  "summary": "Insider Brief SEALSQ has entered long-term purchase, licensing and development agreements with Texas Instruments through its wholly owned subsidiary, SEALSQ France SAS. Under the agreements, SEALSQ will license its technology to Texas Instruments and collaborate on the development of next-generation products. Texas Instruments plans to use the collaboration to offer discrete security products and add […]",
+  "link": "https://thequantuminsider.com/2026/12/10/sealsq-texas-instruments-long-term-technology-agreements/",
+  "published": "Thu, 10 Dec 2026 10:56:33 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796962291.934189,
+  "id": "8fc480171bbc"
+ },
+ {
+  "title": "BT, Telefónica Germany and Vodafone Explore Quantum Computing with GSMA Foundry and QCentroid",
+  "summary": "Insider Brief GSMA Foundry and QCentroid have launched a Quantum Computing Implementation Playbook and Discovery Sandbox to help mobile operators assess and test quantum computing applications in network operations. BT, Telefónica Germany and Vodafone are using the initiative to explore potential applications in network energy optimisation, equipment sleep-mode scheduling and infrastructure planning. The eight-week programme […]",
+  "link": "https://thequantuminsider.com/2026/12/10/gsma-foundry-qcentroid-quantum-computing-mobile-operators/",
+  "published": "Thu, 10 Dec 2026 10:50:24 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1796962291.934189,
+  "id": "a919ec6d1328"
+ },
+ {
+  "title": "Quantum Machines Launches Quanta Agentic AI System for Autonomous Quantum Processor Bring-Up and Calibration",
+  "summary": "Quantum Machines launched Quanta, an agentic AI system embedded in its quantum control stack designed to autonomously bring up and calibrate uncharacterized quantum processors without human intervention. Utilizing a three-tier closed-loop architecture and integration with QUAlibrate 2.0, Quanta achieved high gate fidelities on unseen hardware during trials at global quantum centers. The post Quantum Machines Launches Quanta Agentic AI System for Autonomous Quantum Processor Bring-Up and Calibrat",
+  "link": "https://quantumcomputingreport.com/quantum-machines-launches-quanta-agentic-ai-system-for-autonomous-quantum-processor-bring-up-and-calibration/",
+  "published": "Thu, 10 Dec 2026 05:37:36 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796962291.934189,
+  "id": "22a270ea9886"
+ },
+ {
+  "title": "Quantum Machines Releases Open-Source QUAM and QUAlibrate Framework to Automate Silicon Spin-Qubit Tune-Up and Calibration",
+  "summary": "Quantum Machines has released an open-source framework, comprising the QUAM modeling specification and QUAlibrate engine, to automate silicon spin-qubit tune-up and calibration. The software abstracts gate electrodes and cross-talk compensation to replace manual laboratory scripts. It has been validated in-house on Diraq hardware at the Illinois Quantum and Microelectronics Park. The post Quantum Machines Releases Open-Source QUAM and QUAlibrate Framework to Automate Silicon Spin-Qubit Tune-Up a",
+  "link": "https://quantumcomputingreport.com/quantum-machines-releases-open-source-quam-and-qualibrate-framework-to-automate-silicon-spin-qubit-tune-up-and-calibration/",
+  "published": "Thu, 10 Dec 2026 05:31:42 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1796962291.934189,
+  "id": "8611a6feb1d5"
+ },
+ {
   "title": "Quantinuum Outlines Bidirectional AI and Quantum Architecture Linking LLM Algorithm Discovery and GenQAI Circuit Synthesis",
   "summary": "Quantinuum outlined a bidirectional AI-quantum architecture that integrates classical multi-agent LLM algorithm synthesis with trapped-ion quantum processors. The framework leverages evolutionary models and transformer-based GenQAI to accelerate electronic-structure and combinatorial optimization workloads. The post Quantinuum Outlines Bidirectional AI and Quantum Architecture Linking LLM Algorithm Discovery and GenQAI Circuit Synthesis appeared first on Quantum Computing Report .",
   "link": "https://quantumcomputingreport.com/quantinuum-outlines-bidirectional-ai-and-quantum-architecture-linking-llm-algorithm-discovery-and-genqai-circuit-synthesis/",
@@ -246,7 +446,7 @@
   "published": "Tue, 08 Dec 2026 11:00:06 -0500",
   "source": "NSF",
   "category": "Government",
-  "fetched_at": 1796865539.3317497,
+  "fetched_at": 1796962291.934189,
   "id": "19822e3e91a1"
  },
  {
@@ -1798,205 +1998,5 @@
   "category": "Industry",
   "fetched_at": 1796082963.7703393,
   "id": "8a7dfde3d8ae"
- },
- {
-  "title": "SEALSQ to Discuss Quantum Infrastructure at Maxim Group Conference",
-  "summary": "Insider Brief PRESS RELEASE &#8212; SEALSQ Corp (NASDAQ: LAES) (&#8220;SEALSQ&#8221; or &#8220;Company&#8221;), a company that focuses on developing and selling Semiconductors, PKI, and Post-Quantum technology hardware and software products, today announced that it will participate in Maxim Group’s Emerging Quantum Technology Conference scheduled for Tuesday, December 1, 2026. SEALSQ’s fireside chat is scheduled for 10:00 [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/11/30/sealsq-maxim-group-emerging-quantum-technology-conference/",
-  "published": "Mon, 30 Nov 2026 17:41:40 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796082963.7703393,
-  "id": "0eb010915b7c"
- },
- {
-  "title": "Riverlane Raises $140 Million in Series D Funding",
-  "summary": "Insider Brief PRESS RELEASE &#8212; Riverlane, the global leader in quantum error correction (QEC) products and technology, today announced that it has raised $140 million in Series D funding from a consortium of leading investors and strategic technology partners. Following this transaction, Riverlane’s valuation exceeds $1.2 billion.  Planet First Partners led the round with participation [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/",
-  "published": "Mon, 30 Nov 2026 10:21:20 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796082963.7703393,
-  "id": "3d5b4694f6d8"
- },
- {
-  "title": "French National Quantum Update: November 2026",
-  "summary": "Executive Summary France’s quantum sector made several steps to move plans forward for larger quantum computers in November, with Alice &#38; Bob raising its target for error-corrected qubits and a government-backed consortium taking on the wiring and electronics needed to control them. French companies also expanded their research and commercial ties in Europe, the Gulf [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/11/30/french-national-quantum-update-november-2026/",
-  "published": "Mon, 30 Nov 2026 09:25:58 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796082963.7703393,
-  "id": "8e28760ced59"
- },
- {
-  "title": "Thales Alenia Space Advances Europe’s Quantum Satellite Communications Project",
-  "summary": "Insider Brief PRESS RELEASE &#8212; Thales Alenia Space, the joint venture between Thales (67%) and Leonardo (33%), has signed two contract amendments with the European Space Agency (ESA), as prime contractor for the TeQuantS[1] project, aimed at developing quantum communication technologies between Space and Earth. The project is part of the Industrial Competitiveness component of [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/11/30/thales-alenia-space-europe-quantum-satellite-communications/",
-  "published": "Mon, 30 Nov 2026 09:25:36 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796082963.7703393,
-  "id": "76431a944191"
- },
- {
-  "title": "Laser Heating Reveals Stress in Silicon Nanowires That Could Host Qubits",
-  "summary": "Insider Brief PRESS RELEASE &#8212; Silicon nanowires are promising building blocks for semiconductor quantum devices because of their small dimensions, their compatibility with established silicon manufacturing technologies, and the ability to confine electrical carriers. However, even small residual stresses can alter their electronic properties, while larger stress values may compromise their mechanical stability and final [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/11/30/laser-heating-reveals-stress-in-silicon-nanowires-that-could-host-qubits/",
-  "published": "Mon, 30 Nov 2026 08:22:42 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796082963.7703393,
-  "id": "f49d93635247"
- },
- {
-  "title": "Two Research Teams Achieve Beyond-Break-Even Autonomous Quantum Error Correction in 3D Microwave Cavities",
-  "summary": "Two independent research teams in China have successfully demonstrated autonomous quantum error correction (AQEC) in 3D superconducting microwave cavities. They extended the coherence lifetime of a logical bosonic qubit beyond the best physical qubit in the same device, using microwave control drives and engineered dissipation instead of traditional active error correction. This breakthrough was published in companion studies in Nature Physics.\nThe post Two Research Teams Achieve Beyond-Break-Ev",
-  "link": "https://quantumcomputingreport.com/two-research-teams-achieve-beyond-break-even-autonomous-quantum-error-correction-in-3d-microwave-cavities/",
-  "published": "Mon, 30 Nov 2026 01:29:30 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796082963.7703393,
-  "id": "c6cae00918ed"
- },
- {
-  "title": "USTC Demonstrates 123-Qubit Ultracold-Atom Optical Lattice Processor Using Spin-Selective Orbit Qubits",
-  "summary": "Researchers at the University of Science and Technology of China (USTC) have developed a 123-qubit ultracold-atom optical lattice processor. This processor utilizes rubidium-87 atoms and encodes qubits in their spatial positions, rather than their internal spin states. The system demonstrates high-fidelity single- and two-qubit operations, and has been used to generate 1D and 2D cluster states for quantum computation.\nThe post USTC Demonstrates 123-Qubit Ultracold-Atom Optical Lattice Processor ",
-  "link": "https://quantumcomputingreport.com/ustc-demonstrates-123-qubit-ultracold-atom-optical-lattice-processor-using-spin-selective-orbit-qubits/",
-  "published": "Sun, 29 Nov 2026 04:05:24 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796082963.7703393,
-  "id": "f2486b5c4a9e"
- },
- {
-  "title": "University of Bristol Proposes Ancilla-Assisted Dispersive Readout to Cut Transmon Measurement Times by 40%",
-  "summary": "Researchers at the University of Bristol have developed a new method for measuring superconducting transmon qubits faster. Their \"ancilla-assisted dispersive readout\" uses a second transmon qubit coupled to the same resonator, effectively doubling the signal and reducing measurement time by 40% compared to standard methods. This approach helps overcome limitations in quantum error correction by preventing measurement-induced errors without requiring additional hardware.\nThe post University of Br",
-  "link": "https://quantumcomputingreport.com/university-of-bristol-proposes-ancilla-assisted-dispersive-readout-to-cut-transmon-measurement-times-by-40/",
-  "published": "Sun, 29 Nov 2026 03:57:04 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796082963.7703393,
-  "id": "ec6bb9cc7848"
- },
- {
-  "title": "IIT Jodhpur Researcher Introduces Physics-Based Zero-Day Attack Monitor for Quantum Key Distribution",
-  "summary": "IIT Jodhpur researcher developed Q-TRACE, a physics-based monitoring framework, to detect known and zero-day attacks on quantum key distribution (QKD) links. It outperforms existing methods by analyzing receiver telemetry against expected optical link behavior, even identifying attacks missed by supervised classifiers. The system was validated on simulated links and IBM's Heron processor, demonstrating its effectiveness in real-world scenarios.\nThe post IIT Jodhpur Researcher Introduces Physics-",
-  "link": "https://quantumcomputingreport.com/iit-jodhpur-researcher-introduces-physics-based-zero-day-attack-monitor-for-quantum-key-distribution/",
-  "published": "Sun, 29 Nov 2026 03:39:13 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796082963.7703393,
-  "id": "b32089f4737e"
- },
- {
-  "title": "Fraunhofer IKS and Munich Researchers Quantify End-to-End Crossover Limits for Quantum-Enhanced Neural Network Training",
-  "summary": "New research quantifies the viability of quantum-enhanced neural network training, finding that while isolated quantum solvers show promise, practical applications are hindered by the overhead of state preparation, readout, and classical gradient preprocessing. The study concludes that significant advancements in these areas are needed for quantum machine learning to become practical.\nThe post Fraunhofer IKS and Munich Researchers Quantify End-to-End Crossover Limits for Quantum-Enhanced Neural ",
-  "link": "https://quantumcomputingreport.com/fraunhofer-iks-and-munich-researchers-quantify-end-to-end-crossover-limits-for-quantum-enhanced-neural-network-training/",
-  "published": "Sun, 29 Nov 2026 02:47:06 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796082963.7703393,
-  "id": "40e6d33a032b"
- },
- {
-  "title": "University of Waterloo Delivers Quantum Photon Sources to Canadian Space Agency for QEYSSat Mission",
-  "summary": "The Institute for Quantum Computing (IQC) at the University of Waterloo has provided the Canadian Space Agency (CSA) with two quantum light sources for the QEYSSat mission. These sources, a Weak Coherent Pulse Source and an Entangled Photon Source, will transmit encrypted optical signals from Earth to the satellite. The mission, set to launch no earlier than 2027, aims to test quantum-secured key distribution over long distances, exceeding the limitations of terrestrial fiber optics.\nThe post Un",
-  "link": "https://quantumcomputingreport.com/university-of-waterloo-delivers-quantum-photon-sources-to-canadian-space-agency-for-qeyssat-mission/",
-  "published": "Sun, 29 Nov 2026 02:41:38 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796082963.7703393,
-  "id": "e7ba9da258d0"
- },
- {
-  "title": "U.S. Naval Research Laboratory and BlueQubit Demonstrate Multigrid Carleman Linearization Workflow for Nonlinear Fluid Dynamics on IBM Hardware",
-  "summary": "Researchers from the U.S. Naval Research Laboratory and BlueQubit successfully developed and benchmarked a variational quantum workflow to solve the nonlinear one-dimensional Burgers' equation. Their method utilizes Carleman linearization, achieving polylogarithmic circuit-depth scaling on IBM quantum processors. This advancement mitigates barren plateaus and data-loading bottlenecks, offering a promising approach for quantum computational fluid dynamics.\nThe post U.S. Naval Research Laboratory ",
-  "link": "https://quantumcomputingreport.com/u-s-naval-research-laboratory-and-bluequbit-demonstrate-multigrid-carleman-linearization-workflow-for-nonlinear-fluid-dynamics-on-ibm-hardware/",
-  "published": "Sun, 29 Nov 2026 02:31:29 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796082963.7703393,
-  "id": "ae7eeca3c306"
- },
- {
-  "title": "Qedma, IBM, RIKEN, and BlueQubit Resolve Prethermal Floquet Dynamics on 74 Qubits Beyond Classical Convergence Limits",
-  "summary": "Researchers from Qedma, IBM, RIKEN, and BlueQubit successfully observed long-lived magnetization oscillations in a 74-qubit quantum system, surpassing classical simulation limits. They used error-mitigation techniques on IBM and Quantinuum quantum processors to study Floquet dynamics, demonstrating the persistence of these oscillations in larger systems. This work highlights the growing capability of quantum computers to explore complex non-equilibrium physics beyond current classical computatio",
-  "link": "https://quantumcomputingreport.com/qedma-ibm-riken-and-bluequbit-resolve-prethermal-floquet-dynamics-on-74-qubits-beyond-classical-convergence-limits/",
-  "published": "Sun, 29 Nov 2026 02:21:34 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796082963.7703393,
-  "id": "963de8eff605"
- },
- {
-  "title": "Duke, Virginia Tech, IonQ, BlueQubit, and Caltech Probe Holographic Backreaction and Wormhole Signatures on Trapped-Ion Hardware",
-  "summary": "Researchers from multiple institutions, including Duke and Caltech, utilized IonQ's trapped-ion quantum processor to experimentally realize holographic quantum error-correcting codes. They observed entropy signatures analogous to gravitational backreaction and wormhole connectivity, providing an experimental testbed for emergent spacetime models. This work demonstrates the potential of programmable quantum hardware in exploring the AdS/CFT correspondence.\nThe post Duke, Virginia Tech, IonQ, Blue",
-  "link": "https://quantumcomputingreport.com/duke-virginia-tech-ionq-bluequbit-and-caltech-probe-holographic-backreaction-and-wormhole-signatures-on-trapped-ion-hardware/",
-  "published": "Sun, 29 Nov 2026 02:07:46 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1795978852.689634,
-  "id": "de49f7c3e7ec"
- },
- {
-  "title": "BlueQubit Selects Eight Research Teams for $150,000 Quantum Flywheel Grant Program",
-  "summary": "BlueQubit has awarded $150,000 in Quantum Flywheel compute grants to eight international research teams, supported by IBM, AWS, and NVIDIA. Over 160 proposals were submitted from 29 countries. The grants, ranging from $10,000 to $40,000 in AI tokens and cloud compute credits, will fund research in AI for quantum advantage, AI-driven quantum error correction, and adversarial classical simulation.\nThe post BlueQubit Selects Eight Research Teams for $150,000 Quantum Flywheel Grant Program appeared ",
-  "link": "https://quantumcomputingreport.com/bluequbit-selects-eight-research-teams-for-150000-quantum-flywheel-grant-program/",
-  "published": "Sun, 29 Nov 2026 01:54:04 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1795978852.689634,
-  "id": "bd68133b6114"
- },
- {
-  "title": "The Investor’s Guide to Quantum Computing, Part 1",
-  "summary": "Explains fundamentals, modalities, architectures, and the vendor ecosystem.\nThe post The Investor’s Guide to Quantum Computing, Part 1 appeared first on Quantum Computing Report.",
-  "link": "https://quantumcomputingreport.com/the-investors-guide-to-quantum-computing-part-1/",
-  "published": "Sat, 28 Nov 2026 23:32:54 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1795978852.689634,
-  "id": "67f0d3a5377d"
- },
- {
-  "title": "BlueQubit Releases AI-Engineered State-Vector Simulator Outperforming NVIDIA cuStateVec Benchmarks",
-  "summary": "BlueQubit has developed bluesv, an AI-engineered quantum state-vector simulator that outperforms NVIDIA’s cuStateVec and Google's qsim in benchmark tests. It offers direct API compatibility with major quantum programming frameworks and will be released as open-source software, representing a significant advancement in quantum simulation technology.\nThe post BlueQubit Releases AI-Engineered State-Vector Simulator Outperforming NVIDIA cuStateVec Benchmarks appeared first on Quantum Computing Repor",
-  "link": "https://quantumcomputingreport.com/bluequbit-releases-ai-engineered-state-vector-simulator-outperforming-nvidia-custatevec-benchmarks/",
-  "published": "Sat, 28 Nov 2026 04:44:48 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1795891304.224376,
-  "id": "42d948fd14ab"
- },
- {
-  "title": "Researchers Propose Fault-Tolerant Quantum Processor Architecture Controlled by 20 or Fewer External Wires",
-  "summary": "Researchers have proposed a new fault-tolerant quantum processor architecture that uses 20 or fewer external wires, a significant reduction from current designs. This design features a fixed, clocked planar array where quantum data flows through hard-wired operation tiles. This advancement could lead to more scalable and robust quantum computers.\nThe post Researchers Propose Fault-Tolerant Quantum Processor Architecture Controlled by 20 or Fewer External Wires appeared first on Quantum Computing",
-  "link": "https://quantumcomputingreport.com/researchers-propose-fault-tolerant-quantum-processor-architecture-controlled-by-20-or-fewer-external-wires/",
-  "published": "Sat, 28 Nov 2026 04:17:13 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1795891304.224376,
-  "id": "131012959e16"
- },
- {
-  "title": "Algorithmiq and IBM Quantum Execute 40-Qubit Discrete-Time Quantum Walks on Biological Networks",
-  "summary": "Algorithmiq and IBM Quantum have successfully executed 40-qubit discrete-time quantum walks (DTQWs) on irregular protein-protein interaction networks, overcoming limitations of conventional dense encodings. They used a sparse single-excitation encoding and novel gate operations to significantly reduce circuit depth. This advancement was applied to a biomedical case study, where quantum walks helped prioritize an asthma risk gene more effectively than classical methods.\nThe post Algorithmiq and I",
-  "link": "https://quantumcomputingreport.com/algorithmiq-and-ibm-quantum-execute-40-qubit-discrete-time-quantum-walks-on-biological-networks/",
-  "published": "Sat, 28 Nov 2026 04:02:59 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1795891304.224376,
-  "id": "adc0b5159132"
- },
- {
-  "title": "QuTech Demonstrates Weight-Four Stabilizer Parity Checks in a Silicon Spin-Shuttling Processor",
-  "summary": "Researchers at QuTech have demonstrated significant advancements in quantum computing, showcasing weight-four X- and Z-type quantum error-correction parity checks and five-qubit Greenberger-Horne-Zeilinger (GHZ) entanglement in a silicon spin-shuttling processor. Their work highlights the successful use of coherent electron shuttling for remote tuning and multi-qubit operations, with an error analysis pointing to two-qubit exchange pulses as the primary source of residual error. These findings s",
-  "link": "https://quantumcomputingreport.com/qutech-demonstrates-weight-four-stabilizer-parity-checks-in-a-silicon-spin-shuttling-processor/",
-  "published": "Sat, 28 Nov 2026 03:47:47 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1795891304.224376,
-  "id": "011b04c1ff43"
  }
 ]
