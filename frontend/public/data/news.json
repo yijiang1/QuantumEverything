@@ -1,12 +1,462 @@
 [
  {
+  "title": "Princeton Researchers Replace Aluminum Oxide With Silicon Dioxide in Superconducting Josephson Junctions, Reaching 3.4 ms Lifetimes",
+  "summary": "Researchers at Princeton have developed superconducting transmon qubits using silicon dioxide instead of aluminum oxide for Josephson junction barriers. This innovation yields 30 times lower surface dielectric loss and significantly reduced two-level system defects, achieving peak qubit lifetimes (T1) of up to 3.42 milliseconds. The fabrication method is fully compatible with existing superconducting processor manufacturing lines. The post Princeton Researchers Replace Aluminum Oxide With Silico",
+  "link": "https://quantumcomputingreport.com/princeton-researchers-replace-aluminum-oxide-with-silicon-dioxide-in-superconducting-josephson-junctions-reaching-3-4-ms-lifetimes/",
+  "published": "Sat, 12 Dec 2026 01:59:37 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797047935.6702752,
+  "id": "46d41224bd54"
+ },
+ {
+  "title": "Inside NVIDIA’s Surface-Code AI Pre-Decoder Architecture: Sub-Microsecond Parallel Decoding and Syndrome Noise Learning",
+  "summary": "NVIDIA’s surface-code AI pre-decoder architecture utilizes 3D convolutional neural networks and GPU acceleration to achieve sub-microsecond parallel decoding and significant speedups. The system combines robust label-processing pipelines with a 2D convolutional noise-learning network to accurately infer circuit-level error probabilities and reduce logical error rates. The post Inside NVIDIA’s Surface-Code AI Pre-Decoder Architecture: Sub-Microsecond Parallel Decoding and Syndrome Noise Learning ",
+  "link": "https://quantumcomputingreport.com/inside-nvidias-surface-code-ai-pre-decoder-architecture-sub-microsecond-parallel-decoding-and-syndrome-noise-learning/",
+  "published": "Sat, 12 Dec 2026 01:49:30 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797047935.6702752,
+  "id": "369edba89a20"
+ },
+ {
+  "title": "Alice & Bob, Quandela, and Quobly Advance to Phase 2 of France’s PROQCIMA Sovereign Quantum Computing Programme",
+  "summary": "Alice & Bob, Quandela, and Quobly have advanced as the three finalists into Phase 2 of France’s PROQCIMA quantum computing programme. Backed by doubled funding, the competition targets building a sovereign fault-tolerant quantum computer with 1,024 logical qubits by 2032 across distinct hardware modalities. The post Alice & Bob, Quandela, and Quobly Advance to Phase 2 of France’s PROQCIMA Sovereign Quantum Computing Programme appeared first on Quantum Computing Report .",
+  "link": "https://quantumcomputingreport.com/alice-bob-quandela-and-quobly-advance-to-phase-2-of-frances-proqcima-sovereign-quantum-computing-programme/",
+  "published": "Sat, 12 Dec 2026 01:10:05 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797047935.6702752,
+  "id": "b7f4fa8d2c78"
+ },
+ {
+  "title": "EigenOrbit Introduces Outcome-Conditioned Tilted Resets to Improve Memory in Online Quantum Reservoir Computing",
+  "summary": "EigenOrbit introduced \"Outcome-Conditioned Tilted Resets\" in its eigenkit 1.4.0 library to improve memory in online quantum reservoir computing by treating measurement back-action as a tunable control parameter. By applying a conditional single-qubit rotation, the protocol balances purity retention and Pauli spreading. Hardware validation on IBM’s Heron r2 processor demonstrated a consistent memory capacity advantage over traditional amplitude damping methods. The post EigenOrbit Introduces Outc",
+  "link": "https://quantumcomputingreport.com/eigenorbit-introduces-outcome-conditioned-tilted-resets-to-improve-memory-in-online-quantum-reservoir-computing/",
+  "published": "Sat, 12 Dec 2026 00:26:17 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797047935.6702752,
+  "id": "99591786fad1"
+ },
+ {
+  "title": "Alice & Bob Selected for Phase 2 of France’s PROQCIMA Programme",
+  "summary": "Insider Brief Alice & Bob has been selected to join Phase 2 of PROQCIMA, France’s national programme to develop a sovereign fault-tolerant quantum computer. The company is one of three candidates advancing to the programme’s competition phase, which will focus on experimental quantum error correction and algorithmic demonstrations on logical qubits. During Phase 1, Alice […]",
+  "link": "https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima/",
+  "published": "Fri, 11 Dec 2026 19:30:52 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797047935.6702752,
+  "id": "7dfc2548662e"
+ },
+ {
+  "title": "Infleqtion Founder Dana Anderson Elected to National Academy of Inventors",
+  "summary": "Insider Brief The National Academy of Inventors has elected Infleqtion founder and chief science officer Dr. Dana Anderson to its 2026 Class of Fellows. Anderson was recognised for patented inventions, including a compact chamber design for trapping and controlling ultracold atoms that helped move the technology beyond laboratory settings. His work has contributed to the […]",
+  "link": "https://thequantuminsider.com/2026/12/11/infleqtion-founder-dana-anderson-national-academy-inventors/",
+  "published": "Fri, 11 Dec 2026 15:04:32 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797047935.6702752,
+  "id": "8e2380d9cea0"
+ },
+ {
+  "title": "Study Offers Estimates on When Linked Quantum Processors Could Match a Single Machine",
+  "summary": "Insider Brief IonQ researchers estimate that 19 linked trapped-ion processors could complete certain quantum simulations as quickly as a single processor using the same underlying design. The modeled system had 418 logical qubits and matched the single processor’s speed at about 2,100 entangled pairs per second per module at 97.6% fidelity. The 19-module design required […]",
+  "link": "https://thequantuminsider.com/2026/12/11/study-offers-estimates-on-when-linked-quantum-processors-could-match-a-single-machine/",
+  "published": "Fri, 11 Dec 2026 12:59:35 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797047935.6702752,
+  "id": "beb398bf6136"
+ },
+ {
+  "title": "EigenOrbit Researchers Develop Tunable Measurement Protocol for Quantum Reservoir Computing",
+  "summary": "Insider Brief EigenOrbit researchers have introduced a tunable measurement protocol for online quantum reservoir computing that adjusts measurement back-action to improve how quantum reservoirs retain information. In simulations, the tilted-reset protocol at φ = π/2 achieved a short-term memory capacity of 2.36, compared with 1.62 for amplitude damping and 0.96 for phase damping. Tests on […]",
+  "link": "https://thequantuminsider.com/2026/12/11/eigenorbit-tunable-measurement-protocol-quantum-reservoir-computing/",
+  "published": "Fri, 11 Dec 2026 12:51:03 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797047935.6702752,
+  "id": "4c06681953d2"
+ },
+ {
+  "title": "SEALSQ Expects at Least $28.5 Million in FY2026 Revenue, Forecasts $50 Million for 2027",
+  "summary": "Insider Brief SEALSQ expects FY2026 revenue of at least $28.5 million, representing 56% growth over its audited FY2025 revenue of $18.3 million. The company forecasts FY2027 revenue of $45 million to $55 million, with a target of $50 million, excluding any contribution from potential acquisitions. Growth is expected from secure semiconductors, PKI services, ASIC design, […]",
+  "link": "https://thequantuminsider.com/2026/12/11/sealsq-forecasts-56-percent-revenue-growth-fy2026/",
+  "published": "Fri, 11 Dec 2026 12:05:16 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797047935.6702752,
+  "id": "fd5848444c50"
+ },
+ {
+  "title": "QuiX Quantum Selected for EuroHPC Quantum Grand Challenge",
+  "summary": "Insider Brief QuiX Quantum has been selected for Phase 1 of the EuroHPC Joint Undertaking’s Quantum Grand Challenge, which aims to assess and support European quantum companies moving towards industrial-scale systems. The Dutch photonic quantum computing company will use the programme to assess its technology roadmap, commercial readiness and financial position as it pursues fault-tolerant […]",
+  "link": "https://thequantuminsider.com/2026/12/11/quix-quantum-eurohpc-quantum-grand-challenge/",
+  "published": "Fri, 11 Dec 2026 11:52:47 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797047935.6702752,
+  "id": "5667afc7f580"
+ },
+ {
+  "title": "IonQ and Honeywell Aerospace Expand Quantum Navigation Collaboration",
+  "summary": "Insider Brief IonQ and Honeywell Aerospace have signed a new memorandum of understanding (MoU) to advance quantum navigation technology for aircraft operating in GPS-denied environments. The collaboration builds on earlier work involving quantum inertial sensing, including a flight test aboard Honeywell‘s Embraer 170 aircraft and development of the Compact Rubidium Unit for Inertial Sensing and […]",
+  "link": "https://thequantuminsider.com/2026/12/11/ionq-honeywell-aerospace-quantum-navigation-collaboration/",
+  "published": "Fri, 11 Dec 2026 11:18:35 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797047935.6702752,
+  "id": "fcd93b48947c"
+ },
+ {
+  "title": "Google.org Provides $3 Million for Illinois Quantum and Technology Workforce Training",
+  "summary": "Insider Brief Google.org is providing $3 million over two years to support Illinois’ Quantum Built in Illinois Talent (QBIT) initiative, which aims to reach more than 18,800 students, educators and workers. The statewide programme will expand education, technical training, career development and paid work-based learning opportunities in quantum technology, AI, semiconductors and other advanced technology […]",
+  "link": "https://thequantuminsider.com/2026/12/11/google-org-3-million-illinois-quantum-technology-workforce-training/",
+  "published": "Fri, 11 Dec 2026 11:11:31 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797047935.6702752,
+  "id": "6ea059859460"
+ },
+ {
+  "title": "NSF Launches $33 Million Quantum+X Research Challenge",
+  "summary": "Insider Brief The U.S. National Science Foundation (NSF) has launched the $33 million Quantum+X Grand Research Challenge, a three-year prize competition to develop quantum algorithms and applications for practical use. The competition will focus on energy, biotechnology, and financial services and payments, with eight industry partners helping define challenges, provide expertise and support participating teams. […]",
+  "link": "https://thequantuminsider.com/2026/12/11/nsf-33-million-quantum-x-research-challenge/",
+  "published": "Fri, 11 Dec 2026 10:53:56 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797047935.6702752,
+  "id": "79d6e0e5898f"
+ },
+ {
+  "title": "That’s Hot (And Mobile): Magnetic Dopants Help Hot Electrons Travel Farther in Quantum Dot Solids",
+  "summary": "Insider Brief Los Alamos National Laboratory researchers used manganese-doped quantum dots to transport high-energy electrons up to about 0.15 millimeters at room temperature. Magnetic interactions with manganese ions repeatedly re-energized partially cooled electrons, keeping some highly mobile for several nanoseconds. The method could help future radiation detectors collect charge more efficiently and respond faster. Image: […]",
+  "link": "https://thequantuminsider.com/2026/12/11/thats-hot-and-mobile-magnetic-dopants-help-hot-electrons-travel-farther-in-quantum-dot-solids/",
+  "published": "Fri, 11 Dec 2026 09:09:49 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797047935.6702752,
+  "id": "c395adbf629c"
+ },
+ {
+  "title": "Scarring beyond periodic orbits in quasiperiodically driven many-body systems",
+  "summary": "arXiv:2612.15668v1 Announce Type: new Abstract: Quantum scars are commonly tied to eigenstates and to periodic orbits. We ask whether either is required. To answer it, we study a chaotic, quasiperiodically driven spin chain, which has no eigenstates and whose classical limit hosts unstable orbits of interaction-suppressing spin configurations that never close, but return arbitrarily close. A quantum state initialized on such an orbit heats to infinite temperature: its entanglement becomes maxima",
+  "link": "https://arxiv.org/abs/2612.15668",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "c45a62a633c3"
+ },
+ {
+  "title": "Speed limits for coherent quantum learning",
+  "summary": "arXiv:2612.15679v1 Announce Type: new Abstract: Coherent quantum learning trains a parameterized quantum model by letting a register of parameters evolve under a Hamiltonian whose potential encodes the loss. We ask how fast such a register can learn. The answer is governed by the loss action, the time integral of the strength of the loss potential, which counts coherent model evaluations and is invariant under any reparametrization of time. We prove that a barren plateau pins the register to its",
+  "link": "https://arxiv.org/abs/2612.15679",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "0759872b6085"
+ },
+ {
+  "title": "Programmable non-Hermitian relaxation in unitary circuits",
+  "summary": "arXiv:2612.15682v1 Announce Type: new Abstract: We construct fermionic unitary circuits with programmable non-Hermitian relaxation in physical correlations. We combine coherent hopping with phase gates of random sign to obtain an exact closed sector of two-point coherences at arbitrary filling. Local unitary gates realize any real target propagator for these coherences up to a uniform decay factor, without particle loss or postselection. We give explicit gate constructions for standard models of",
+  "link": "https://arxiv.org/abs/2612.15682",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "c09e54f60cb2"
+ },
+ {
+  "title": "Quantum Channel Simulation With Unreliable Resources",
+  "summary": "arXiv:2612.15748v1 Announce Type: new Abstract: We study the quantum reverse Shannon problem with unreliable resources. In the conventional setting, quantum channel simulation relies on noiseless quantum communication and pre-shared entanglement. However, these resources may not always be available, particularly since entanglement is fragile and difficult to generate and maintain. We consider a model in which the transmitter does not know whether the unreliable resources are available, whereas t",
+  "link": "https://arxiv.org/abs/2612.15748",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "fc3e89d48625"
+ },
+ {
+  "title": "Performant Generative AI with Quantum Priors",
+  "summary": "arXiv:2612.15807v1 Announce Type: new Abstract: Quantum systems can represent complex, multimodal probability distributions, making them promising candidates for use as priors in generative models. Among current quantum computing platforms, quantum annealing processors are particularly attractive for their large scale and demonstrated access to spin-glass distributions that are hard to reproduce classically. Here we use these distributions as a generative resource within an image autoencoder and",
+  "link": "https://arxiv.org/abs/2612.15807",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "040b311fc8ff"
+ },
+ {
+  "title": "Quantum simulation of the $\\mathbb{Z}_3$ chiral clock model with globally driven Rydberg atom arrays",
+  "summary": "arXiv:2612.15889v1 Announce Type: new Abstract: The $\\mathbb{Z}_3$ chiral clock model is the minimal lattice model that hosts parafermion edge modes, the interacting $\\mathbb{Z}_n$ generalization of Majorana modes. We show how a globally driven Rydberg atom array realizes this model in its low-energy sector. A logical qutrit is encoded in the single-excitation manifold of a triangular three-atom cell. The global Rabi drive generates the transverse field and a common rotation of the unit cells ma",
+  "link": "https://arxiv.org/abs/2612.15889",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "57b1e7884b2f"
+ },
+ {
+  "title": "Optimal regulation of quantum gate fidelity with linear-quadratic-Gaussian control",
+  "summary": "arXiv:2612.15901v1 Announce Type: new Abstract: We introduce and experimentally demonstrate an optimal control strategy to regulate quantum gate fidelity over long time periods in the presence of controllable drift. In the small-coherent-error regime, gate infidelity is well approximated by a quadratic function of the error state, so minimizing this cost with linear-quadratic-Gaussian (LQG) control is equivalent to directly optimizing gate fidelity. Because LQG is the optimal solution to quadrat",
+  "link": "https://arxiv.org/abs/2612.15901",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "b81599b4ed9a"
+ },
+ {
+  "title": "Phantom-Vertex QAOA",
+  "summary": "arXiv:2612.15906v1 Announce Type: new Abstract: We introduce Phantom-Vertex QAOA (PV-QAOA), a QAOA variant that augments the phase separator with one auxiliary vertex and weighted couplings to an original problem instance while evaluating solutions using only the original objective. This separation preserves the optimization problem while expanding the state-preparation ansatz. At QAOA depth 1 for MaxCut, we derive a closed-form edge expectation and establish a constant approximation ratio separ",
+  "link": "https://arxiv.org/abs/2612.15906",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "e875f160021d"
+ },
+ {
+  "title": "The single-particle coherence witness in networks: exact classical bound and product-branch hierarchy",
+  "summary": "arXiv:2612.15921v1 Announce Type: new Abstract: In a recent Letter [Phys. Rev. Lett. 133, 230201 (2024)], Bibak, Del Santo, and Daki\\'c introduced a nonlinear witness $C_n$ of quantum coherence in an $n$-party network of independent single-particle sources without inputs, showed numerically that its classical maximum is $1/4$ for $n\\le10$, and conjectured that this holds for all $n$. We prove the conjecture analytically. The proof rests on an exact identity that expresses $C_n$ as a multilinear ",
+  "link": "https://arxiv.org/abs/2612.15921",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "e625b8c63340"
+ },
+ {
+  "title": "Benchmarking Boundary-Driven Open-System Simulation with Optimized Circuits and Time Steps",
+  "summary": "arXiv:2612.15922v1 Announce Type: new Abstract: Open quantum systems govern dissipation, relaxation, and nonequilibrium transport, making their simulations a key computational primitive in quantum computing. Although quantum processors avoid exponential classical density-matrix scaling by realizing dissipation via ancilla coupling and reset, practical steady-state preparation is limited by entangling-gate overhead, circuit depth, ancilla control routing, and statistical sampling costs. Here, we ",
+  "link": "https://arxiv.org/abs/2612.15922",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "db458ea313f5"
+ },
+ {
+  "title": "QuantumBenchPhase: A quantum simulation and benchmarking library for generating phase diagrams",
+  "summary": "arXiv:2612.15933v1 Announce Type: new Abstract: Application-oriented quantum benchmarking increasingly centers on Hamiltonians rather than hardware metrics, but a Hamiltonian alone is not a benchmark: it must be mapped, swept across a parameter family, executed, and reduced to an observable. We argue that phase diagrams organize this workflow, asking whether a method reproduces the shape of an entire parameterized family, including any boundary where behavior changes, rather than a single circui",
+  "link": "https://arxiv.org/abs/2612.15933",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "088f237b6bfd"
+ },
+ {
+  "title": "Quantum computation of $NN$ scattering in 1+1D \\`a la RESOs",
+  "summary": "arXiv:2612.15940v1 Announce Type: new Abstract: We present a detailed account of the first implementation of real-time estimators for scattering observables (RESOs) on quantum hardware, whose results were previously presented in Ref. arXiv:2609.31889. We study a one-dimensional analog of the pionless effective field theory of nucleons, tuned to introduce a bound deuteron state. The theory is placed in a discretized periodic finite volume, allowing for an efficient representation of the Hamiltoni",
+  "link": "https://arxiv.org/abs/2612.15940",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "9470970f28f1"
+ },
+ {
+  "title": "Calibration-Based Noisy Simulators versus Real Quantum Hardware Across Sessions",
+  "summary": "arXiv:2612.15947v1 Announce Type: new Abstract: Calibration-based noisy simulators are a common way to predict how a circuit will run on quantum hardware. We test that prediction on two IBM Heron processors and IQM Garnet, running twelve circuits from four families (GHZ, Bernstein-Vazirani, Grover, QFT round trip) in seven sessions over five weeks and simulating every job with the calibration captured at submission. The simulator over-predicts fidelity on all three devices, by 0.085 to 0.114 on ",
+  "link": "https://arxiv.org/abs/2612.15947",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "5c307393014b"
+ },
+ {
+  "title": "Ultrafast wireless charging and high ergotropy in Maxwell fish-eye quantum batteries",
+  "summary": "arXiv:2612.15948v1 Announce Type: new Abstract: We propose and theoretically demonstrate a novel quantum battery designed to achieve ultrafast wireless charging and high ergotropy. The system integrates a charger and a battery with a two-dimensional (2D) Maxwell fish-eye lens. By strongly coupling the charger and the battery to cavity fields that utilize multimode interference, a directional flying photon wave packet is synthesized. The mechanism enables long-distance energy transfer without dir",
+  "link": "https://arxiv.org/abs/2612.15948",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "d6b8f5aa92a1"
+ },
+ {
+  "title": "Kibble-Zurek Scaling at Phase Transitions That Preserve Multipartite Entanglement",
+  "summary": "arXiv:2612.15959v1 Announce Type: new Abstract: In quantum error correction, logical information is encoded across qubits, and repeated syndrome measurements track errors over time. A quantum-disordered state can carry entanglement even when its spatial order has vanished. We ask which of these properties survive a driven transition in a spin array coupled to a common environment. We give a sufficient criterion for genuine multipartite entanglement throughout the evolution and certify entangleme",
+  "link": "https://arxiv.org/abs/2612.15959",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "f75170c24c18"
+ },
+ {
+  "title": "Reservoir-Dependent Gibbs Thermalization and Liouvillian Spectral Analysis of a Two-Atom System",
+  "summary": "arXiv:2612.15969v1 Announce Type: new Abstract: Gibbs thermalization is not universally guaranteed in open quantum systems, even when the system is coupled to a thermal reservoir. Here, we investigate how the system-reservoir coupling configuration governs thermalization in a pair of coherently coupled two-level atoms. Using the nonsecular Redfield master equation, we examine three representative configurations: two independent reservoirs, a single local reservoir, and a common reservoir. We fin",
+  "link": "https://arxiv.org/abs/2612.15969",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "7022c2716ecf"
+ },
+ {
+  "title": "Complementarity relations and nonlocal advantages of Kirkwood-Dirac nonclassicality in high-dimensional systems",
+  "summary": "arXiv:2612.16013v1 Announce Type: new Abstract: The Kirkwood-Dirac (KD) nonclassicality of quantum states serves as a valuable resource in quantum information processing. We first establish a state-dependent complementarity bound for the $\\ell_1$-norm measure of KD nonclassicality in terms of the $\\ell_1$-norm of quantum coherence, valid for arbitrary states and any set of mutually unbiased bases (MUBs) in any dimension. Then two state-independent complementarity relations for the \\(\\ell_1\\)-nor",
+  "link": "https://arxiv.org/abs/2612.16013",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "dbac6ff69e7d"
+ },
+ {
+  "title": "Benchmarking Quantum Algorithms for the Burgers' Equation based on the Lattice Boltzmann Method and the Cole-Hopf Linearization",
+  "summary": "arXiv:2612.16047v1 Announce Type: new Abstract: Quantum computing for solving partial differential equations at utility scale, either independently or as an assist to classical solvers, is an emerging field whose utility has not yet been fully demonstrated. Existing algorithms which suggest an advantage may not obtain practical utility until the advent of fault tolerant quantum computing. Until then, studies can begin to compare implementations using scalable cases and identify usefulness in a f",
+  "link": "https://arxiv.org/abs/2612.16047",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "5ec714136e4b"
+ },
+ {
+  "title": "Practical Streaming Decoding of Surface Codes on a Single CPU",
+  "summary": "arXiv:2612.16049v1 Announce Type: new Abstract: When a gate depends on a logical measurement, the controller must wait for the decoded outcome. We study this delay for two streaming decoders built on the Beyond Blossom matching engine. Exact fusion can revise earlier matches to recover a global minimum-weight correction. A sliding window commits corrections after one block of lookahead. On a single CPU, we decode $X$- and $Z$-check syndromes from rotated surface-code $X$-memory circuits at dista",
+  "link": "https://arxiv.org/abs/2612.16049",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "0509db5206b4"
+ },
+ {
+  "title": "Signatures of vortex dynamics in Bi$_2$Sr$_2$CaCu$_2$O$_{8+x}$ revealed by multimodal quantum sensing",
+  "summary": "arXiv:2612.16119v1 Announce Type: new Abstract: Cuprate superconductors exhibit high superconducting critical temperatures and rich phase diagrams, which have motivated intensive study since their discovery. Despite this long history, a full picture of the nature of superconductivity in these systems remains elusive. In particular, the dynamics in cuprates comprise multiple coexisting physical phenomena that contribute overlapping observational signatures. In this work, we perform spatially reso",
+  "link": "https://arxiv.org/abs/2612.16119",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "7f85538d36b0"
+ },
+ {
+  "title": "Optimizing Quantum Error Correction Codes for Biased Noise with Spatial Non-Uniformity and Correlations",
+  "summary": "arXiv:2612.16200v1 Announce Type: new Abstract: Quantum error correction (QEC) codes are often designed and evaluated using independent and identically distributed noise. In physical devices, however, the noise is often biased toward one Pauli error, varies across the device, and can be correlated between qubits. We introduce a framework that tailors QEC codes to such noise in both the code-capacity and circuit-level settings. It combines three approaches of increasing cost: patch Clifford defor",
+  "link": "https://arxiv.org/abs/2612.16200",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "2cdc84d3d1dd"
+ },
+ {
+  "title": "Measurement-order dependence of spin-1/2 dephasing under Brownian noise in a single noise realization",
+  "summary": "arXiv:2612.16220v1 Announce Type: new Abstract: Non-stationary noises are widely encountered in both natural and engineered systems. In quantum systems, decoherence caused by such noises is difficult to characterize and control, due to the divergence of the noise spectra at the low-frequency limit. In this work, we focus on an important class of non-stationary noise, namely, Brownian noise, which arises from Brownian motion and has a power spectrum scaling as $1/f^2$. We numerically simulate the",
+  "link": "https://arxiv.org/abs/2612.16220",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "50fcb188a573"
+ },
+ {
+  "title": "A simple route to Heisenberg-limited sensing beyond weak static signals",
+  "summary": "arXiv:2612.16230v1 Announce Type: new Abstract: Spin squeezing is a powerful resource for quantum-enhanced metrology, but its high sensitivity to small, static signals is usually viewed as incompatible with more general sensing tasks involving a large dynamic range, or truly broadband, time-dependent signals. Here we propose a continuous sensing protocol that extends cavity-based dissipative spin squeezing to address these more challenging regimes. Rather than the usual approach of separating sq",
+  "link": "https://arxiv.org/abs/2612.16230",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "6c533c4b3fd2"
+ },
+ {
+  "title": "A superlinear quantum query lower bound for four-cycle detection",
+  "summary": "arXiv:2612.16258v1 Announce Type: new Abstract: We investigate how many quantum queries are needed to determine if a graph has a four-cycle in the adjacency-matrix model. In this model, one query reveals whether two vertices of the unknown $N$-vertex graph are adjacent. Childs and Kothari gave an algorithm with $\\tilde{O}(N^{5/4})$ queries. The best lower bound was the $\\Omega(N)$ bound from unstructured search. We prove that every bounded-error algorithm needs $\\Omega(N^{19/18})$ queries, even ",
+  "link": "https://arxiv.org/abs/2612.16258",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "0335b026fe1b"
+ },
+ {
+  "title": "Quantum Algorithms for Matrix Multiplication Verification under Sparsity Assumptions",
+  "summary": "arXiv:2612.16272v1 Announce Type: new Abstract: We study quantum algorithms for matrix multiplication verification in two input models. In the first model, $A,B,C$ are $n\\times n$ integer matrices with binary-string entries, and each query reads one bit of an entry. We verify $AB=C$ when every row of $A$ or every column of $B$ has at most a constant number of nonzero entries. The nonzero positions are not supplied. Let $d$ be the maximum magnitude bit length in $A,B$, with $\\log n=O(d)$. For $AB",
+  "link": "https://arxiv.org/abs/2612.16272",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "bb96f343a12a"
+ },
+ {
+  "title": "Streaming Neural Decoding of Quantum LDPC Codes with Delayed Erasures Information",
+  "summary": "arXiv:2612.16311v1 Announce Type: new Abstract: Atom loss provides a valuable source of error information for fault-tolerant neutral-atom quantum computing. In practice, however, loss is often detected only at readout, leaving its occurrence time and associated error propagation uncertain. Here we introduce \\texttt{LA-CNN}, a loss-aware neural decoder that directly infers logical errors from syndromes and delayed erasure heralds, eliminating the need for shot-dependent error-model reconstruction",
+  "link": "https://arxiv.org/abs/2612.16311",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "c80ffb656d96"
+ },
+ {
+  "title": "Structure theorem and angle bound for transversal gates of quantum codes",
+  "summary": "arXiv:2612.16341v1 Announce Type: new Abstract: For every quantum code on a finite-dimensional Hilbert space, we show that the group of logical actions of the transversal diagonal gates is the Pontryagin dual of a quotient of two integer lattices determined by the code projector. The logical actions of all transversal gates form a finite group exactly when every sum of single-qudit Hermitian operators preserving the code is detectable, which strengthens the Eastin-Knill theorem. We derive a tigh",
+  "link": "https://arxiv.org/abs/2612.16341",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "75fae21a3a7b"
+ },
+ {
+  "title": "Freezing unified $(\\alpha,\\beta)$-relative entropy of imaginarity with real quantum channels",
+  "summary": "arXiv:2612.16373v1 Announce Type: new Abstract: Quantum imaginarity is one of the core quantum resources in quantum information science. In this work, we investigate the freezing behavior of the imaginarity monotone induced by the unified $(\\alpha,\\beta)$-relative entropy under real quantum channels. For qubit systems, we derive the closed-form expression of this monotone via the Bloch vector representation and establish the necessary and sufficient condition for its freezing. We prove that any ",
+  "link": "https://arxiv.org/abs/2612.16373",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "19dbfb61f781"
+ },
+ {
+  "title": "Kinetics of many-body subradiance in atom chains with strong hopping",
+  "summary": "arXiv:2612.16374v1 Announce Type: new Abstract: We numerically study the spontaneous emission from a periodic subwavelength chain of $N$ two-level atoms collectively emitting photons into free space. We reveal two general features of the decay kinetics in the regime of strong nearest-neighbor hopping between the atoms. First, while the initial decay is nonuniversal and sensitive to the array period $d$, the total number of photons emitted after about $2$-$2.6$ atom lifetimes $1/\\Gamma_{0}$ is cl",
+  "link": "https://arxiv.org/abs/2612.16374",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "8282d5e60dde"
+ },
+ {
+  "title": "System-Size-Independent Entanglement Benchmarking in Untrusted Quantum Networks",
+  "summary": "arXiv:2612.16409v1 Announce Type: new Abstract: Fidelity benchmarking of quantum networks suffers from measurement artifacts scaling with node count. Here, we show that for any $q$-colorable graph state, lower-bounding fidelities to certify genuine multipartite multilevel entanglement and steering beyond classical mimicry requires only $q$ uncharacterized settings in total across untrusted nodes, given at least one trusted quantum node. This independence extends to hyperentanglement using $q$ se",
+  "link": "https://arxiv.org/abs/2612.16409",
+  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source": "arXiv quant-ph",
+  "category": "Research",
+  "fetched_at": 1797047935.6702752,
+  "id": "2ff7df3794eb"
+ },
+ {
+  "title": "Universal Quantum Joins NEDO-Backed Advanced Packaging Project in Japan With Kyocera and AIST",
+  "summary": "UK-based Universal Quantum has joined Japan’s NEDO-backed Advanced Packaging Project, collaborating with Kyocera and AIST to develop cryogenic-compatible chip packaging for modular trapped-ion quantum computers. The company is also establishing a local team in Japan to support the initiative and its broader Asia-Pacific operations. The post Universal Quantum Joins NEDO-Backed Advanced Packaging Project in Japan With Kyocera and AIST appeared first on Quantum Computing Report .",
+  "link": "https://quantumcomputingreport.com/universal-quantum-joins-nedo-backed-advanced-packaging-project-in-japan-with-kyocera-and-aist/",
+  "published": "Fri, 11 Dec 2026 04:02:39 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797047935.6702752,
+  "id": "1dcf0be24dc3"
+ },
+ {
   "title": "IBM Projects Nearly $5 Billion Annual Quantum Book of Business by 2030 and $30 Billion Revenue Potential Within a Decade",
   "summary": "During its Quantum Day 2026 event, IBM projected nearly $5 billion in annual quantum book of business by 2030 and $30 billion in revenue potential within a decade. The company also highlighted a network of 350 clients, a daily execution rate of 1.5 billion quantum circuits, and a hardware roadmap scaling toward a 2029 fault-tolerant target. The post IBM Projects Nearly $5 Billion Annual Quantum Book of Business by 2030 and $30 Billion Revenue Potential Within a Decade appeared first on Quantum C",
   "link": "https://quantumcomputingreport.com/ibm-projects-nearly-5-billion-annual-quantum-book-of-business-by-2030-and-30-billion-revenue-potential-within-a-decade/",
   "published": "Fri, 11 Dec 2026 03:54:59 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1796962291.934189,
+  "fetched_at": 1797047935.6702752,
   "id": "983277e0f252"
  },
  {
@@ -16,7 +466,7 @@
   "published": "Fri, 11 Dec 2026 03:32:24 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1796962291.934189,
+  "fetched_at": 1797047935.6702752,
   "id": "80f71f978161"
  },
  {
@@ -26,7 +476,7 @@
   "published": "Fri, 11 Dec 2026 02:33:30 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1796962291.934189,
+  "fetched_at": 1797047935.6702752,
   "id": "4cd6380b166a"
  },
  {
@@ -36,7 +486,7 @@
   "published": "Fri, 11 Dec 2026 02:09:30 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1796962291.934189,
+  "fetched_at": 1797047935.6702752,
   "id": "2f71fd44ec9a"
  },
  {
@@ -46,7 +496,7 @@
   "published": "Fri, 11 Dec 2026 01:49:52 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1796962291.934189,
+  "fetched_at": 1797047935.6702752,
   "id": "de7f04edb0f3"
  },
  {
@@ -446,7 +896,7 @@
   "published": "Tue, 08 Dec 2026 11:00:06 -0500",
   "source": "NSF",
   "category": "Government",
-  "fetched_at": 1796962291.934189,
+  "fetched_at": 1797047935.6702752,
   "id": "19822e3e91a1"
  },
  {
@@ -1548,455 +1998,5 @@
   "category": "Industry",
   "fetched_at": 1796433923.9486244,
   "id": "eb1c119ea4d1"
- },
- {
-  "title": "ParityQC and University of Innsbruck Demonstrate Globally Driven Neutral-Atom Optimization Using Anchor Atoms",
-  "summary": "ParityQC and the University of Innsbruck have demonstrated a new method for combinatorial optimization on a neutral-atom quantum annealer. They used \"anchor\" atoms to create programmable, distance-dependent energy shifts, eliminating the need for complex local laser addressing. This advancement simplifies the optical control for scaling analog neutral-atom optimizers and has implications for 3D tweezer layouts. The post ParityQC and University of Innsbruck Demonstrate Globally Driven Neutral-Ato",
-  "link": "https://quantumcomputingreport.com/parityqc-and-university-of-innsbruck-demonstrate-globally-driven-neutral-atom-optimization-using-anchor-atoms/",
-  "published": "Fri, 04 Dec 2026 01:58:38 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796433923.9486244,
-  "id": "06f6e698ffc0"
- },
- {
-  "title": "Pasqal Validates Neutral-Atom Quantum Graph Features for Molecular Machine Learning at NeurIPS 2026",
-  "summary": "Pasqal researchers have developed quantum graph features (QGFs) from neutral-atom dynamics for molecular machine learning, presenting their findings at NeurIPS 2026. These QGFs, derived from mapping molecular graphs onto atom registers and measuring correlations, have been benchmarked against classical methods and tested on hardware. While showing modest gains, the study establishes hardware-measured Rydberg correlations as valuable complementary structural inputs for graph neural networks and t",
-  "link": "https://quantumcomputingreport.com/pasqal-validates-neutral-atom-quantum-graph-features-for-molecular-machine-learning-at-neurips-2026/",
-  "published": "Fri, 04 Dec 2026 01:48:36 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796433923.9486244,
-  "id": "dc09022f967b"
- },
- {
-  "title": "ParityQC, Pasqal, and Thales Launch €4 Million ($4.3 Million USD) CoPaNA Fault-Tolerant Neutral-Atom Project Under European Defence Fund",
-  "summary": "The CoPaNA project, a €4 million initiative funded by the European Defence Fund, has been launched by ParityQC, Pasqal, and Thales Nederland. This 36-month project aims to develop an architectural blueprint for scalable, fault-tolerant quantum computers for defense simulations and cybersecurity. Pasqal will lead hardware integration, ParityQC will provide error-correcting codes and architecture, and Thales Nederland will define defense use cases.\nThe post ParityQC, Pasqal, and Thales Launch €4 M",
-  "link": "https://quantumcomputingreport.com/parityqc-pasqal-and-thales-launch-e4-million-4-3-million-usd-copana-fault-tolerant-neutral-atom-project-under-european-defence-fund/",
-  "published": "Fri, 04 Dec 2026 01:32:00 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796413041.7973285,
-  "id": "809a32d3c899"
- },
- {
-  "title": "Creotech Quantum and Merqury Cybersecurity Sign QKD Integration Agreement",
-  "summary": "Insider Brief PRESS RELEASE &#8212; Creotech Quantum S.A., a Warsaw Stock Exchange-listed company developing and commercializing quantum technologies, has signed a Memorandum of Understanding (MoU) with Merqury Cybersecurity Limited, a Malta-based technology company specialising in quantum cybersecurity, cryptographic key management, and network control and monitoring. The partnership will focus on integrating Creotech Quantum’s quantum key [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/12/03/creotech-quantum-merqury-cybersecurity-qkd-integration-agreement/",
-  "published": "Thu, 03 Dec 2026 11:13:38 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796303313.7958236,
-  "id": "10be86cc9c52"
- },
- {
-  "title": "Equal1 Appoints Kelyn Brannon as Chief Financial Officer",
-  "summary": "Insider Brief PRESS RELEASE &#8212; Equal1 has announced the appointment of Silicon Valley finance veteran Kelyn Brannon as Chief Financial Officer, bringing on board an executive who has helped take three technology companies public. Her appointment comes as Equal1 strengthens its leadership team to support the global commercialisation of RacQ, its rack-mounted quantum computer. Kelyn [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/12/03/equal1-appoints-kelyn-brannon-chief-financial-officer/",
-  "published": "Thu, 03 Dec 2026 11:02:27 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796303313.7958236,
-  "id": "c2da2e307dfe"
- },
- {
-  "title": "DevCo Raises €1.1 Billion to Support Bluefors’ Next Phase of Growth",
-  "summary": "Insider Brief PRESS RELEASE &#8212; DevCo Partners (“DevCo”) has successfully raised €1.1 billion in a new fund structured as a single-asset continuation vehicle to support the next phase of growth for Bluefors, the global leader in ultra-low temperature cooling systems for quantum computing and advanced scientific research. Through the new fund, DevCo further strengthens its [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/12/03/devco-raises-e1-1-billion-to-support-bluefors-next-phase-of-growth/",
-  "published": "Thu, 03 Dec 2026 10:51:51 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796303313.7958236,
-  "id": "697b2671264d"
- },
- {
-  "title": "Silent Waves Secures €8 Million to Expand Production Capacity",
-  "summary": "Insider Brief PRESS RELEASE &#8212; Silent Waves, a leading provider of cryogenic amplification and integrated readout solutions for quantum computing, today announces an €8 million funding round to expand its industrial manufacturing capabilities. The round was led by Pléiade Venture and the French Tech Seed fund, managed by Bpifrance on behalf of the French State [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/12/03/silent-waves-secures-e8-million-to-expand-production-capacity/",
-  "published": "Thu, 03 Dec 2026 10:08:31 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796303313.7958236,
-  "id": "13cdf8cfdd81"
- },
- {
-  "title": "Leading Tech Companies Back Faster Shift to Post-Quantum Cryptography",
-  "summary": "Insider Brief Eight technology companies backed a U.S. government call to speed the adoption of quantum-resistant security standards after federal officials warned that advances in artificial intelligence could put some cryptographic protections at risk. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said Wednesday (Dec. 2) that organizations should move as soon as possible [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/12/03/leading-tech-companies-back-faster-shift-to-post-quantum-cryptography/",
-  "published": "Thu, 03 Dec 2026 09:49:50 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796303313.7958236,
-  "id": "86b794784f99"
- },
- {
-  "title": "EQT-Managed Fund Co-Leads planqc’s Series B as it Pushes Toward Industrial Scale",
-  "summary": "Insider Brief An EQT-managed fund is co-leading a financing round for German quantum computing company planqc as it prepares to manufacture its machines at industrial scale and expand overseas. The Scaleup Europe Fund is co-leading the Series B round with Artal Group, which is advised by Invus, and Firgun Ventures, EQT said in an announcement [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/12/03/eqt-managed-fund-co-leads-planqcs-series-b-as-it-pushes-toward-industrial-scale/",
-  "published": "Thu, 03 Dec 2026 09:09:25 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796303313.7958236,
-  "id": "91da111340d5"
- },
- {
-  "title": "Alice & Bob Joins HPE-Led Quantum Scaling Alliance",
-  "summary": "Insider Brief PRESS RELEASE &#8212; Alice &#38; Bob, leader in fault-tolerant quantum computing, today announced it has joined the Quantum Scaling Alliance (QSA). Launched by HPE in 2025, the coalition brings together leaders from industry, academia, startups and national labs to make quantum computing scalable and practical. Notably, the organization aligns quantum innovation with the [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/12/03/alice-and-bob-joins-hpe-quantum-scaling-alliance/",
-  "published": "Thu, 03 Dec 2026 08:01:59 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796303313.7958236,
-  "id": "c59e9d2020fc"
- },
- {
-  "title": "CleanStart Introduces PQC Readiness Capabilities for Containerized Software",
-  "summary": "Insider Brief PRESS RELEASE &#8212; CleanStart, a provider of verified software artifacts for modern software supply chains, today announced new post-quantum cryptography (PQC) readiness capabilities for containerized software. The capabilities combine cryptographic visibility through CleanSight with PQC-enabled hardened container images, helping organizations identify quantum-vulnerable cryptographic assets and evaluate hardened alternatives for their software foundations. Advances [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/12/03/cleanstart-pqc-readiness-containerized-software/",
-  "published": "Thu, 03 Dec 2026 07:41:06 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796303313.7958236,
-  "id": "2f52f5455b7a"
- },
- {
-  "title": "CDimension Launches CHub and Venus MOCVD System for 2D Materials",
-  "summary": "Insider Brief PRESS RELEASE &#8212; CDimension, a semiconductor company advancing two-dimensional (2D) integrated circuits and related technology, today launched CHub, a dedicated business unit built to supply 2D materials and deposition tools to the broader market. Marking its debut, CHub unveiled its flagship Venus MOCVD System, a single-chamber metal-organic chemical vapor deposition system that delivers [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/12/03/cdimension-chub-venus-mocvd-system-2d-materials/",
-  "published": "Thu, 03 Dec 2026 07:32:00 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796303313.7958236,
-  "id": "475849d814ae"
- },
- {
-  "title": "Qarakal Quantum Demonstrates Unconditional 68 ns Superconducting Qubit Reset, Cutting QEC Reset Time 45×",
-  "summary": "Qarakal Quantum has achieved a significant breakthrough in quantum computing with an unconditional 68 ns superconducting qubit reset, dramatically reducing the reset time by 45x compared to traditional methods. This new protocol, which eliminates the need for mid-circuit readout or classical feedback, is crucial for accelerating quantum error correction. The technique involves a calibrated flux-modulation pulse to efficiently drain qubit excitations, ensuring consistent ground-state initializati",
-  "link": "https://quantumcomputingreport.com/qarakal-quantum-demonstrates-unconditional-68-ns-superconducting-qubit-reset-cutting-qec-reset-time-45x/",
-  "published": "Thu, 03 Dec 2026 02:17:33 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796303313.7958236,
-  "id": "200eaa85a69b"
- },
- {
-  "title": "NEC Demonstrates Japan’s First Outdoor Daytime Free-Space Quantum Key Distribution Over 340 Meters Using CV-QKD",
-  "summary": "NEC has successfully demonstrated Japan's first outdoor, fiber-free quantum key distribution (QKD) during daytime, spanning 340 meters. This continuous-variable QKD (CV-QKD) system operates in various weather conditions, including sunny, cloudy, and rainy, without needing single-photon detectors. This advancement offers a more robust and versatile solution for secure communication in critical infrastructure and lays the groundwork for satellite-to-ground quantum key distribution.\nThe post NEC De",
-  "link": "https://quantumcomputingreport.com/nec-demonstrates-japans-first-outdoor-daytime-free-space-quantum-key-distribution-over-340-meters-using-cv-qkd/",
-  "published": "Thu, 03 Dec 2026 01:53:03 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796303313.7958236,
-  "id": "4695130e7ffc"
- },
- {
-  "title": "IBM Details Three-Wave Post-Quantum Cryptography Migration Roadmap Targeting 2029 Enterprise Resilience",
-  "summary": "IBM has unveiled a three-wave roadmap for post-quantum cryptography (PQC) migration, aiming for enterprise-wide resilience against quantum computers by 2029, ahead of NSA deadlines. The plan integrates NIST-standardized PQC algorithms with hardware protection across its platforms and utilizes automated discovery and crypto-agility software. This strategy includes securing data in transit (2027), data at rest (2028), and trust and identity (2028-2029) layers, building on IBM's \"Client Zero\" deplo",
-  "link": "https://quantumcomputingreport.com/ibm-details-three-wave-post-quantum-cryptography-migration-roadmap-targeting-2029-enterprise-resilience/",
-  "published": "Thu, 03 Dec 2026 01:46:02 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796303313.7958236,
-  "id": "db120f1c3ac5"
- },
- {
-  "title": "NSA Advises Immediate Acceleration of Post-Quantum Cryptography Transition Ahead of 2027 CNSA 2.0 Procurement Mandate",
-  "summary": "The NSA has issued an urgent advisory for National Security Systems to accelerate migration to post-quantum cryptography (PQC) due to current vulnerabilities and the 2027 CNSA 2.0 procurement mandate. This involves inventorying algorithms, upgrading to TLS 1.3, establishing PQC-capable Certificate Authorities, and reissuing certificates and firmware. The NSA also provided a vendor procurement guide and quick-reference checklist, while reiterating that quantum key distribution (QKD) is not recomm",
-  "link": "https://quantumcomputingreport.com/nsa-advises-immediate-acceleration-of-post-quantum-cryptography-transition-ahead-of-2027-cnsa-2-0-procurement-mandate/",
-  "published": "Thu, 03 Dec 2026 01:45:38 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796303313.7958236,
-  "id": "57d62aeaf7c0"
- },
- {
-  "title": "C12 and Isentroniq Launch €3.7 Million ($4.01 Million USD) SPINSCALE Project to Cut Cryogenic Wiring Heat Load 100×",
-  "summary": "C12 Quantum Electronics and Isentroniq have launched the €3.7 million SPINSCALE project, backed by Région Île-de-France, to tackle the cryogenic wiring and thermal limitations hindering quantum processor scaling. The three-year R&#038;D initiative aims to reduce heat load by 100x and develop high-density superconducting flex ribbons for quantum computing. This collaboration seeks to replace conventional cabling with an integrated solution, enabling the development of larger-scale quantum process",
-  "link": "https://quantumcomputingreport.com/c12-and-isentroniq-launch-e3-7-million-4-01-million-usd-spinscale-project-to-cut-cryogenic-wiring-heat-load-100x/",
-  "published": "Thu, 03 Dec 2026 01:05:14 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796303313.7958236,
-  "id": "0c9ddfe40fae"
- },
- {
-  "title": "Sparrow Quantum Demonstrates Deterministic Spin–Photon Entanglement Above 90% Fidelity Across All Key Device Metrics",
-  "summary": "Sparrow Quantum, in collaboration with the Niels Bohr Institute and Ruhr-Universität Bochum, has achieved over 90% fidelity in deterministic spin–photon entanglement using a single planar nanophotonic device. This breakthrough, detailed in a preprint on arXiv, demonstrates a significant advance in quantum computing, with the potential to replace hundreds of probabilistic photon sources with a single deterministic one. Sparrow Quantum plans to release its first universal photonic processor in 202",
-  "link": "https://quantumcomputingreport.com/sparrow-quantum-demonstrates-deterministic-spin-photon-entanglement-above-90-fidelity-across-all-key-device-metrics/",
-  "published": "Thu, 03 Dec 2026 00:30:42 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796303313.7958236,
-  "id": "dbfe7f07561c"
- },
- {
-  "title": "Sparrow Quantum and Welinq Partner to Integrate Photonic Processors into Multi-Platform Quantum Clusters",
-  "summary": "Sparrow Quantum and Welinq have partnered to integrate Sparrow Quantum's photonic quantum processors with Welinq's optical quantum networking. This collaboration aims to deploy modular, multi-platform quantum processing unit clusters in HPC and data centers. The partnership will focus on developing hardware and software interfaces to enable scalable quantum capacity through modular processors.\nThe post Sparrow Quantum and Welinq Partner to Integrate Photonic Processors into Multi-Platform Quantu",
-  "link": "https://quantumcomputingreport.com/sparrow-quantum-and-welinq-partner-to-integrate-photonic-processors-into-multi-platform-quantum-clusters/",
-  "published": "Thu, 03 Dec 2026 00:16:44 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796303313.7958236,
-  "id": "876ef3f3cf22"
- },
- {
-  "title": "Welinq Benchmarks Fault-Tolerant Distributed Lattice Surgery and 10× Faster GPU Error Sampling with NVIDIA CUDA-Q",
-  "summary": "Welinq, in collaboration with researchers, has published benchmarks showing that inter-processor interconnect noise has minimal impact on fault-tolerant logical operations in modular quantum computers. They also achieved a 10x speedup in detector error model (DEM) sampling using NVIDIA CUDA-Q. The research utilizes Entropica Labs' Loom library and a Star-Search heuristic for efficient patch allocation and scheduling.\nThe post Welinq Benchmarks Fault-Tolerant Distributed Lattice Surgery and 10× F",
-  "link": "https://quantumcomputingreport.com/welinq-benchmarks-fault-tolerant-distributed-lattice-surgery-and-10x-faster-gpu-error-sampling-with-nvidia-cuda-q/",
-  "published": "Thu, 03 Dec 2026 00:05:18 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796303313.7958236,
-  "id": "276bd88c4d16"
- },
- {
-  "title": "Qubit Pharmaceuticals to Close After Six Years in Quantum Drug Discovery",
-  "summary": "Insider Brief Qubit Pharmaceuticals, a Paris-based startup that used supercomputers and explored quantum computing to discover drugs, is shutting down, according to reports. The company announced the closure in a LinkedIn post after six years of work on quantum simulation and artificial intelligence for drug discovery. &#8220;After 6 years trying to push the boundaries of [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/12/02/qubit-pharmaceuticals-to-close-after-six-years-in-quantum-drug-discovery/",
-  "published": "Wed, 02 Dec 2026 22:04:44 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796303313.7958236,
-  "id": "1e646dd832ad"
- },
- {
-  "title": "Quantinuum Demonstrates Real-Time GPU-Decoded Universal Fault-Tolerant Computation on 98-Qubit Helios Processor",
-  "summary": "Quantinuum has achieved a significant breakthrough in quantum computing by demonstrating universal fault-tolerant logical quantum computation on its 98-qubit Helios processor. This involved real-time GPU decoding using NVIDIA technology, enabling the encoding of eight logical qubits within a qLDPC code. The successful execution of several benchmarks, including significant improvements in error correction and logical operation fidelity, marks a crucial step towards scalable fault-tolerant quantum",
-  "link": "https://quantumcomputingreport.com/quantinuum-demonstrates-real-time-gpu-decoded-universal-fault-tolerant-computation-on-98-qubit-helios-processor/",
-  "published": "Wed, 02 Dec 2026 17:27:51 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796303313.7958236,
-  "id": "2a1bbe47643b"
- },
- {
-  "title": "Haiqu Launches Orqid Toolkit and Open QECX Exchange Standard for Early Fault-Tolerant Quantum Applications Research",
-  "summary": "Haiqu has launched Orqid, a modular software toolkit, and QECX, an open-source exchange standard, to streamline quantum error correction (QEC) workflows for early fault-tolerant quantum computing (EFTQC). Orqid unifies QEC code design, compilation, noise modeling, and decoding, while QECX provides a machine-readable specification for QEC components. This release aims to simplify the development and testing of fault-tolerant quantum applications.\nThe post Haiqu Launches Orqid Toolkit and Open QEC",
-  "link": "https://quantumcomputingreport.com/haiqu-launches-orqid-toolkit-and-open-qecx-exchange-standard-for-early-fault-tolerant-quantum-applications-research/",
-  "published": "Wed, 02 Dec 2026 16:42:04 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796303313.7958236,
-  "id": "10f26839db1d"
- },
- {
-  "title": "Allianz CXTT, Multiverse Computing, and IQM Benchmark Unsupervised Quantum Kernels on Real Malware Traffic",
-  "summary": "A research collaboration between Allianz CXTT, Multiverse Computing, and IQM Quantum Computers established a benchmark for unsupervised quantum machine learning in detecting malware. They introduced a label-free Pareto optimization framework to evaluate quantum kernels, finding fidelity kernels showed better anomaly detection in simulation, while projected kernels achieved greater geometric separation from classical methods. While not yet demonstrating quantum advantage, the study provides a bas",
-  "link": "https://quantumcomputingreport.com/allianz-cxtt-multiverse-computing-and-iqm-benchmark-unsupervised-quantum-kernels-on-real-malware-traffic/",
-  "published": "Wed, 02 Dec 2026 06:50:08 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796200299.4097865,
-  "id": "473834542637"
- },
- {
-  "title": "Standard Chartered Expands Quantum Computing Research Programme with Oxford Quantum Circuits, Quantinuum, Rigetti, and Qubitra",
-  "summary": "Standard Chartered is expanding its quantum computing research program, collaborating with Oxford Quantum Circuits, Quantinuum, Rigetti, and Qubitra. The program focuses on evaluating quantum hardware, simulation tools, and hybrid workflows for financial services. Their initial research showed significant efficiency gains in areas like language modeling, market forecasting, and derivatives pricing.\nThe post Standard Chartered Expands Quantum Computing Research Programme with Oxford Quantum Circu",
-  "link": "https://quantumcomputingreport.com/standard-chartered-expands-quantum-computing-research-programme-with-oxford-quantum-circuits-quantinuum-rigetti-and-qubitra/",
-  "published": "Wed, 02 Dec 2026 06:31:34 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796200299.4097865,
-  "id": "556d1572b7d0"
- },
- {
-  "title": "EuroHPC JU Selects 16 European Quantum Startups for €4 Million ($4.34 Million USD) Quantum Computing Grand Challenge",
-  "summary": "The EuroHPC JU has selected 16 European quantum computing startups for Phase 1 of its Quantum Computing Grand Challenge, providing €4 million in funding to validate prototypes and prepare for integration into European supercomputing infrastructures. This initiative, part of the Horizon Europe program, aims to advance quantum computing with companies from eight European nations participating. Top performers will be eligible for further funding from the European Investment Bank.\nThe post EuroHPC J",
-  "link": "https://quantumcomputingreport.com/eurohpc-ju-selects-16-european-quantum-startups-for-e4-million-4-34-million-usd-quantum-computing-grand-challenge/",
-  "published": "Wed, 02 Dec 2026 06:12:12 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796200299.4097865,
-  "id": "0cd00fd92f1c"
- },
- {
-  "title": "Quantum Machines Releases End-to-End Latency Telemetry for OPX1000 and NVIDIA CUDA-Q QEC Decoding Over NVQLink",
-  "summary": "Quantum Machines has demonstrated impressive end-to-end latency telemetry for its OPX1000 controller and NVIDIA CUDA-Q QEC decoding over NVQLink. A single compiled program can execute 10,000-shot surface-code memory workloads with mid-circuit error decoding on an NVIDIA GH200 Grace Hopper Superchip in 0.75 to 3.7 seconds. This setup achieves a constant communication offset, with overall loop timing primarily determined by the classical decoder backend, enabling a predictable latency budget for f",
-  "link": "https://quantumcomputingreport.com/quantum-machines-releases-end-to-end-latency-telemetry-for-opx1000-and-nvidia-cuda-q-qec-decoding-over-nvqlink/",
-  "published": "Wed, 02 Dec 2026 05:30:36 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796200299.4097865,
-  "id": "db50e26e587d"
- },
- {
-  "title": "Q-CTRL Launches Fire Opal FTQC Software Suite and Releases Open-Source Clifford+T Synthesizer for Qiskit and NVIDIA CUDA-Q",
-  "summary": "Q-CTRL has launched Fire Opal FTQC, a software suite designed to optimize fault-tolerant quantum computing. Its initial release includes an open-source Clifford+T Synthesizer module, which significantly reduces T-gate counts and speeds up compilation compared to existing methods. This innovation aims to minimize physical qubit requirements and execution times for fault-tolerant quantum systems.\nThe post Q-CTRL Launches Fire Opal FTQC Software Suite and Releases Open-Source Clifford+T Synthesizer",
-  "link": "https://quantumcomputingreport.com/q-ctrl-launches-fire-opal-ftqc-software-suite-and-releases-open-source-cliffordt-synthesizer-for-qiskit-and-nvidia-cuda-q/",
-  "published": "Wed, 02 Dec 2026 04:59:28 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796200299.4097865,
-  "id": "dec8a4fe0886"
- },
- {
-  "title": "Q-CTRL Details Bottom-Up Fault-Tolerant Software Stack and Heterogeneous Q-NEXUS Architecture",
-  "summary": "Q-CTRL has unveiled its bottom-up fault-tolerant quantum computing (FTQC) software and microarchitecture stack, including the Q-NEXUS heterogeneous modular architecture and the Q-CHESS cross-subsystem compiler. This new approach significantly reduces the resources needed for complex computations like RSA-2048 factorization, achieving a 4x T-gate reduction and lowering physical qubit requirements. Additionally, Q-CTRL demonstrated improved magic-state cultivation with lower error rates and higher",
-  "link": "https://quantumcomputingreport.com/q-ctrl-details-bottom-up-fault-tolerant-software-stack-and-heterogeneous-q-nexus-architecture/",
-  "published": "Wed, 02 Dec 2026 04:28:16 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796200299.4097865,
-  "id": "6a6ce4ef5efe"
- },
- {
-  "title": "Real-Time 1-Bit FPGA Feedback Cuts Bistable Superconducting Qubit Gate Errors by More Than Half",
-  "summary": "A new \"1-bit feedback\" protocol, developed by an international research team, has significantly reduced gate errors in superconducting qubits. This adaptive method mitigates frequency switching caused by defects, lowering average single-qubit gate infidelity by 54% and peak error spikes by 77%. The protocol offers a low-overhead calibration tool for stabilizing qubits without hardware redesigns.\nThe post Real-Time 1-Bit FPGA Feedback Cuts Bistable Superconducting Qubit Gate Errors by More Than H",
-  "link": "https://quantumcomputingreport.com/real-time-1-bit-fpga-feedback-cuts-bistable-superconducting-qubit-gate-errors-by-more-than-half/",
-  "published": "Wed, 02 Dec 2026 03:59:57 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796200299.4097865,
-  "id": "fd4ae936b850"
- },
- {
-  "title": "MIT and Quantum Machines Demonstrate Real-Time Reinforcement Learning Atom Cooling in 7.3 Microseconds on OPX+",
-  "summary": "Researchers at MIT and Quantum Machines have successfully demonstrated real-time reinforcement learning atom cooling in 7.3 microseconds using an FPGA-based quantum controller. This breakthrough involved training a neural network via sim-to-real transfer learning to cool a single cesium atom, achieving a significant reduction in longitudinal energy. This new method offers a robust solution for quantum control, overcoming limitations of traditional model-based approaches and has broad application",
-  "link": "https://quantumcomputingreport.com/mit-and-quantum-machines-demonstrate-real-time-reinforcement-learning-atom-cooling-in-7-3-microseconds-on-opx/",
-  "published": "Wed, 02 Dec 2026 03:59:14 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796200299.4097865,
-  "id": "4571834de765"
- },
- {
-  "title": "IBM Details Six-Subsystem Hardware Progress Toward 2029 Fault-Tolerant Quantum Starling System",
-  "summary": "IBM Quantum is making significant progress on its Starling fault-tolerant quantum computer, targeting a 2029 release. Key advancements include improved qubit connectivity, higher chip fabrication yield, and the development of custom 2nm decoder ASICs and cryogenic control electronics. These innovations are expected to lead to a quantum computer capable of 100 million operations across 200 logical qubits.\nThe post IBM Details Six-Subsystem Hardware Progress Toward 2029 Fault-Tolerant Quantum Star",
-  "link": "https://quantumcomputingreport.com/ibm-details-six-subsystem-hardware-progress-toward-2029-fault-tolerant-quantum-starling-system/",
-  "published": "Wed, 02 Dec 2026 02:51:12 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796200299.4097865,
-  "id": "3e6b869aebba"
- },
- {
-  "title": "Classiq and Diraq Collaborate to Align Fault-Tolerant Compilation with Silicon Spin-Qubit Hardware",
-  "summary": "Classiq and Diraq are partnering to integrate Classiq's quantum software with Diraq's silicon spin-qubit hardware. This collaboration aims to create a seamless workflow for translating quantum applications into executable plans optimized for silicon quantum dot arrays. The partnership will leverage Classiq's Fault Tolerance Engine and Diraq's reconfigurable architecture to advance towards fault-tolerant quantum systems.\nThe post Classiq and Diraq Collaborate to Align Fault-Tolerant Compilation w",
-  "link": "https://quantumcomputingreport.com/classiq-and-diraq-collaborate-to-align-fault-tolerant-compilation-with-silicon-spin-qubit-hardware/",
-  "published": "Wed, 02 Dec 2026 01:46:55 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796200299.4097865,
-  "id": "a291a1c401f6"
- },
- {
-  "title": "Quantized Technologies Raises $5.5 Million for Quantum Networking",
-  "summary": "Insider Brief PRESS RELEASE &#8212; Quantized Technologies Inc. (QTi), a company building networking infrastructure for quantum technologies, announced the closing of a US$5.5 million Seed financing led by the Business Development Bank of Canada&#8217;s (BDC) Seed Venture Fund. The round also includes participation from BOSS Group, SaaS Ventures, Accelerate Fund IV (managed by Yaletown Partners), [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/12/01/quantized-technologies-raises-5-5-million-seed-funding/",
-  "published": "Tue, 01 Dec 2026 17:09:00 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796200299.4097865,
-  "id": "d8016f08beb8"
- },
- {
-  "title": "Pasqal Uses Neutral-Atom Quantum Processor to Improve Molecular AI Models",
-  "summary": "Insider Brief PRESS RELEASE &#8212; Pasqal (Nasdaq: PSQL), a global leader in neutral-atom quantum computing, today announced that measurements taken on its quantum processor can give AI models a better understanding of a molecule&#8217;s topology. Run end to end on a Pasqal quantum processor for all 188 molecules of a standard chemistry benchmark, the approach [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/12/01/pasqal-quantum-enhanced-features-machine-learning-molecules/",
-  "published": "Tue, 01 Dec 2026 14:37:22 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796200299.4097865,
-  "id": "b0c806ec6266"
- },
- {
-  "title": "Guest Post: Could Anthropic’s Lattice Research Be the Start of QKD’s ChatGPT Moment?",
-  "summary": "Guest Post by Ofir Joseph, Quantum Communication Researcher, University of Haifa, and Head of the Cybersecurity Program, Academic College of  Tel Aviv–Yaffo Prof. Irit Hadar, Dean, Faculty of Computer and Information Science &#38; Director, Center for Cyber, Law and Policy, University of Haifa Sean Galantzan, Researcher, Tel Aviv University  Miriam Shtilman, Tal Ventures Anthropic&#8217;s AI-assisted lattice [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment/",
-  "published": "Tue, 01 Dec 2026 14:28:19 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796200299.4097865,
-  "id": "d53baaa1f20f"
- },
- {
-  "title": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing",
-  "summary": "Insider Brief PRESS RELEASE &#8212; The Quantum Computing Grand Challenge is designed to accelerate the transition of breakthrough quantum technologies from the laboratory to the marketplace, supporting the development of the next generation of industrial-scale quantum computing platforms. Through this initiative, selected startups will receive targeted financial support at a pivotal stage of their growth, [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
-  "published": "Tue, 01 Dec 2026 13:10:13 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796200299.4097865,
-  "id": "d2b9161a7ce5"
- },
- {
-  "title": "Classiq and Diraq Partner on Fault-Tolerant Silicon Quantum Computing",
-  "summary": "Insider Brief PRESS RELEASE &#8212; Classiq, a leading quantum computing software company, and Diraq, a leader in silicon-based quantum computing hardware, today announced a collaboration to connect Classiq’s full-stack quantum software development and fault-tolerance capabilities with Diraq’s silicon spin-qubit architecture. The collaboration is designed to create a hardware-aligned software path from high-level quantum application development [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/12/01/classiq-diraq-fault-tolerant-silicon-quantum-computing/",
-  "published": "Tue, 01 Dec 2026 13:03:41 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796200299.4097865,
-  "id": "60b851e98b2c"
- },
- {
-  "title": "Method Cuts Quantum Error Rate More Than 100-Fold in Simulations",
-  "summary": "Insider Brief Researchers at MIT and Northeastern University cut the rate of errors that escaped correction by more than 100-fold in quantum computing simulations. As reported in MIT News, the team adapted a technique developed for wireless communications to work with a family of quantum error-correction codes known as quantum Tanner codes. The new method, [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/12/01/method-cuts-quantum-error-rate-more-than-100-fold-in-simulations/",
-  "published": "Tue, 01 Dec 2026 13:03:30 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796200299.4097865,
-  "id": "809023f2dded"
- },
- {
-  "title": "Atom Computing Deploys NVIDIA-Powered AI Agent for Quantum Hardware Development",
-  "summary": "Insider brief PRESS RELEASE &#8212; Atom Computing, a pioneer in scalable neutral-atom quantum computing, today announced the internal deployment of an advanced artificial intelligence (AI) agent designed to enhance innovation across its quantum computing programs and further accelerate its mission of delivering utility-scale quantum computers. Built by integrating the NVIDIA Ising open model family and [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/12/01/atom-computing-deploys-nvidia-ai-agent-quantum-hardware-development/",
-  "published": "Tue, 01 Dec 2026 11:28:54 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796200299.4097865,
-  "id": "4b648b320aca"
- },
- {
-  "title": "Infleqtion to Install Neutral-Atom Quantum Computer at NVIDIA Research Center",
-  "summary": "Insider Brief PRESS RELEASE &#8212; Infleqtion (NYSE: INFQ), a global leader in quantum computing powered by neutral atom technology, today announced it will install the first neutral atom quantum computer at the NVIDIA Accelerated Quantum Research Center (NVAQC). The companies will pair Infleqtion&#8217;s Sqale system with NVIDIA GPUs to advance quantum error correction (QEC) and [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/12/01/infleqtion-install-neutral-atom-quantum-computer-nvidia-research-center/",
-  "published": "Tue, 01 Dec 2026 11:19:45 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796200299.4097865,
-  "id": "21800b75f3a4"
- },
- {
-  "title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
-  "summary": "Insider Brief PRESS RELEASE &#8212; NVIDIA today announced its platforms and software are expanding U.S. productivity and research, driving advances in energy management, robotics, wireless sensing, fusion research, healthcare and quantum computing. American industries need computing infrastructure that translates investment into productivity across industries. NVIDIA and its partners are connecting the latest computing infrastructure to [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
-  "published": "Tue, 01 Dec 2026 11:13:08 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796200299.4097865,
-  "id": "fa3b986877a6"
- },
- {
-  "title": "Xanadu Signs Full-Building Lease for Toronto Headquarters",
-  "summary": "Insider Brief PRESS RELEASE &#8212; Hines, a global real assets investment manager, and Hazelview Investments, a global real estate investment firm, today announced that Xanadu Quantum Technologies, the TSX and Nasdaq-listed Canadian quantum computing company, has signed a full-building lease for approximately 94,000 square feet at T3 Junction, a two-building mass timber office campus in [&#8230;]",
-  "link": "https://thequantuminsider.com/2026/12/01/xanadu-full-building-lease-toronto-headquarters/",
-  "published": "Tue, 01 Dec 2026 10:37:13 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796200299.4097865,
-  "id": "ad0bed3d23e7"
- },
- {
-  "title": "Riverlane Introduces Directional qLDPC Codes That Cut Superconducting Qubit Overhead by Up to 70% on Standard Square Grids",
-  "summary": "Riverlane has developed directional qLDPC codes that significantly reduce the physical qubit overhead for quantum error correction on standard superconducting processors. These codes leverage the iSWAP gate to achieve non-local syndrome extraction with only nearest-neighbor interactions, leading to a reduction of up to 70% in required physical qubits compared to the rotated toric code. This breakthrough enables more efficient and scalable quantum computing on existing hardware.\nThe post Riverlan",
-  "link": "https://quantumcomputingreport.com/riverlane-introduces-directional-qldpc-codes-that-cut-superconducting-qubit-overhead-by-up-to-70-on-standard-square-grids/",
-  "published": "Mon, 30 Nov 2026 23:05:50 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796082963.7703393,
-  "id": "3169f4184cfa"
- },
- {
-  "title": "Riverlane Raises $140 Million Series D at Over $1.2 Billion Valuation to Scale Real-Time Quantum Error Correction",
-  "summary": "Riverlane, a quantum error correction developer, has secured $140 million in Series D funding, elevating its valuation to over $1.2 billion. This capital infusion, led by Planet First Partners and joined by NVIDIA, AMD Ventures, and others, will fuel the global expansion and commercialization of Riverlane's Deltaflow and Deltakit technologies, which enhance quantum operations by significantly reducing errors.\nThe post Riverlane Raises $140 Million Series D at Over $1.2 Billion Valuation to Scale",
-  "link": "https://quantumcomputingreport.com/riverlane-raises-140-million-series-d-at-over-1-2-billion-valuation-to-scale-real-time-quantum-error-correction/",
-  "published": "Mon, 30 Nov 2026 22:57:14 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796082963.7703393,
-  "id": "8a7dfde3d8ae"
  }
 ]

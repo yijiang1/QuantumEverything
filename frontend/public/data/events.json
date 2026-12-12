@@ -1,19 +1,5 @@
 [
  {
-  "id": "quantum-innovation-2026",
-  "name": "Quantum Innovation 2026 (QI2026)",
-  "start": "2026-12-08",
-  "end": "2026-12-11",
-  "city": "Nagoya",
-  "country": "Japan",
-  "format": "in_person",
-  "kind": "government",
-  "url": "https://quantum-innovation.riken.jp/",
-  "source_url": "https://quantum-innovation.riken.jp/",
-  "confirmed": true,
-  "note": "WINC AICHI; includes Moonshot Goal 6 symposium on 11 Dec"
- },
- {
   "id": "sqst-2027",
   "name": "Symposium on Quantum Science and Technology (SQST 2027, at COMSNETS)",
   "start": "2027-01-09",
