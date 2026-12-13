@@ -80,7 +80,7 @@ export default function Overview() {
         <div className="min-w-0">
           <p className="font-mono text-xs sm:text-sm text-brand-700 tracking-wide" aria-hidden="true">|ψ⟩ = α|0⟩ + β|1⟩</p>
           <h1 className="mt-2 text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-gray-900">
-            Quantum <span className="text-quantum">Everything</span>
+            Everything <span className="text-quantum">Quantum</span>
           </h1>
           <p className="text-gray-600 mt-3 max-w-2xl sm:text-lg">
             One place to follow quantum computing: new research, the companies building it, and the news around them.

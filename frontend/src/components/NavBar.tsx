@@ -285,9 +285,9 @@ export default function NavBar() {
   return (
     <header ref={bar} className="sticky top-0 z-20 bg-surface/75 backdrop-blur">
       <div className="max-w-[88rem] mx-auto px-4 sm:px-6 h-14 flex items-center gap-2 lg:gap-4">
-        <Link to="/" className="flex items-center gap-2 shrink-0 min-h-11 pr-2" aria-label="Quantum Everything home">
+        <Link to="/" className="flex items-center gap-2 shrink-0 min-h-11 pr-2" aria-label="Everything Quantum home">
           <QuantumMark className="w-7 h-7" />
-          <span className="font-semibold tracking-tight text-gray-900">Quantum <span className="text-quantum">Everything</span></span>
+          <span className="font-semibold tracking-tight text-gray-900">Everything <span className="text-quantum">Quantum</span></span>
         </Link>
 
         <nav className="hidden lg:flex items-center gap-1" aria-label="Main">
