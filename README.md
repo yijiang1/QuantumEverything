@@ -1,6 +1,8 @@
-# Quantum Everything
+# Everything Quantum
 
 A website for following quantum computing in one place: new research papers, the companies building quantum technology, their share prices, government policy, the facilities where the work happens, industry news, and research reports on where quantum computing could help.
+
+The repository and the web address keep the earlier name, QuantumEverything, so existing links still work.
 
 It is a static site hosted on GitHub Pages. A scheduled GitHub Actions workflow refreshes the data every day.
 

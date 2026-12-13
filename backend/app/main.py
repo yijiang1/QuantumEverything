@@ -23,7 +23,7 @@ async def lifespan(app: FastAPI):
     yield
 
 
-app = FastAPI(title="Quantum Everything", lifespan=lifespan)
+app = FastAPI(title="Everything Quantum", lifespan=lifespan)
 
 app.add_middleware(
     CORSMiddleware,
