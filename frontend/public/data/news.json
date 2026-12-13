@@ -1,5 +1,105 @@
 [
  {
+  "title": "Classiq and ParityQC Cut Quantum Fourier Transform Circuit Depth by 62% in Connectivity-Aware Compilation Benchmark",
+  "summary": "Classiq and ParityQC integrated ParityQC’s Twine architecture into Classiq’s quantum synthesis engine, reducing 8-qubit QFT circuit depth by 62% and two-qubit gates by 17% on a nearest-neighbor grid. Developed under a Germany-Israel EUREKA research project, this connectivity-aware compilation method avoids heavy SWAP overheads on restricted hardware topologies. The partnership will next extend this synthesis approach to diagonal operators for quantum optimization and simulation. The post Classiq",
+  "link": "https://quantumcomputingreport.com/classiq-and-parityqc-cut-quantum-fourier-transform-circuit-depth-by-62-in-connectivity-aware-compilation-benchmark/",
+  "published": "Sun, 13 Dec 2026 02:13:32 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797129336.9980817,
+  "id": "1b96a16fe683"
+ },
+ {
+  "title": "Classiq Generalizes Integration Amplitude Loading as a Reusable Primitive for Quantum Monte Carlo in Finance",
+  "summary": "Classiq has introduced a generalized Integration Amplitude Loading (IAL) primitive that cuts payoff T-depth by roughly 50× for quantum Monte Carlo workloads. Presented at ICAIF 2026, the technique optimizes Quantum Amplitude Estimation for finance, improving the efficiency of pricing complex derivatives and evaluating tail-risk metrics like Value-at-Risk. The post Classiq Generalizes Integration Amplitude Loading as a Reusable Primitive for Quantum Monte Carlo in Finance appeared first on Quantu",
+  "link": "https://quantumcomputingreport.com/classiq-generalizes-integration-amplitude-loading-as-a-reusable-primitive-for-quantum-monte-carlo-in-finance/",
+  "published": "Sun, 13 Dec 2026 01:57:24 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797129336.9980817,
+  "id": "4d9a047e079b"
+ },
+ {
+  "title": "JPMorganChase and Infleqtion Test 30 Logical Qubits on a Mortgage Pooling Problem",
+  "summary": "JPMorganChase and Infleqtion successfully tested a 30-logical-qubit IQP circuit on a neutral-atom processor to solve a residential mortgage pooling problem. Using a train-classical, deploy-quantum workflow with error mitigation, the experiment achieved strong optimization performance and demonstrated practical yield-versus-fidelity tradeoffs for near-term quantum computing. The post JPMorganChase and Infleqtion Test 30 Logical Qubits on a Mortgage Pooling Problem appeared first on Quantum Comput",
+  "link": "https://quantumcomputingreport.com/jpmorganchase-and-infleqtion-test-30-logical-qubits-on-a-mortgage-pooling-problem/",
+  "published": "Sun, 13 Dec 2026 01:36:46 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797129336.9980817,
+  "id": "00a322274f2d"
+ },
+ {
+  "title": "Qblox Reports 6.1 Microsecond GPU Round-Trip Latency With NVIDIA NVQLink and DGX Spark",
+  "summary": "Qblox reported a 6.1-microsecond median round-trip latency between its Qblox Cluster quantum control system and an NVIDIA DGX Spark supercomputer using NVIDIA NVQLink. The benchmark evaluates four CUDA-Q Realtime execution modes, establishing critical timing budgets for real-time quantum error correction and active qubit calibration. The post Qblox Reports 6.1 Microsecond GPU Round-Trip Latency With NVIDIA NVQLink and DGX Spark appeared first on Quantum Computing Report .",
+  "link": "https://quantumcomputingreport.com/qblox-reports-6-1-microsecond-gpu-round-trip-latency-with-nvidia-nvqlink-and-dgx-spark/",
+  "published": "Sun, 13 Dec 2026 00:48:21 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797129336.9980817,
+  "id": "1040b18ed329"
+ },
+ {
+  "title": "Qblox and AMD Demonstrate Direct-to-Memory Quantum Feedback Loop With Vendor-Neutral Runtime",
+  "summary": "Qblox and AMD have demonstrated a direct-to-memory quantum feedback architecture that bypasses host software to connect control electronics directly to AMD CPUs, GPUs, and adaptive SoCs. The system achieves microsecond-level round-trip latencies, enabling reliable real-time error correction and conditional control within the qubit coherence window. The post Qblox and AMD Demonstrate Direct-to-Memory Quantum Feedback Loop With Vendor-Neutral Runtime appeared first on Quantum Computing Report .",
+  "link": "https://quantumcomputingreport.com/qblox-and-amd-demonstrate-direct-to-memory-quantum-feedback-loop-with-vendor-neutral-runtime/",
+  "published": "Sun, 13 Dec 2026 00:39:53 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797129336.9980817,
+  "id": "1be867736768"
+ },
+ {
+  "title": "NWO and Holland High Tech Commit Over €15.5 Million ($16.7 Million USD) Across Seven Quantum and Semiconductor Projects",
+  "summary": "The Dutch Research Council and Holland High Tech are investing over €15.5 million in eight consortia to advance quantum technology and semiconductor integration. The funding supports projects led by institutions like TU Delft and the University of Amsterdam, focusing on scalable quantum processors, error correction, and photonic devices. These initiatives pair academic research with private industry co-funding to strengthen the Netherlands' commercial and technological quantum supply chains. The",
+  "link": "https://quantumcomputingreport.com/nwo-and-holland-high-tech-commit-over-e15-5-million-16-7-million-usd-across-seven-quantum-and-semiconductor-projects/",
+  "published": "Sun, 13 Dec 2026 00:27:45 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797129336.9980817,
+  "id": "9ecc7dd8eb60"
+ },
+ {
+  "title": "Munich Quantum Researchers Realize Cavity-Coupled Rydberg Atom Array for Modular Quantum Processors",
+  "summary": "Researchers in Munich have successfully coupled an optical tweezer array of rubidium-87 atoms with an optical cavity and interacting Rydberg states in a single apparatus. By using a shielded titanium mount to suppress stray electric fields, the platform achieves high-fidelity operations, combining local Rydberg gates with cavity-mediated photonic links to advance modular neutral-atom quantum processors. The post Munich Quantum Researchers Realize Cavity-Coupled Rydberg Atom Array for Modular Qua",
+  "link": "https://quantumcomputingreport.com/munich-quantum-researchers-realize-cavity-coupled-rydberg-atom-array-for-modular-quantum-processors/",
+  "published": "Sat, 12 Dec 2026 22:51:05 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797129336.9980817,
+  "id": "5ae71b24684d"
+ },
+ {
+  "title": "University of Southern Denmark Wins DKK 15 Million ($2.16 Million USD) ERC Consolidator Grant for Quantum Information-Based Metalloenzyme Modeling",
+  "summary": "The University of Southern Denmark has received a DKK 15 million ERC Consolidator Grant for its Qinfo-WaVe project. The five-year research program will use quantum information theory to improve electronic structure calculations for metalloenzymes, aiming to advance reaction modeling for pharmaceuticals and biofuels. The post University of Southern Denmark Wins DKK 15 Million ($2.16 Million USD) ERC Consolidator Grant for Quantum Information-Based Metalloenzyme Modeling appeared first on Quantum ",
+  "link": "https://quantumcomputingreport.com/university-of-southern-denmark-wins-dkk-15-million-2-16-million-usd-erc-consolidator-grant-for-quantum-information-based-metalloenzyme-modeling/",
+  "published": "Sat, 12 Dec 2026 22:26:05 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797129336.9980817,
+  "id": "326ff303a2e6"
+ },
+ {
+  "title": "Institute of Physics of the Czech Academy of Sciences Wins ERC Consolidator Grant for Altermagnetic Superconducting Devices",
+  "summary": "The Institute of Physics of the Czech Academy of Sciences (FZU) has won a €2 million ERC Consolidator Grant for the MERGE project. The five-year initiative will develop hybrid devices combining altermagnetism and superconductivity for low-dissipation electronics and quantum computing. By utilizing altermagnets like manganese telluride, researchers aim to enable nonreciprocal supercurrent routing without destructive external magnetic fields. The post Institute of Physics of the Czech Academy of S",
+  "link": "https://quantumcomputingreport.com/institute-of-physics-of-the-czech-academy-of-sciences-wins-erc-consolidator-grant-for-altermagnetic-superconducting-devices/",
+  "published": "Sat, 12 Dec 2026 21:39:49 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797129336.9980817,
+  "id": "f8f5c5cef244"
+ },
+ {
+  "title": "Podcast with Sella Brosh, CEO and Co-founder of NVision Quantum Technologies",
+  "summary": "Sella Brosh, CEO and co-founder of NVision explains why the company did not set out to build a better qubit. Instead, it used synthetic chemistry to design one molecule that holds a nuclear-spin qubit, emits single photons on demand, and deposits as a sub-100-nanometer film on photonic chips.. The post Podcast with Sella Brosh, CEO and Co-founder of NVision Quantum Technologies appeared first on Quantum Computing Report .",
+  "link": "https://quantumcomputingreport.com/podcast-with-sella-brosh-ceo-and-co-founder-of-nvision-quantum-technologies/",
+  "published": "Sat, 12 Dec 2026 21:26:28 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797129336.9980817,
+  "id": "00ea750cb8a3"
+ },
+ {
   "title": "Princeton Researchers Replace Aluminum Oxide With Silicon Dioxide in Superconducting Josephson Junctions, Reaching 3.4 ms Lifetimes",
   "summary": "Researchers at Princeton have developed superconducting transmon qubits using silicon dioxide instead of aluminum oxide for Josephson junction barriers. This innovation yields 30 times lower surface dielectric loss and significantly reduced two-level system defects, achieving peak qubit lifetimes (T1) of up to 3.42 milliseconds. The fabrication method is fully compatible with existing superconducting processor manufacturing lines. The post Princeton Researchers Replace Aluminum Oxide With Silico",
   "link": "https://quantumcomputingreport.com/princeton-researchers-replace-aluminum-oxide-with-silicon-dioxide-in-superconducting-josephson-junctions-reaching-3-4-ms-lifetimes/",
@@ -46,7 +146,7 @@
   "published": "Fri, 11 Dec 2026 19:30:52 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797047935.6702752,
+  "fetched_at": 1797129336.9980817,
   "id": "7dfc2548662e"
  },
  {
@@ -56,7 +156,7 @@
   "published": "Fri, 11 Dec 2026 15:04:32 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797047935.6702752,
+  "fetched_at": 1797129336.9980817,
   "id": "8e2380d9cea0"
  },
  {
@@ -66,7 +166,7 @@
   "published": "Fri, 11 Dec 2026 12:59:35 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797047935.6702752,
+  "fetched_at": 1797129336.9980817,
   "id": "beb398bf6136"
  },
  {
@@ -76,7 +176,7 @@
   "published": "Fri, 11 Dec 2026 12:51:03 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797047935.6702752,
+  "fetched_at": 1797129336.9980817,
   "id": "4c06681953d2"
  },
  {
@@ -86,7 +186,7 @@
   "published": "Fri, 11 Dec 2026 12:05:16 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797047935.6702752,
+  "fetched_at": 1797129336.9980817,
   "id": "fd5848444c50"
  },
  {
@@ -96,7 +196,7 @@
   "published": "Fri, 11 Dec 2026 11:52:47 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797047935.6702752,
+  "fetched_at": 1797129336.9980817,
   "id": "5667afc7f580"
  },
  {
@@ -106,7 +206,7 @@
   "published": "Fri, 11 Dec 2026 11:18:35 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797047935.6702752,
+  "fetched_at": 1797129336.9980817,
   "id": "fcd93b48947c"
  },
  {
@@ -116,7 +216,7 @@
   "published": "Fri, 11 Dec 2026 11:11:31 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797047935.6702752,
+  "fetched_at": 1797129336.9980817,
   "id": "6ea059859460"
  },
  {
@@ -126,7 +226,7 @@
   "published": "Fri, 11 Dec 2026 10:53:56 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797047935.6702752,
+  "fetched_at": 1797129336.9980817,
   "id": "79d6e0e5898f"
  },
  {
@@ -136,7 +236,7 @@
   "published": "Fri, 11 Dec 2026 09:09:49 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797047935.6702752,
+  "fetched_at": 1797129336.9980817,
   "id": "c395adbf629c"
  },
  {
@@ -896,7 +996,7 @@
   "published": "Tue, 08 Dec 2026 11:00:06 -0500",
   "source": "NSF",
   "category": "Government",
-  "fetched_at": 1797047935.6702752,
+  "fetched_at": 1797129336.9980817,
   "id": "19822e3e91a1"
  },
  {
@@ -1898,105 +1998,5 @@
   "category": "Industry",
   "fetched_at": 1796433923.9486244,
   "id": "383c3f9f9597"
- },
- {
-  "title": "Why ‘Quantum Washing’ is a Procurement Risk and How to Spot it",
-  "summary": "Insider Brief “Quantum” is now used to sell everything from dishwasher detergent to cybersecurity software that protects vital data. On a box of detergent, it’s a brand name. In a pitch for cybersecurity products, it can suggest a level of protection a buyer may have trouble verifying. A cybersecurity vendor can call its product “quantum-safe” […]",
-  "link": "https://thequantuminsider.com/2026/12/04/why-quantum-washing-is-a-procurement-risk-and-how-to-spot-it/",
-  "published": "Fri, 04 Dec 2026 09:34:34 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796433923.9486244,
-  "id": "a04b147673e2"
- },
- {
-  "title": "SEALSQ Provides Update regarding its LOI to Acquire QuintessenceLabs",
-  "summary": "Insider Brief PRESS RELEASE — SEALSQ Corp (Nasdaq: LAES, Euronext Growth Paris: LAES), (“SEALSQ” or “Company”), a developer of secure semiconductors, PKI, and Post-Quantum technology hardware and software products, today provided an update on the previously announced non-binding letter of intent (the “LOI”) signed on November 18, 2026 with QuintessenceLabs Pty. Ltd. (“QuintessenceLabs”), an Australian […]",
-  "link": "https://thequantuminsider.com/2026/12/04/sealsq-updates-proposed-quintessencelabs-acquisition/",
-  "published": "Fri, 04 Dec 2026 08:59:15 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796433923.9486244,
-  "id": "18304226c8e7"
- },
- {
-  "title": "Creotech Quantum Secures PLN 11 Million for Next-Generation QKD system Development",
-  "summary": "Insider Brief PRESS RELEASE — Creotech Quantum S.A., a Warsaw Stock Exchange-listed company developing quantum technologies, has signed an agreement to carry out a research and development project focused on a secure communications system combining Quantum Key Distribution (QKD) with Post-Quantum Cryptography (PQC). The value of the agreement attributable to the Company amounts to nearly […]",
-  "link": "https://thequantuminsider.com/2026/12/04/creotech-quantum-pln-11-million-qkd-pqc-development/",
-  "published": "Fri, 04 Dec 2026 08:46:26 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796433923.9486244,
-  "id": "c41d18636943"
- },
- {
-  "title": "Silent Waves Raises €8 Million ($8.65 Million USD) to Expand Cryogenic Quantum Amplifier Production Capacity by 5×",
-  "summary": "Silent Waves, a Grenoble-based company specializing in cryogenic amplification, has secured €8 million ($8.65 million USD) in funding. This investment will be used to construct L’Arsenal, a new cleanroom facility. This expansion aims to increase the production capacity of their Traveling Wave Parametric Amplifiers by five times, addressing a key bottleneck in the superconducting qubit ecosystem. The post Silent Waves Raises €8 Million ($8.65 Million USD) to Expand Cryogenic Quantum Amplifier Pro",
-  "link": "https://quantumcomputingreport.com/silent-waves-raises-e8-million-8-65-million-usd-to-expand-cryogenic-quantum-amplifier-production-capacity-by-5x/",
-  "published": "Fri, 04 Dec 2026 04:03:00 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796433923.9486244,
-  "id": "52af3c5cf399"
- },
- {
-  "title": "DevCo Partners Raises €1.1 Billion (1.19 Billion USD) Continuation Fund to Back Bluefors Expansion",
-  "summary": "DevCo Partners has successfully raised €1.1 billion (1.19 billion USD) in a continuation fund to further support the expansion of Bluefors, a Finnish manufacturer of dilution refrigerators. This investment, led by Blackstone Strategic Partners and Coller EQT, will allow Bluefors to continue its growth in providing ultra-low-temperature systems for quantum computing and other research. The deal highlights strong investor confidence in companies that provide essential infrastructure for the growin",
-  "link": "https://quantumcomputingreport.com/devco-partners-raises-e1-1-billion-1-19-billion-usd-continuation-fund-to-back-bluefors-expansion/",
-  "published": "Fri, 04 Dec 2026 03:49:38 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796433923.9486244,
-  "id": "a28f67cf0762"
- },
- {
-  "title": "Bluefors Integrates YQuantum 12-Channel Cryogenic Filter Arrays into Quantum I/O Wiring",
-  "summary": "Bluefors has integrated YQuantum's 12-channel cryogenic filter arrays into its Quantum I/O wiring, offering a cryogenically validated flux-control filtering solution for high-density wiring systems. This integration addresses the challenges of scaling superconducting processors by consolidating filter channels, reducing mechanical interconnects, and simplifying installation. The YQ-HD12LPF-1G filter arrays provide excellent RF performance, thermal design, and minimal resistive heating, enhancing",
-  "link": "https://quantumcomputingreport.com/bluefors-integrates-yquantum-12-channel-cryogenic-filter-arrays-into-quantum-i-o-wiring/",
-  "published": "Fri, 04 Dec 2026 03:13:53 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796433923.9486244,
-  "id": "3a5b1bda6a2c"
- },
- {
-  "title": "IonQ and C-DAC Sign MoU to Explore Trapped-Ion Quantum Access on India’s Qniverse Platform",
-  "summary": "IonQ and India's C-DAC have signed an MoU to explore integrating IonQ's trapped-ion quantum processors into C-DAC's Qniverse platform. This collaboration aims to provide over 15,000 Indian researchers, students, and government users with broader access to quantum hardware. The partnership will also involve joint research, training, and hybrid quantum-classical high-performance computing. The post IonQ and C-DAC Sign MoU to Explore Trapped-Ion Quantum Access on India’s Qniverse Platform appeared ",
-  "link": "https://quantumcomputingreport.com/ionq-and-c-dac-sign-mou-to-explore-trapped-ion-quantum-access-on-indias-qniverse-platform/",
-  "published": "Fri, 04 Dec 2026 02:55:13 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796433923.9486244,
-  "id": "0a92daf3ee23"
- },
- {
-  "title": "ParityQC Adapts Parity Twine Compilation to Co-Optimize Atom Transport, Gate Count, and Depth on Neutral-Atom Processors",
-  "summary": "ParityQC has enhanced its Parity Twine Network (PTN) compilation framework for neutral-atom quantum processors, optimizing gate count, circuit depth, and atom transport. This new framework significantly reduces two-qubit operations and boosts circuit fidelity, as demonstrated on a 30-qubit quantum Fourier transform. The advancements leverage CZSWAP gates and innovative block-parallel optimistic QFT to improve performance in quantum computing. The post ParityQC Adapts Parity Twine Compilation to ",
-  "link": "https://quantumcomputingreport.com/parityqc-adapts-parity-twine-compilation-to-co-optimize-atom-transport-gate-count-and-depth-on-neutral-atom-processors/",
-  "published": "Fri, 04 Dec 2026 02:38:51 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796433923.9486244,
-  "id": "f2c057af6311"
- },
- {
-  "title": "ParityQC and University of Innsbruck Chart NISQ-to-Fault-Tolerance Roadmap for Exchange-Only Spin Qubits",
-  "summary": "ParityQC and the University of Innsbruck have developed a roadmap for exchange-only (EO) semiconductor spin qubits, outlining their potential from near-term applications to fault-tolerant quantum computing. Their research demonstrates that EO qubits can efficiently execute quantum algorithms, with significant reductions in pulse count and circuit depth for near-term algorithms like QFT and QAOA. While current error rates pose challenges for immediate utility-scale fault-tolerant simulations, the",
-  "link": "https://quantumcomputingreport.com/parityqc-and-university-of-innsbruck-chart-nisq-to-fault-tolerance-roadmap-for-exchange-only-spin-qubits/",
-  "published": "Fri, 04 Dec 2026 02:19:21 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796433923.9486244,
-  "id": "4f85c17a1cdc"
- },
- {
-  "title": "ParityQC and University of Innsbruck Design 99.9%-Fidelity Native Neutral-Atom iSWAP Gates via Dipolar Interactions",
-  "summary": "Researchers at ParityQC and the University of Innsbruck have developed a new method for creating high-fidelity iSWAP and XY exchange gates on neutral-atom quantum processors. This technique uses dipolar interactions between Rydberg levels, offering an alternative to traditional Rydberg-blockade CZ gates. This advancement could lead to more efficient quantum circuits for various applications, including quantum Fourier transforms and error correction. The post ParityQC and University of Innsbruck ",
-  "link": "https://quantumcomputingreport.com/parityqc-and-university-of-innsbruck-design-99-9-fidelity-native-neutral-atom-iswap-gates-via-dipolar-interactions/",
-  "published": "Fri, 04 Dec 2026 02:05:50 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796433923.9486244,
-  "id": "eb1c119ea4d1"
  }
 ]
