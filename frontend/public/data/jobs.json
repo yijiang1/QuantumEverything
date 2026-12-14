@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-13T02:35:51+00:00",
+ "generated_at": "2026-12-14T02:22:29+00:00",
  "boards": [
   {
    "company": "ionq",
    "ats": "greenhouse",
    "careers_url": "https://ionq.com/careers",
    "open_roles": 117,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "company": "quantinuum",
    "ats": "lever",
    "careers_url": "https://www.quantinuum.com/careers",
    "open_roles": 113,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "company": "rigetti",
    "ats": "lever",
    "careers_url": "https://www.rigetti.com/careers",
    "open_roles": 13,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "company": "d-wave",
@@ -34,7 +34,7 @@
    "ats": "greenhouse",
    "careers_url": "https://www.psiquantum.com/careers",
    "open_roles": 103,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "company": "xanadu",
@@ -48,7 +48,7 @@
    "ats": "greenhouse",
    "careers_url": "https://www.quera.com/careers",
    "open_roles": 86,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "company": "pasqal",
@@ -62,7 +62,7 @@
    "ats": "lever",
    "careers_url": "https://atom-computing.com/careers/",
    "open_roles": 51,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "company": "infleqtion",
@@ -83,7 +83,7 @@
    "ats": "lever",
    "careers_url": "https://alice-bob.com/careers/",
    "open_roles": 38,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "company": "oqc",
@@ -131,8 +131,8 @@
    "company": "silicon-quantum-computing",
    "ats": "greenhouse",
    "careers_url": "https://sqc.com/careers",
-   "open_roles": 13,
-   "checked": "2026-12-13"
+   "open_roles": 12,
+   "checked": "2026-12-14"
   },
   {
    "company": "quantum-motion",
@@ -166,15 +166,15 @@
    "company": "q-ctrl",
    "ats": "lever",
    "careers_url": "https://q-ctrl.com/careers",
-   "open_roles": 29,
-   "checked": "2026-12-13"
+   "open_roles": 28,
+   "checked": "2026-12-14"
   },
   {
    "company": "riverlane",
    "ats": "greenhouse",
    "careers_url": "https://www.riverlane.com/careers",
    "open_roles": 29,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "company": "phasecraft",
@@ -202,7 +202,7 @@
    "ats": "ashby",
    "careers_url": "https://www.sandboxaq.com/careers",
    "open_roles": 27,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "company": "horizon-quantum",
@@ -244,14 +244,14 @@
    "ats": "lever",
    "careers_url": "https://www.zhinst.com/en/company/careers/",
    "open_roles": 8,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "company": "pqshield",
    "ats": "greenhouse",
    "careers_url": "https://pqshield.com/careers/",
    "open_roles": 5,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "company": "qunnect",
@@ -1996,17 +1996,6 @@
    "department": "Quantum Computing Hardware",
    "remote": false,
    "url": "https://jobs.eu.lever.co/quantinuum/2ce5b430-ebe1-4304-8f3d-e58ef0b2c430",
-   "posted": "2026-11-11",
-   "source": "lever"
-  },
-  {
-   "id": "lever:q-ctrl:d50cfb67-4b37-4ba9-9974-5e27659dd991",
-   "company": "q-ctrl",
-   "title": "People Operations Coordinator",
-   "location": "Sydney",
-   "department": "People",
-   "remote": false,
-   "url": "https://jobs.lever.co/q-ctrl/d50cfb67-4b37-4ba9-9974-5e27659dd991",
    "posted": "2026-11-11",
    "source": "lever"
   },
@@ -3890,17 +3879,6 @@
    "url": "https://jobs.lever.co/q-ctrl/fff35eba-e686-4400-ae69-d7374a44318e",
    "posted": "2026-10-12",
    "source": "lever"
-  },
-  {
-   "id": "greenhouse:silicon-quantum-computing:4007744201",
-   "company": "silicon-quantum-computing",
-   "title": "Senior Financial Accountant",
-   "location": "Sydney",
-   "department": "",
-   "remote": false,
-   "url": "https://job-boards.anz.greenhouse.io/sqc/jobs/4007744201",
-   "posted": "2026-10-12",
-   "source": "greenhouse"
   },
   {
    "id": "greenhouse:ionq:6191866004",

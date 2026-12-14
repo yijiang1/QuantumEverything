@@ -1,12 +1,62 @@
 [
  {
+  "title": "Egypt Releases National Quantum Technology Strategy (2027–2030) Across 13 Initiatives and Five Strategic Pillars",
+  "summary": "Egypt’s Ministry of Communications and Information Technology has released its National Quantum Technology Strategy (2027–2030), establishing five pillars and 13 initiatives to advance shared infrastructure, workforce development, and applied pilots. The framework prioritizes cloud-based quantum access across strategic sectors while implementing a phased post-quantum cryptography transition to secure critical infrastructure against future cybersecurity risks. The post Egypt Releases National Qua",
+  "link": "https://quantumcomputingreport.com/egypt-releases-national-quantum-technology-strategy-2027-2030-across-13-initiatives-and-five-strategic-pillars/",
+  "published": "Sun, 13 Dec 2026 04:26:22 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797214936.4600992,
+  "id": "170769040174"
+ },
+ {
+  "title": "Researchers Reproduce Google’s 65-Qubit Quantum Echoes Benchmark on a Standard CPU Using Coherent-Core Simulation",
+  "summary": "Researchers have developed Coherent-Core Simulation (CCS), a classical framework that reproduces Google's 65-qubit quantum echoes benchmarks in minutes on standard CPUs. By tracking only a subset of highly correlated qubits, CCS achieves massive runtime reductions and matches experimental SNR data, raising structural questions about current quantum advantage claims. The post Researchers Reproduce Google’s 65-Qubit Quantum Echoes Benchmark on a Standard CPU Using Coherent-Core Simulation appeared",
+  "link": "https://quantumcomputingreport.com/researchers-reproduce-googles-65-qubit-quantum-echoes-benchmark-on-a-standard-cpu-using-coherent-core-simulation/",
+  "published": "Sun, 13 Dec 2026 04:26:13 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797214936.4600992,
+  "id": "e6fc6e534a6b"
+ },
+ {
+  "title": "Maybell Quantum and SDT Sign Distribution and System Integration Agreement for Korea, Japan, Malaysia, and Taiwan",
+  "summary": "Maybell Quantum has partnered with South Korean firm SDT Inc. for the exclusive distribution and system integration of its dilution refrigerators in South Korea, alongside regional distribution across Japan, Malaysia, and Taiwan. Under the agreement, SDT will provide local sales, installation, operator training, and first-line engineering support, while also adopting Maybell as its preferred cryogenic hardware supplier in South Korea and Japan. The post Maybell Quantum and SDT Sign Distribution ",
+  "link": "https://quantumcomputingreport.com/maybell-quantum-and-sdt-sign-distribution-and-system-integration-agreement-for-korea-japan-malaysia-and-taiwan/",
+  "published": "Sun, 13 Dec 2026 03:26:31 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797214936.4600992,
+  "id": "cbaaba4a73de"
+ },
+ {
+  "title": "RhymeQ Joins QuEra Quantum Alliance to Develop Circuit-Free Workflows for Fault-Tolerant Neutral-Atom Hardware",
+  "summary": "RhymeQ has joined the QuEra Quantum Alliance to develop circuit-free software workflows for QuEra's upcoming fault-tolerant neutral-atom system, Libra, launching on Amazon Braket in 2028. Using the Rhyme Python abstraction layer, the partnership aims to enable chemists and materials scientists to run quantum workloads without low-level circuit programming. The post RhymeQ Joins QuEra Quantum Alliance to Develop Circuit-Free Workflows for Fault-Tolerant Neutral-Atom Hardware appeared first on Qua",
+  "link": "https://quantumcomputingreport.com/rhymeq-joins-quera-quantum-alliance-to-develop-circuit-free-workflows-for-fault-tolerant-neutral-atom-hardware/",
+  "published": "Sun, 13 Dec 2026 03:01:03 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797214936.4600992,
+  "id": "1318f6ba2911"
+ },
+ {
+  "title": "Classiq and Inserimex Partner With Vietnam Government and Academic Institutions on National Quantum Program",
+  "summary": "Classiq and Inserimex have partnered to support Vietnam's national quantum technology program by aligning quantum software infrastructure with strategic priorities. The collaboration will expand local quantum talent, provide access to advanced hardware platforms, and develop practical applications for regional enterprises and government agencies. The post Classiq and Inserimex Partner With Vietnam Government and Academic Institutions on National Quantum Program appeared first on Quantum Computin",
+  "link": "https://quantumcomputingreport.com/classiq-and-inserimex-partner-with-vietnam-government-and-academic-institutions-on-national-quantum-program/",
+  "published": "Sun, 13 Dec 2026 02:44:24 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797214936.4600992,
+  "id": "6e8cb9138353"
+ },
+ {
   "title": "Classiq and ParityQC Cut Quantum Fourier Transform Circuit Depth by 62% in Connectivity-Aware Compilation Benchmark",
   "summary": "Classiq and ParityQC integrated ParityQC’s Twine architecture into Classiq’s quantum synthesis engine, reducing 8-qubit QFT circuit depth by 62% and two-qubit gates by 17% on a nearest-neighbor grid. Developed under a Germany-Israel EUREKA research project, this connectivity-aware compilation method avoids heavy SWAP overheads on restricted hardware topologies. The partnership will next extend this synthesis approach to diagonal operators for quantum optimization and simulation. The post Classiq",
   "link": "https://quantumcomputingreport.com/classiq-and-parityqc-cut-quantum-fourier-transform-circuit-depth-by-62-in-connectivity-aware-compilation-benchmark/",
   "published": "Sun, 13 Dec 2026 02:13:32 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797129336.9980817,
+  "fetched_at": 1797214936.4600992,
   "id": "1b96a16fe683"
  },
  {
@@ -16,7 +66,7 @@
   "published": "Sun, 13 Dec 2026 01:57:24 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797129336.9980817,
+  "fetched_at": 1797214936.4600992,
   "id": "4d9a047e079b"
  },
  {
@@ -26,7 +76,7 @@
   "published": "Sun, 13 Dec 2026 01:36:46 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797129336.9980817,
+  "fetched_at": 1797214936.4600992,
   "id": "00a322274f2d"
  },
  {
@@ -36,7 +86,7 @@
   "published": "Sun, 13 Dec 2026 00:48:21 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797129336.9980817,
+  "fetched_at": 1797214936.4600992,
   "id": "1040b18ed329"
  },
  {
@@ -46,7 +96,7 @@
   "published": "Sun, 13 Dec 2026 00:39:53 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797129336.9980817,
+  "fetched_at": 1797214936.4600992,
   "id": "1be867736768"
  },
  {
@@ -146,7 +196,7 @@
   "published": "Fri, 11 Dec 2026 19:30:52 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797129336.9980817,
+  "fetched_at": 1797214936.4600992,
   "id": "7dfc2548662e"
  },
  {
@@ -156,7 +206,7 @@
   "published": "Fri, 11 Dec 2026 15:04:32 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797129336.9980817,
+  "fetched_at": 1797214936.4600992,
   "id": "8e2380d9cea0"
  },
  {
@@ -166,7 +216,7 @@
   "published": "Fri, 11 Dec 2026 12:59:35 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797129336.9980817,
+  "fetched_at": 1797214936.4600992,
   "id": "beb398bf6136"
  },
  {
@@ -176,7 +226,7 @@
   "published": "Fri, 11 Dec 2026 12:51:03 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797129336.9980817,
+  "fetched_at": 1797214936.4600992,
   "id": "4c06681953d2"
  },
  {
@@ -186,7 +236,7 @@
   "published": "Fri, 11 Dec 2026 12:05:16 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797129336.9980817,
+  "fetched_at": 1797214936.4600992,
   "id": "fd5848444c50"
  },
  {
@@ -196,7 +246,7 @@
   "published": "Fri, 11 Dec 2026 11:52:47 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797129336.9980817,
+  "fetched_at": 1797214936.4600992,
   "id": "5667afc7f580"
  },
  {
@@ -206,7 +256,7 @@
   "published": "Fri, 11 Dec 2026 11:18:35 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797129336.9980817,
+  "fetched_at": 1797214936.4600992,
   "id": "fcd93b48947c"
  },
  {
@@ -216,7 +266,7 @@
   "published": "Fri, 11 Dec 2026 11:11:31 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797129336.9980817,
+  "fetched_at": 1797214936.4600992,
   "id": "6ea059859460"
  },
  {
@@ -226,7 +276,7 @@
   "published": "Fri, 11 Dec 2026 10:53:56 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797129336.9980817,
+  "fetched_at": 1797214936.4600992,
   "id": "79d6e0e5898f"
  },
  {
@@ -236,7 +286,7 @@
   "published": "Fri, 11 Dec 2026 09:09:49 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797129336.9980817,
+  "fetched_at": 1797214936.4600992,
   "id": "c395adbf629c"
  },
  {
@@ -996,7 +1046,7 @@
   "published": "Tue, 08 Dec 2026 11:00:06 -0500",
   "source": "NSF",
   "category": "Government",
-  "fetched_at": 1797129336.9980817,
+  "fetched_at": 1797214936.4600992,
   "id": "19822e3e91a1"
  },
  {
@@ -1948,55 +1998,5 @@
   "category": "Industry",
   "fetched_at": 1796497651.1219797,
   "id": "ba16fb080646"
- },
- {
-  "title": "Room-Temperature ‘Spooky Action’ May Lead to More Efficient Quantum Sensors",
-  "summary": "Insider Brief PRESS RELEASE — Quantum entanglement is one of the most remarkable features of quantum mechanics. When two particles become entangled, they share a special connection, which was famously described as “spooky action at a distance” by Albert Einstein. Measuring one particle reveals information about the other, no matter how far apart they are. […]",
-  "link": "https://thequantuminsider.com/2026/12/04/room-temperature-spooky-action-may-lead-to-more-efficient-quantum-sensors/",
-  "published": "Fri, 04 Dec 2026 14:13:45 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796433923.9486244,
-  "id": "2f6cd0de69b4"
- },
- {
-  "title": "IBM Supports NSA Call to Accelerate Post-Quantum Cryptography Migration",
-  "summary": "Insider Brief PRESS RELEASE — IBM (NYSE: IBM) strongly supports the NSA‘s directive to accelerate the transition to post-quantum cryptography. We already know that AI is helping find newer and faster attacks than previously understood, in addition to the “harvest now, decrypt later” attacks that are already underway. The work to replace cryptography must start now, […]",
-  "link": "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration/",
-  "published": "Fri, 04 Dec 2026 13:10:26 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796433923.9486244,
-  "id": "e67c7a4ca961"
- },
- {
-  "title": "EigenQ and Silicon Valley Acquisition Corp. Announce Effectiveness of Form S-4 Registration Statement",
-  "summary": "Insider Brief PRESS RELEASE — EigenQ, Inc. (“EigenQ”) and Silicon Valley Acquisition Corp. (Nasdaq: SVAQ) (“SVAQ”) today announced that the U.S. Securities and Exchange Commission (the “SEC”) has declared effective the registration statement on Form S-4 (the “Registration Statement”) relating to their previously announced proposed business combination (the “Business Combination”) on December 3, 2026. The […]",
-  "link": "https://thequantuminsider.com/2026/12/04/eigenq-svaq-business-combination-sec-registration/",
-  "published": "Fri, 04 Dec 2026 12:59:11 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796433923.9486244,
-  "id": "f866d26dccbd"
- },
- {
-  "title": "VTT Is Building a €500 Million Chip and Quantum Hub in Finland",
-  "summary": "Insider Brief PRESS RELEASE — The largest project in VTT’s history will establish a chip and quantum technology hub in Finland, strengthening the country’s position in global competition and giving companies access to a growing market. At the VTT Kvanttinova Hub cleanroom, companies will be able to develop specialised chips and pilot their technologies as […]",
-  "link": "https://thequantuminsider.com/2026/12/04/vtt-is-building-a-e500-million-chip-and-quantum-hub-in-finland/",
-  "published": "Fri, 04 Dec 2026 10:30:36 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796433923.9486244,
-  "id": "051460ac5108"
- },
- {
-  "title": "PQShield Opens Early Access to PQInsight for PQC Readiness Assessments",
-  "summary": "Insider Brief PRESS RELEASE — Post-quantum cryptography (PQC) company PQShield today announced early access for select customers to PQInsight, an enterprise platform designed to replace subjective risk scores with an evidence-based measure of cryptographic strength, recovery speed, and remediation priorities. The launch comes amid urgent calls from global agencies and tech leaders to accelerate PQC […]",
-  "link": "https://thequantuminsider.com/2026/12/04/pqshield-pqinsight-early-access-pqc-readiness/",
-  "published": "Fri, 04 Dec 2026 09:56:20 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796433923.9486244,
-  "id": "383c3f9f9597"
  }
 ]
