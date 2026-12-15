@@ -1,12 +1,192 @@
 [
  {
+  "title": "New Mexico, Microsoft Announce Strategic Quantum Collaboration",
+  "summary": "Insider Brief Microsoft has been selected as the foundational software provider for the New Mexico Quantum Applications Center, scheduled to open in Albuquerque by May 2027. Lobo Catalyst, a University of New Mexico-affiliated nonprofit, will seek a hardware partner to deliver a 50-logical-qubit quantum computer by 2028 capable of scaling beyond 100 logical qubits. New […]",
+  "link": "https://thequantuminsider.com/2026/12/15/new-mexico-microsoft-announce-strategic-quantum-collaboration/",
+  "published": "Tue, 15 Dec 2026 07:36:45 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797322786.470792,
+  "id": "82196963cffc"
+ },
+ {
+  "title": "Quantum Art Unveils Clifford Compiler Compressing Arbitrary Operations to Four or Fewer Multiqubit Gates",
+  "summary": "Quantum Art has announced a new compiler for its trapped-ion quantum architecture that compresses arbitrary Clifford operations into four or fewer native multiqubit gates without using ancilla qubits. This innovation significantly reduces circuit depth and error rates for fault-tolerant workloads like quantum error correction. The breakthrough is powered by efficient polynomial-time synthesis algorithms and leverages the hardware's collective Coulomb interactions. The post Quantum Art Unveils Cl",
+  "link": "https://quantumcomputingreport.com/quantum-art-unveils-clifford-compiler-compressing-arbitrary-operations-to-four-or-fewer-multiqubit-gates/",
+  "published": "Tue, 15 Dec 2026 06:13:17 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797322786.470792,
+  "id": "c806ed480359"
+ },
+ {
+  "title": "QuamCore Raises $34 Million Series A-1 to Accelerate 128-Qubit Cryogenic Processor Roadmap to 2027",
+  "summary": "Superconducting quantum hardware developer QuamCore has raised $34 million in a Series A-1 funding round, bringing its total capital to $69 million. Led by Aleph, the funding will accelerate the company's roadmap to deploy a 128-qubit cryogenic processor by the end of 2027. The post QuamCore Raises $34 Million Series A-1 to Accelerate 128-Qubit Cryogenic Processor Roadmap to 2027 appeared first on Quantum Computing Report .",
+  "link": "https://quantumcomputingreport.com/quamcore-raises-34-million-series-a-1-to-accelerate-128-qubit-cryogenic-processor-roadmap-to-2027/",
+  "published": "Tue, 15 Dec 2026 05:56:54 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797322786.470792,
+  "id": "89f4c87124f9"
+ },
+ {
+  "title": "C12 Secures France 2030 Innov’up Grant for Automated Cryogenic Chip Screening and Advances Open HPC Integration with MQSC",
+  "summary": "Paris-based C12 has won an Innov’up grant under France 2030 to automate and scale cryogenic screening for its carbon-nanotube spin qubits. Additionally, the company partnered with Germany's MQSC to integrate its quantum control stack with European HPC centers using the open QDMI standard. This collaboration was highlighted at the Élysée Palace alongside a broader European declaration for technological leadership and supply chain security. The post C12 Secures France 2030 Innov’up Grant for Autom",
+  "link": "https://quantumcomputingreport.com/c12-secures-france-2030-innovup-grant-for-automated-cryogenic-chip-screening-and-advances-open-hpc-integration-with-mqsc/",
+  "published": "Tue, 15 Dec 2026 04:40:37 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797322786.470792,
+  "id": "dc86787cf3dd"
+ },
+ {
+  "title": "C12 Reports Three Carbon Nanotube Spin-Qubit Milestones and Exits France’s PROQCIMA Program",
+  "summary": "Paris-based quantum hardware developer C12 announced three major milestones for its carbon nanotube spin-qubit architecture, achieving low charge noise, high charge qubit coherence, and multi-device resonator coupling. Simultaneously, the company decided to continue its hardware development outside France's PROQCIMA sovereign quantum program because its next major demonstration falls after Phase 1 deadlines. The post C12 Reports Three Carbon Nanotube Spin-Qubit Milestones and Exits France’s PROQ",
+  "link": "https://quantumcomputingreport.com/c12-reports-three-carbon-nanotube-spin-qubit-milestones-and-exits-frances-proqcima-program/",
+  "published": "Tue, 15 Dec 2026 04:21:44 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797322786.470792,
+  "id": "608430961920"
+ },
+ {
+  "title": "Quantum Computing Companies in 2026: Mapping the Global Quantum Landscape",
+  "summary": "Insider Brief The article profiles 85 companies working across quantum computing hardware, software, components and security products. It covers Big Tech, publicly traded companies, private companies and scale-ups using a range of quantum computing technologies. Each profile outlines the company’s technology, recent milestones and latest funding or financial results, with information updated through November 2026. […]",
+  "link": "https://thequantuminsider.com/2026/12/15/top-quantum-computing-companies/",
+  "published": "Tue, 15 Dec 2026 04:17:08 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797322786.470792,
+  "id": "17866d114e98"
+ },
+ {
+  "title": "Merlin Cyber and Keyfactor Partner to Bring Automated Cryptographic Discovery and Crypto-Agility to U.S. Federal Agencies",
+  "summary": "Merlin Cyber and Keyfactor have partnered to integrate Keyfactor’s AgileSec platform into Merlin's PQC Readiness architecture. The joint offering provides automated cryptographic discovery and source-code-free remediation to help U.S. federal agencies meet post-quantum migration mandates. The post Merlin Cyber and Keyfactor Partner to Bring Automated Cryptographic Discovery and Crypto-Agility to U.S. Federal Agencies appeared first on Quantum Computing Report .",
+  "link": "https://quantumcomputingreport.com/merlin-cyber-and-keyfactor-partner-to-bring-automated-cryptographic-discovery-and-crypto-agility-to-u-s-federal-agencies/",
+  "published": "Tue, 15 Dec 2026 04:01:59 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797322786.470792,
+  "id": "5bdb5ff8cb04"
+ },
+ {
+  "title": "Confidencial Launches PQC Accelerator Package and Practical Playbook for Document-Level Post-Quantum Protection",
+  "summary": "Confidencial has launched its PQC Accelerator and Practical PQC Playbook to provide document-level post-quantum protection using NIST-standardized ML-KEM encryption. Designed to counter harvest-now-decrypt-later attacks, the 90-day rollout framework features discovery, exchange, shield, and measure modules to secure sensitive files independently of multi-year infrastructure migrations. The post Confidencial Launches PQC Accelerator Package and Practical Playbook for Document-Level Post-Quantum P",
+  "link": "https://quantumcomputingreport.com/confidencial-launches-pqc-accelerator-package-and-practical-playbook-for-document-level-post-quantum-protection/",
+  "published": "Tue, 15 Dec 2026 03:26:03 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797322786.470792,
+  "id": "80cb6955fc95"
+ },
+ {
+  "title": "Microsoft Selected as Quantum Software Provider for New Mexico Logical Qubit Initiative",
+  "summary": "Microsoft has been selected as the exclusive quantum software and error correction provider for a New Mexico quantum ecosystem initiative alongside Lobo Catalyst, Inc. and the University of New Mexico, paired with an upcoming hardware Request for Proposals (RFP) targeting a phased 50-to-100 logical qubit system. The post Microsoft Selected as Quantum Software Provider for New Mexico Logical Qubit Initiative appeared first on Quantum Computing Report .",
+  "link": "https://quantumcomputingreport.com/microsoft-selected-as-quantum-software-provider-for-new-mexico-logical-qubit-initiative/",
+  "published": "Mon, 14 Dec 2026 23:36:05 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797322786.470792,
+  "id": "7bb1f10a9f78"
+ },
+ {
+  "title": "Podcast with Callum Stewart, Principal at Bullhound Capital",
+  "summary": "In the podcast Callum Stewart spoke about the quantum investment landscape and what separates brilliant researchers from capable startup leaders. They discussed Bullhound's portfolio and why Callum believes quantum companies should be building customer-facing platforms now rather than waiting for fault tolerance and a lot more. The post Podcast with Callum Stewart, Principal at Bullhound Capital appeared first on Quantum Computing Report .",
+  "link": "https://quantumcomputingreport.com/podcast-with-callum-stewart-principal-at-bullhound-capital/",
+  "published": "Mon, 14 Dec 2026 20:07:52 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797322786.470792,
+  "id": "fd535c2a7eca"
+ },
+ {
+  "title": "QuamCore Secures $34 Million in Series A-1 Funding",
+  "summary": "Insider Brief Israeli quantum computing company QuamCore has raised $34 million in a Series A-1 round led by Aleph, bringing its total reported funding to $69 million. The company is developing a compact superconducting quantum computer, with a 128-qubit system targeted for demonstration by the end of 2027 and a longer-term goal of one million […]",
+  "link": "https://thequantuminsider.com/2026/12/14/quamcore-raises-34-million-superconducting-quantum-computer/",
+  "published": "Mon, 14 Dec 2026 16:02:34 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797322786.470792,
+  "id": "0fcf536475cd"
+ },
+ {
+  "title": "Sheffield Team Receives £500,000 Grant for Quantum Chip Security Research",
+  "summary": "Insider Brief Researchers at the University of Sheffield have received a £500,000 ARIA grant to develop quantum Physical Unclonable Functions (qPUFs) for authenticating microchips and protecting hardware against counterfeiting. The proposed technology uses quantum dots and the scattering of light to generate unique quantum signatures that could serve as hardware-based device identities. The team plans […]",
+  "link": "https://thequantuminsider.com/2026/12/14/university-sheffield-quantum-chip-authentication/",
+  "published": "Mon, 14 Dec 2026 15:38:22 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797322786.470792,
+  "id": "9cb6db9ea6fc"
+ },
+ {
+  "title": "C12 Reports Three Advances in Carbon Nanotube Quantum Computing",
+  "summary": "Insider Brief C12 has reported three advances in its carbon nanotube quantum computing architecture, covering qubit noise, charge-qubit coherence and connectivity between quantum devices. Measurements on C12 chips reached a charge-noise level of 0.026 ± 0.002 µeV²/Hz, close to the company’s calculated error correction threshold of 0.025 µeV²/Hz. The company has also demonstrated a fully […]",
+  "link": "https://thequantuminsider.com/2026/12/14/c12-three-advances-carbon-nanotube-quantum-computing/",
+  "published": "Mon, 14 Dec 2026 15:32:29 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797322786.470792,
+  "id": "da3c87a9a843"
+ },
+ {
+  "title": "Quantum Art Develops Compiler to Reduce Clifford Operations to Four Gates or Fewer",
+  "summary": "Insider Brief Quantum Art has developed a compiler that reduces Clifford operations to four programmable multiqubit gates or fewer on its reconfigurable trapped-ion architecture. The compiler identifies cases where Clifford operations can be implemented using only one, two or three gates, building on the company’s earlier four-gate implementation method. Quantum Art reports up to 1,000-fold […]",
+  "link": "https://thequantuminsider.com/2026/12/14/quantum-art-compiler-reduce-clifford-operations/",
+  "published": "Mon, 14 Dec 2026 15:24:31 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797322786.470792,
+  "id": "04451debcf63"
+ },
+ {
+  "title": "Qedma Introduces Banana Codes for Quantum Error Correction",
+  "summary": "Insider Brief Qedma Quantum Computing researchers have introduced Banana Codes, a family of planar quantum error-correcting codes designed to improve logical qubit density while retaining local error correction. The proposed syndrome-extraction circuits achieve net encoding rates of 25% and approximately 18%, with up to six and four connections per qubit, respectively. Simulations show 3.1-fold and […]",
+  "link": "https://thequantuminsider.com/2026/12/14/qedma-banana-codes-quantum-error-correction/",
+  "published": "Mon, 14 Dec 2026 15:19:36 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797322786.470792,
+  "id": "cb9844282e91"
+ },
+ {
+  "title": "Cat Qubits Could Reduce Hardware Needs for Quantum Chemistry Calculations by Up to 39 Times",
+  "summary": "Insider Brief Alice & Bob researchers estimate that their cat-qubit architecture could require 15 to 39 times fewer physical qubits than conventional surface-code approaches to complete a standard quantum chemistry benchmark at comparable speeds. The study estimates that a quantum computer could complete the FeMoco-54 calculation with 6,808 physical qubits in 23.6 hours and the […]",
+  "link": "https://thequantuminsider.com/2026/12/14/cat-qubits-could-reduce-hardware-needs-for-quantum-chemistry-calculations-by-up-to-39-times/",
+  "published": "Mon, 14 Dec 2026 13:52:03 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797322786.470792,
+  "id": "c99e4c7fe474"
+ },
+ {
+  "title": "Of Runways and Roadmaps: Quantum Computing Companies Could Face Funding Gap Between Technical Advances and Commercial Payoffs, Study Finds",
+  "summary": "Insider Brief Seven publicly traded quantum computing companies collectively hold about $7.8 billion in cash and investments, enough to finance roughly three years of operations at current spending rates, according to a new study. The researcher estimates that a funding gap could emerge between 2030 and 2033 as companies reach fault-tolerant computing milestones but struggle […]",
+  "link": "https://thequantuminsider.com/2026/12/14/of-runways-and-roadmaps-quantum-computing-companies-could-face-funding-gap-between-technical-advances-and-commercial-payoffs-study-finds/",
+  "published": "Mon, 14 Dec 2026 13:50:13 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797322786.470792,
+  "id": "0268291a18aa"
+ },
+ {
+  "title": "Egypt Reveals National Quantum Strategy, Targets Regional Leadership by 2030",
+  "summary": "Insider Brief Egypt has unveiled its first national quantum technology strategy, outlining 13 initiatives aimed at establishing the country as a regional hub for quantum computing, communications, sensing and research. The four-year strategy calls for a national hybrid quantum-classical computing platform, international infrastructure partnerships and at least nine quantum and quantum-inspired pilot projects. Egypt aims […]",
+  "link": "https://thequantuminsider.com/2026/12/14/egypt-reveals-national-quantum-strategy-targets-regional-leadership-by-2030/",
+  "published": "Mon, 14 Dec 2026 12:27:11 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797322786.470792,
+  "id": "af4a450204ef"
+ },
+ {
   "title": "Egypt Releases National Quantum Technology Strategy (2027–2030) Across 13 Initiatives and Five Strategic Pillars",
   "summary": "Egypt’s Ministry of Communications and Information Technology has released its National Quantum Technology Strategy (2027–2030), establishing five pillars and 13 initiatives to advance shared infrastructure, workforce development, and applied pilots. The framework prioritizes cloud-based quantum access across strategic sectors while implementing a phased post-quantum cryptography transition to secure critical infrastructure against future cybersecurity risks. The post Egypt Releases National Qua",
   "link": "https://quantumcomputingreport.com/egypt-releases-national-quantum-technology-strategy-2027-2030-across-13-initiatives-and-five-strategic-pillars/",
   "published": "Sun, 13 Dec 2026 04:26:22 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797214936.4600992,
+  "fetched_at": 1797322786.470792,
   "id": "170769040174"
  },
  {
@@ -16,7 +196,7 @@
   "published": "Sun, 13 Dec 2026 04:26:13 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797214936.4600992,
+  "fetched_at": 1797322786.470792,
   "id": "e6fc6e534a6b"
  },
  {
@@ -1046,7 +1226,7 @@
   "published": "Tue, 08 Dec 2026 11:00:06 -0500",
   "source": "NSF",
   "category": "Government",
-  "fetched_at": 1797214936.4600992,
+  "fetched_at": 1797322786.470792,
   "id": "19822e3e91a1"
  },
  {
@@ -1818,185 +1998,5 @@
   "category": "Industry",
   "fetched_at": 1796583840.713738,
   "id": "e8e65d6e9905"
- },
- {
-  "title": "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms",
-  "summary": "Insider Brief PRESS RELEASE — OQC will bring together British quantum leaders Riverlane and Phasecraft to lay the foundations for the UK’s future fault-tolerant quantum computing infrastructure, strengthening the country’s technological independence, economic competitiveness and national security. OQC, a global leader in quantum computing, today announces it has been awarded a significant contract under ProQure, […]",
-  "link": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/",
-  "published": "Sat, 05 Dec 2026 15:26:51 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796583840.713738,
-  "id": "c84099acbf9a"
- },
- {
-  "title": "Diraq Expands Into UK With £14 Million Quantum Computing Contract",
-  "summary": "Insider Brief PRESS RELEASE — Quantum computing company Diraq today announced its expansion into the United Kingdom. Innovate UK, part of UK Research Innovation (UKRI), has awarded the company a £14 million ($18.2 million) contract to build and deploy two quantum computers. This project is supported through ProQure, the UK government’s program, developed and delivered […]",
-  "link": "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract/",
-  "published": "Sat, 05 Dec 2026 15:17:20 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796583840.713738,
-  "id": "03563b282bee"
- },
- {
-  "title": "Guest Post — Six Layers, Six Gaps: Where Quantum Computing Stands Today",
-  "summary": "Guest Post by Komala S Madineedi What’s working, what’s missing, and the signals that could mark the quantum industry’s next stage of development. In an earlier article for The Quantum Insider, I explored what quantum computing might learn from the evolution of the modern data center: how technology stacks develop, complexity becomes abstracted, and economic […]",
-  "link": "https://thequantuminsider.com/2026/12/05/guest-post-six-layers-six-gaps-where-quantum-computing-stands-today/",
-  "published": "Sat, 05 Dec 2026 13:10:00 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796583840.713738,
-  "id": "16ff8a9543c8"
- },
- {
-  "title": "IonQ Selected for UK’s ProQure National Quantum Computing Program",
-  "summary": "Insider Brief PRESS RELEASE — IonQ (NYSE: IONQ), the world’s leading full-stack quantum platform and foundry, today announced it has achieved selection to a Phase 1 contract under ProQure: Scaling UK Quantum Computing. ProQure is the UK Government’s flagship program to identify, grow, and deploy world-leading quantum computing capability in the UK. With this award, […]",
-  "link": "https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program/",
-  "published": "Sat, 05 Dec 2026 12:05:30 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796583840.713738,
-  "id": "0bb5249841f8"
- },
- {
-  "title": "What Keeps Quantum Talent in Europe? Panelists Point to ‘Social Safety’ and Lifestyle But Warn It’s Too Small-Scale to Compete",
-  "summary": "Guest Post from The Quantum Flagship Quantum encryption has been in the headlines this week: a coalition of US tech companies urged organizations to speed up their move to post-quantum cryptography after a US National Security Agency warning. While officials in the US, the UK and Germany stressed there is no immediate, widespread threat, these […]",
-  "link": "https://thequantuminsider.com/2026/12/05/what-keeps-quantum-talent-in-europe-panelists-point-to-social-safety-and-lifestyle-but-warn-its-too-small-scale-to-compete/",
-  "published": "Sat, 05 Dec 2026 10:55:00 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796583840.713738,
-  "id": "94a0eb32a6b1"
- },
- {
-  "title": "Aegiq Secures £14 Million Contract to Develop Quantum Computer For UK",
-  "summary": "Insider Brief PRESS RELEASE — Sheffield-based Aegiq has secured a £14m contract through the UK government’s ProQure programme, developed and delivered by Innovate UK to accelerate the development, validation and future deployment of quantum computing technologies in the UK. The programme advances Aegiq’s ambition to bring quantum computing from warehouse-scale facilities into server racks, enabling […]",
-  "link": "https://thequantuminsider.com/2026/12/05/aegiq-secures-14-million-contract-to-develop-quantum-computer-for-uk/",
-  "published": "Sat, 05 Dec 2026 10:10:24 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796583840.713738,
-  "id": "5c2d3513e578"
- },
- {
-  "title": "U.S. Department of Energy Launches $20 Million Genesis Mission Platform R&D Partnerships Call Open to Quantum-AI and Modeling Teams",
-  "summary": "The U.S. Department of Energy (DOE) is offering up to $20 million in funding through its Genesis Mission Platform (GMP) R&D Partnerships Program. The program seeks proposals from U.S. businesses, universities, and nonprofits in quantum-AI and modeling to integrate with the Genesis Mission Platform and the American Science Cloud. Applications are due by January 15, 2027. The post U.S. Department of Energy Launches $20 Million Genesis Mission Platform R&D Partnerships Call Open to Quantum-AI and M",
-  "link": "https://quantumcomputingreport.com/u-s-department-of-energy-launches-20-million-genesis-mission-platform-rd-partnerships-call-open-to-quantum-ai-and-modeling-teams/",
-  "published": "Sat, 05 Dec 2026 06:08:04 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796497651.1219797,
-  "id": "9ea40b1131d3"
- },
- {
-  "title": "Xanadu, Rolls-Royce, and AMD Simulate 40-Qubit Aerospace Fluid Dynamics Block Encoding on ORNL’s Lux Supercomputer",
-  "summary": "Xanadu, in collaboration with Rolls-Royce and AMD, successfully simulated a 40-qubit aerospace fluid dynamics block encoding on ORNL's Lux supercomputer. This breakthrough, utilizing PennyLane software and Catalyst compiler optimizations, significantly reduced gate costs and improved compilation times for complex quantum circuits. The project validated an end-to-end workflow for benchmarking fault-tolerant aerospace algorithms, demonstrating a substantial speedup and parallel efficiency on the L",
-  "link": "https://quantumcomputingreport.com/xanadu-rolls-royce-and-amd-simulate-40-qubit-aerospace-fluid-dynamics-block-encoding-on-ornls-lux-supercomputer/",
-  "published": "Sat, 05 Dec 2026 05:41:56 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796497651.1219797,
-  "id": "2c4ac75acc9a"
- },
- {
-  "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene-Based Superconducting Transistors",
-  "summary": "S-Transistors achieved a 99.86% yield on a 150mm pilot-line wafer of graphene-based superconducting transistors, with 2,175 out of 2,178 devices passing verification. These JoFETs are designed for cryogenic quantum control architectures, aiming to reduce cabling bottlenecks in qubit scaling. The company will present these results at the JQUEST 3 workshop on December 9, 2026. The post S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene-Based Superconducting Transistors appeared first",
-  "link": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-  "published": "Sat, 05 Dec 2026 05:16:41 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796497651.1219797,
-  "id": "0cbc633c7781"
- },
- {
-  "title": "Quantized Technologies Raises US$5.5 Million Seed Round for Quantum Entanglement Networking Infrastructure",
-  "summary": "Quantized Technologies Inc. (QTi) secured US$5.5 million in seed funding to advance its quantum entanglement networking infrastructure. The company, a spin-off from the University of Calgary, is developing hardware to connect quantum processors and memories using standard fiber optics. QTi aims to enable distributed quantum workloads and overcome single-chip scaling limitations in existing quantum systems. The post Quantized Technologies Raises US$5.5 Million Seed Round for Quantum Entanglement ",
-  "link": "https://quantumcomputingreport.com/quantized-technologies-raises-us5-5-million-seed-round-for-quantum-entanglement-networking-infrastructure/",
-  "published": "Sat, 05 Dec 2026 05:05:31 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796497651.1219797,
-  "id": "2bb4ac58d566"
- },
- {
-  "title": "Université de Sherbrooke Researchers Scale Free-Fermion Quantum Surrogates to 100,000 Qubits for Optimization and Machine Learning Benchmarks",
-  "summary": "Researchers from Université de Sherbrooke have scaled free-fermion quantum surrogates to 100,000 qubits for optimization and machine learning. They developed frameworks using MatchCake and TorchPfaffian libraries to benchmark quantum optimization and QML at industrial scales. Their findings suggest that empirical claims of quantum advantage need to surpass matched free-fermion surrogates to prove reliance on classically intractable quantum resources. The post Université de Sherbrooke Researchers",
-  "link": "https://quantumcomputingreport.com/universite-de-sherbrooke-researchers-scale-free-fermion-quantum-surrogates-to-100000-qubits-for-optimization-and-machine-learning-benchmarks/",
-  "published": "Sat, 05 Dec 2026 04:58:04 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796497651.1219797,
-  "id": "4152a7e029a2"
- },
- {
-  "title": "IBM Research Cuts Logical Qubit and Toffoli Gate Costs by Over 50% for Structured Integer Factoring",
-  "summary": "IBM Research has developed a fault-tolerant quantum factoring algorithm that significantly reduces the logical qubit and Toffoli gate costs for factoring structured integers (N = A²B). This new method, detailed in a technical preprint, slashes these costs by over 50% compared to previous approaches. The research also introduces algorithmic modifications like modular-reduction preprocessing and sampling uniform superpositions of odd integers, resulting in estimated wall-clock runtimes of minutes ",
-  "link": "https://quantumcomputingreport.com/ibm-research-cuts-logical-qubit-and-toffoli-gate-costs-by-over-50-for-structured-integer-factoring/",
-  "published": "Sat, 05 Dec 2026 04:43:31 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796497651.1219797,
-  "id": "c022e11c7029"
- },
- {
-  "title": "Cornell and Harvard Demonstrate Quantum Displacement Sensing Inside a Superconducting Cavity Exceeding 1,000 Thermal Photons",
-  "summary": "Cornell and Harvard researchers have developed a quantum displacement sensing protocol that works within a superconducting microwave cavity containing up to 1,400 thermal photons, eliminating the need for cooling the bosonic sensor mode to its vacuum ground state. This method, inspired by the DQC1 framework, offers significant advantages over classical baselines in various sensing tasks. This breakthrough has implications for accelerating microwave dark-matter axion scans and coupling quantum se",
-  "link": "https://quantumcomputingreport.com/cornell-and-harvard-demonstrate-quantum-displacement-sensing-inside-a-superconducting-cavity-exceeding-1000-thermal-photons/",
-  "published": "Sat, 05 Dec 2026 04:33:03 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796497651.1219797,
-  "id": "e8b6df011566"
- },
- {
-  "title": "VTT and IQM Commission 150-Qubit Superconducting Quantum Computer in Espoo",
-  "summary": "VTT Technical Research Centre of Finland and IQM Quantum Computers have launched a 150-qubit superconducting quantum computer in Espoo, Finland, with plans to expand to 300 qubits by 2027. This initiative, backed by a €70 million Finnish government grant, positions Finland as a leader in quantum computing within Europe. The project aims to integrate quantum error correction and materials-modeling testbeds with Finnish high-performance computing infrastructure, supported by the new €500 million V",
-  "link": "https://quantumcomputingreport.com/vtt-and-iqm-commission-150-qubit-superconducting-quantum-computer-in-espoo/",
-  "published": "Sat, 05 Dec 2026 03:57:19 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796497651.1219797,
-  "id": "948417d42ec8"
- },
- {
-  "title": "VTT Launches €500 Million ($541.4 Million USD) Kvanttinova Chip and Quantum Hub in Espoo Alongside Finnish EU Semiconductor Push",
-  "summary": "VTT has launched the €500 million Kvanttinova Hub in Espoo, a 5,000-square-meter cleanroom facility for semiconductor, photonics, and quantum technology, set to open in 2029. This hub, alongside the broader Finnish EU Semiconductor Push, aims to boost the region's microelectronics and quantum computing capabilities. The initiative also involves a regional pact to form an EU Semiconductor Region of Excellence, connecting research, manufacturing, and design across Finland. The post VTT Launches €5",
-  "link": "https://quantumcomputingreport.com/vtt-launches-e500-million-541-4-million-usd-kvanttinova-chip-and-quantum-hub-in-espoo-alongside-finnish-eu-semiconductor-push/",
-  "published": "Sat, 05 Dec 2026 02:59:21 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796497651.1219797,
-  "id": "bf68000ed76e"
- },
- {
-  "title": "Sarborg Initiates Quantum-Enhanced Gene Regulatory Network Program Using D-Wave Annealing Systems",
-  "summary": "Sarborg Limited, an agentic AI and quantum computing signature intelligence company, has initiated a quantum-enhanced gene regulatory network inference program in collaboration with D-Wave Quantum Inc. The post Sarborg Initiates Quantum-Enhanced Gene Regulatory Network Program Using D-Wave Annealing Systems appeared first on Quantum Computing Report .",
-  "link": "https://quantumcomputingreport.com/sarborg-initiates-quantum-enhanced-gene-regulatory-network-program-using-d-wave-annealing-systems/",
-  "published": "Sat, 05 Dec 2026 00:13:04 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796497651.1219797,
-  "id": "b7aeba64a01d"
- },
- {
-  "title": "Abu Dhabi Launches Government Post-Quantum Security Readiness Programme",
-  "summary": "Insider Brief PRESS RELEASE — The Department of Government Enablement (DGE) has launched a new program with QuantumGate, part of the Advanced Technology Research Council (ATRC), to help Abu Dhabi Government entities prepare for emerging cybersecurity challenges posed by advances in quantum computing. Under the guidance of the UAE Cyber Security Council, the initiative will […]",
-  "link": "https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme/",
-  "published": "Fri, 04 Dec 2026 18:29:09 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796583840.713738,
-  "id": "40525c32e8b2"
- },
- {
-  "title": "Florida State University Opens Quantum Networking Testbed",
-  "summary": "Insider Brief Florida State University (FSU) is set to hold a ribbon-cutting today for a research platform that could help establish the base for the next generation of quantum communications, Florida Politics reported. The university refers to the project as FSU-QNet and describes it as the first multi-node, heterogeneous quantum networking testbed in Florida. According […]",
-  "link": "https://thequantuminsider.com/2026/12/04/fsu-quantum-communications-research-testbed/",
-  "published": "Fri, 04 Dec 2026 15:26:56 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796497651.1219797,
-  "id": "ba16fb080646"
  }
 ]
