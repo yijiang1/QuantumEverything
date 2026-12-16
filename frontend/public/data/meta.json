@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-15T08:19:59+00:00",
+ "generated_at": "2026-12-16T04:57:18+00:00",
  "counts": {
-  "papers": 851,
+  "papers": 889,
   "papers_scored": 0,
   "news": 200,
   "companies": 68,
   "public_companies": 18,
   "policy_programs": 21,
   "policy_us_actions": 11,
-  "federal_register": 82,
+  "federal_register": 83,
   "agency_news": 9,
   "facilities": 40,
   "deals": 79,
@@ -17,10 +17,10 @@
   "learn": 70,
   "trend_points": 144,
   "applications": 29,
-  "jobs": 636
+  "jobs": 639
  },
  "last_run": {
-  "arxiv_new": 60,
+  "arxiv_new": 28,
   "openalex_new": 10,
   "papers_hidden": {
    "off_topic": 0,
@@ -42,7 +42,7 @@
   "policy": {
    "bills_refreshed": 6,
    "bills_failed": [],
-   "federal_register_fetched": 2,
+   "federal_register_fetched": 3,
    "federal_register_error": null,
    "agency_news": 9
   },

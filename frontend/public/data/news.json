@@ -1,5 +1,165 @@
 [
  {
+  "title": "BTQ Technologies Announces Closing of US$30 Million Registered Direct Offering",
+  "summary": "Insider Brief BTQ Technologies has closed a US$30 million registered direct offering with institutional investors. The offering includes 15,748,031 common shares and warrants to purchase up to an additional 15,748,031 shares. BTQ plans to use the proceeds for product development, commercialisation, sales, strategic investments, intellectual property and working capital. PRESS RELEASE — BTQ Technologies Corp. […]",
+  "link": "https://thequantuminsider.com/2026/12/15/btq-technologies-closes-us30-million-share-offering/",
+  "published": "Tue, 15 Dec 2026 18:48:51 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797397017.566647,
+  "id": "5d9cceaabb06"
+ },
+ {
+  "title": "Monarch Quantum Secures $40 Million Convertible Note Investment from Quantinuum to Scale U.S. Quantum Photonics Manufacturing",
+  "summary": "San Diego-based Monarch Quantum has secured a $40 million convertible note investment from Quantinuum to expand its U.S. quantum photonics manufacturing capabilities. The funding brings Monarch's total financing to $95 million and deepens their partnership to supply laser and integrated photonics subsystems for Quantinuum's upcoming fault-tolerant quantum processors. The post Monarch Quantum Secures $40 Million Convertible Note Investment from Quantinuum to Scale U.S. Quantum Photonics Manufactu",
+  "link": "https://quantumcomputingreport.com/monarch-quantum-secures-40-million-convertible-note-investment-from-quantinuum-to-scale-u-s-quantum-photonics-manufacturing/",
+  "published": "Tue, 15 Dec 2026 18:33:17 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797397017.566647,
+  "id": "1e6dceb61d34"
+ },
+ {
+  "title": "Atom Computing Opens Toronto Office for Photonics Research",
+  "summary": "Insider Brief Atom Computing will open a new office in Toronto, Canada, focused on developing photonics and optical technologies for its neutral-atom quantum computers. The new team will work on optical systems designed to support precise qubit control, hardware reliability and the development of utility-scale quantum computers. The expansion follows the company’s $355 million Series […]",
+  "link": "https://thequantuminsider.com/2026/12/15/atom-computing-toronto-office-photonics-research/",
+  "published": "Tue, 15 Dec 2026 18:19:36 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797397017.566647,
+  "id": "190c3479d08d"
+ },
+ {
+  "title": "Telia Finland, Nokia, and QMill Demonstrate Hybrid Quantum-Powered IPsec Encryption on Commercial 5G Base Station",
+  "summary": "Telia Finland, Nokia, and QMill demonstrated a hybrid quantum-powered IPsec encryption PoC on a commercial 5G base station using NIST-standardized ML-KEM paired with QMill's cloud-orchestrated quantum primitives. The architecture successfully secured 5G backhaul traffic over standard telecom hardware without dedicated quantum fiber. Future steps include formal cryptanalysis and commercial pilots for defense, finance, and critical infrastructure. The post Telia Finland, Nokia, and QMill Demonstra",
+  "link": "https://quantumcomputingreport.com/telia-finland-nokia-and-qmill-demonstrate-hybrid-quantum-powered-ipsec-encryption-on-commercial-5g-base-station/",
+  "published": "Tue, 15 Dec 2026 18:17:47 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797397017.566647,
+  "id": "b85275da6d2e"
+ },
+ {
+  "title": "North Carolina is Leaning into Quantum, but its Biggest Bets are Still Ahead",
+  "summary": "Insider Brief North Carolina has named quantum a priority technology through 2030, and its universities are building new machines and lab space. Research Triangle Park is being discussed as a possible home for a Southeast quantum campus, though no site has been announced. The state’s own assessment finds strong research but no major anchor company […]",
+  "link": "https://thequantuminsider.com/2026/12/15/north-carolina-quantum-biggest-investments-still-ahead/",
+  "published": "Tue, 15 Dec 2026 18:14:37 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797397017.566647,
+  "id": "67bfc3759853"
+ },
+ {
+  "title": "Zapata Quantum Launches Q-Day Clock for Encryption Risk Planning",
+  "summary": "Insider Brief Zapata Quantum has launched the Q-Day Clock, a tool that estimates when quantum computers could become capable of breaking current cryptographic standards. Built on the company’s Quantum Pilot platform, the tool updates quantum resource estimates and timelines using advances in algorithm research and announced hardware roadmaps. The Q-Day Clock currently estimates July 1, […]",
+  "link": "https://thequantuminsider.com/2026/12/15/zapata-quantum-tool-quantum-threat-timelines/",
+  "published": "Tue, 15 Dec 2026 18:09:23 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797397017.566647,
+  "id": "2a2fa9baff03"
+ },
+ {
+  "title": "QMill Establishes UK Subsidiary and Joins IQM-Led FabriQ Consortium to Build 150-Qubit ProQure Testbed",
+  "summary": "Finnish quantum software developer QMill has established a UK subsidiary and joined the IQM-led FabriQ consortium for the UK's ProQure program. QMill will help develop a programmable 150-qubit superconducting quantum computing testbed hosted at EPCC. Within the consortium, the company focuses on quantum-safe cryptography and industrial optimization workloads. The post QMill Establishes UK Subsidiary and Joins IQM-Led FabriQ Consortium to Build 150-Qubit ProQure Testbed appeared first on Quantum ",
+  "link": "https://quantumcomputingreport.com/qmill-establishes-uk-subsidiary-and-joins-iqm-led-fabriq-consortium-to-build-150-qubit-proqure-testbed/",
+  "published": "Tue, 15 Dec 2026 18:00:49 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797397017.566647,
+  "id": "662bdbda18a0"
+ },
+ {
+  "title": "NVision Deploys POLARIS Quantum-Enhanced MRI System in Australia and Launches Preclinical Seed Grant Program",
+  "summary": "NVision Quantum Technologies installed its first Australian POLARIS quantum-enhanced MRI system at the University of Sydney to provide national researchers with advanced hyperpolarization hardware. Alongside this deployment, the company launched a Seed Grant Program to support preclinical metabolic imaging studies, with the inaugural award given to Washington University for Alzheimer's research. The post NVision Deploys POLARIS Quantum-Enhanced MRI System in Australia and Launches Preclinical Se",
+  "link": "https://quantumcomputingreport.com/nvision-deploys-polaris-quantum-enhanced-mri-system-in-australia-and-launches-preclinical-seed-grant-program/",
+  "published": "Tue, 15 Dec 2026 17:18:05 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797397017.566647,
+  "id": "70a8975a966c"
+ },
+ {
+  "title": "Ulm University Quantum Physicists and NVision Co-Founders Fedor Jelezko and Martin Plenio Awarded €2.5 Million ($2.7 Million USD) 2027 Leibniz Prize",
+  "summary": "Ulm University professors and NVision co-founders Fedor Jelezko and Martin Plenio have been awarded Germany’s €2.5 million 2027 Leibniz Prize. The DFG recognized their pioneering 15-year collaboration in quantum optics and spin physics, particularly for advancing biomedical imaging and quantum technologies. The post Ulm University Quantum Physicists and NVision Co-Founders Fedor Jelezko and Martin Plenio Awarded €2.5 Million ($2.7 Million USD) 2027 Leibniz Prize appeared first on Quantum Computi",
+  "link": "https://quantumcomputingreport.com/ulm-university-quantum-physicists-and-nvision-co-founders-fedor-jelezko-and-martin-plenio-awarded-e2-5-million-2-7-million-usd-2027-leibniz-prize/",
+  "published": "Tue, 15 Dec 2026 17:17:33 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797397017.566647,
+  "id": "8fc122cbc1a1"
+ },
+ {
+  "title": "NVision Quantum Technologies Demonstrates Room-Temperature Optical Spin Readout of Individual Designed Molecules",
+  "summary": "NVision Quantum Technologies, in partnership with Ulm University, has demonstrated room-temperature optically detected magnetic resonance and coherent spin control on individual custom-engineered organic molecules (BTC-Cz2). This breakthrough establishes molecular quantum sensing as a commercial vertical, offering a chemically programmable, cryogenic-free alternative to diamond nitrogen-vacancy centers for applications in semiconductor fault detection and vector magnetometry. The post NVision Qu",
+  "link": "https://quantumcomputingreport.com/nvision-quantum-technologies-demonstrates-room-temperature-optical-spin-readout-of-individual-designed-molecules/",
+  "published": "Tue, 15 Dec 2026 16:19:17 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797397017.566647,
+  "id": "663659c6c4bd"
+ },
+ {
+  "title": "RedStone to Deliver Post-Quantum-Signed Data to Ethereum, Starting With Securitize Tokenized Funds",
+  "summary": "Insider Brief RedStone and Securitize announced what they describe as the first delivery of oracle data secured by post-quantum digital signatures on the Ethereum testnet. The new data feeds use ML-DSA, a NIST-standardized quantum-resistant signature algorithm, to authenticate net asset valuations for tokenized funds from BlackRock, Neuberger, Hamilton Lane and Apollo. RedStone plans to deploy […]",
+  "link": "https://thequantuminsider.com/2026/12/15/redstone-to-deliver-post-quantum-signed-data-to-ethereum-starting-with-securitize-tokenized-funds/",
+  "published": "Tue, 15 Dec 2026 14:01:11 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797397017.566647,
+  "id": "4f68f6603e35"
+ },
+ {
+  "title": "Quantinuum Invests $40 Million in Monarch Quantum",
+  "summary": "Insider Brief Monarch Quantum has secured $40 million in convertible note financing from Quantinuum, with an option for an additional $20 million to support its growth. The financing brings Monarch Quantum‘s total growth capital to $95 million, potentially reaching $115 million, and expands its strategic partnership with Quantinuum. Monarch Quantum plans to use the funding […]",
+  "link": "https://thequantuminsider.com/2026/12/15/quantinuum-invests-40-million-monarch-quantum/",
+  "published": "Tue, 15 Dec 2026 13:26:14 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797397017.566647,
+  "id": "02d1b422fae6"
+ },
+ {
+  "title": "Terra Quantum Moves Closer to $3.5 Billion Public Listing, Expands Into Semiconductors and Drug Discovery",
+  "summary": "Insider Brief Terra Quantum and Axiom Intelligence Acquisition Corp 1 have confidentially submitted regulatory paperwork for a proposed merger that would take the Swiss quantum technology company public at a valuation of approximately $3.5 billion. The companies amended their merger agreement to give certain Terra Quantum shareholders greater voting power while maintaining the original valuation […]",
+  "link": "https://thequantuminsider.com/2026/12/15/terra-quantum-moves-closer-to-3-5-billion-public-listing-expands-into-semiconductors-and-drug-discovery/",
+  "published": "Tue, 15 Dec 2026 12:35:11 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797397017.566647,
+  "id": "cbc7dd73c932"
+ },
+ {
+  "title": "NVision Demonstrates Room-Temperature Quantum Sensing with a Single Molecule",
+  "summary": "Insider Brief NVision has demonstrated optical readout of the electron spin of a single custom-designed organic molecule at room temperature, advancing its molecular quantum sensing platform. The molecule combines ambient stability, a 27% photoluminescence quantum yield and approximately 12 GHz spin-state splitting, enabling room-temperature spin readout without cryogenic cooling. NVision is exploring two potential sensor […]",
+  "link": "https://thequantuminsider.com/2026/12/15/nvision-room-temperature-quantum-sensing-single-molecule/",
+  "published": "Tue, 15 Dec 2026 12:32:03 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797397017.566647,
+  "id": "7412ce934217"
+ },
+ {
+  "title": "Atomionics and DTU Space Sign MoU to Advance Drone-Based Quantum Gravimetry",
+  "summary": "Insider Brief Atomionics and DTU Space signed a three-year memorandum of understanding to collaborate on quantum gravimetry, with an initial focus on developing and testing drone-based gravity sensors. Combining Atomionics’ GRAVIO quantum gravimeter with its ORE-O artificial intelligence platform could enable detailed subsurface mapping and mineral exploration in remote regions such as Greenland and the […]",
+  "link": "https://thequantuminsider.com/2026/12/15/atomionics-and-dtu-space-sign-mou-to-advance-drone-based-quantum-gravimetry/",
+  "published": "Tue, 15 Dec 2026 12:16:15 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797397017.566647,
+  "id": "bb5add73ae83"
+ },
+ {
+  "title": "IQM to Lead £14 Million UK Quantum Computing Consortium",
+  "summary": "Insider Brief IQM Quantum Computers has been selected to lead the FabriQ consortium under Phase 1 of the UK Government’s ProQure programme, with a contract worth approximately GBP 14 million. The consortium will develop a programmable 150-qubit superconducting quantum computing testbed at EPCC for independent evaluation by the National Quantum Computing Centre. IQM also plans […]",
+  "link": "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium/",
+  "published": "Tue, 15 Dec 2026 08:50:25 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797397017.566647,
+  "id": "63acecb9ef12"
+ },
+ {
   "title": "New Mexico, Microsoft Announce Strategic Quantum Collaboration",
   "summary": "Insider Brief Microsoft has been selected as the foundational software provider for the New Mexico Quantum Applications Center, scheduled to open in Albuquerque by May 2027. Lobo Catalyst, a University of New Mexico-affiliated nonprofit, will seek a hardware partner to deliver a 50-logical-qubit quantum computer by 2028 capable of scaling beyond 100 logical qubits. New […]",
   "link": "https://thequantuminsider.com/2026/12/15/new-mexico-microsoft-announce-strategic-quantum-collaboration/",
@@ -16,7 +176,7 @@
   "published": "Tue, 15 Dec 2026 06:13:17 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797322786.470792,
+  "fetched_at": 1797397017.566647,
   "id": "c806ed480359"
  },
  {
@@ -26,7 +186,7 @@
   "published": "Tue, 15 Dec 2026 05:56:54 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797322786.470792,
+  "fetched_at": 1797397017.566647,
   "id": "89f4c87124f9"
  },
  {
@@ -36,7 +196,7 @@
   "published": "Tue, 15 Dec 2026 04:40:37 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797322786.470792,
+  "fetched_at": 1797397017.566647,
   "id": "dc86787cf3dd"
  },
  {
@@ -46,7 +206,7 @@
   "published": "Tue, 15 Dec 2026 04:21:44 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797322786.470792,
+  "fetched_at": 1797397017.566647,
   "id": "608430961920"
  },
  {
@@ -1226,7 +1386,7 @@
   "published": "Tue, 08 Dec 2026 11:00:06 -0500",
   "source": "NSF",
   "category": "Government",
-  "fetched_at": 1797322786.470792,
+  "fetched_at": 1797397017.566647,
   "id": "19822e3e91a1"
  },
  {
@@ -1838,165 +1998,5 @@
   "category": "Research",
   "fetched_at": 1796689258.4700272,
   "id": "d2baed979293"
- },
- {
-  "title": "QuantWare Releases Technical Whitepaper Detailing VIO 3D QPU Scaling Benchmarks and 2027-2028 Hardware Roadmap",
-  "summary": "QuantWare has released a whitepaper detailing their VIO 3D QPU architecture, which aims to overcome limitations in current quantum processors. The VIO architecture uses vertically integrated multi-chip modules to achieve high qubit density and improved performance. QuantWare plans to release a 250-qubit processor in 2027 and a 10,000-qubit processor in 2028. The post QuantWare Releases Technical Whitepaper Detailing VIO 3D QPU Scaling Benchmarks and 2027-2028 Hardware Roadmap appeared first on Q",
-  "link": "https://quantumcomputingreport.com/quantware-releases-technical-whitepaper-detailing-vio-3d-qpu-scaling-benchmarks-and-2027-2028-hardware-roadmap/",
-  "published": "Mon, 07 Dec 2026 01:18:05 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796689258.4700272,
-  "id": "00af0ce5eea5"
- },
- {
-  "title": "IonQ Wins £12.9 Million ($16.7 Million USD) UK ProQure Contract to Build 256-Qubit OCTET System at NQCC",
-  "summary": "IonQ has secured a £12.9 million (US$16.7 million) contract from the UK government to build a 256-qubit quantum computer called OCTET at the National Quantum Computing Centre (NQCC). This system, built in Oxford, will be accessible to UK researchers, businesses, and public agencies. OCTET aims for high gate fidelity and operational stability, building on IonQ's previous QuARTET system. The post IonQ Wins £12.9 Million ($16.7 Million USD) UK ProQure Contract to Build 256-Qubit OCTET System at NQC",
-  "link": "https://quantumcomputingreport.com/ionq-wins-12-9-million-16-7-million-usd-uk-proqure-contract-to-build-256-qubit-octet-system-at-nqcc/",
-  "published": "Mon, 07 Dec 2026 00:48:25 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796689258.4700272,
-  "id": "db1e51601e8d"
- },
- {
-  "title": "Infleqtion Wins £14 Million ($18.2 Million USD) UK ProQure Contract to Build 1,000-Qubit Dual-Species Neutral-Atom System",
-  "summary": "Infleqtion secured a £14 million (US$18.2 million) contract from Innovate UK to build a 1,000-qubit neutral-atom quantum computer in the UK, expanding on their previous 100-qubit system. This project, which involves collaborations with academic and industry partners, aims to accelerate mid-circuit readout and quantum error correction. The initiative supports Infleqtion's global Sqale deployments and will focus on materials modeling, pharmaceutical simulation, and post-quantum cryptography in its",
-  "link": "https://quantumcomputingreport.com/infleqtion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-build-1000-qubit-dual-species-neutral-atom-system/",
-  "published": "Mon, 07 Dec 2026 00:28:47 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796689258.4700272,
-  "id": "4efe516d4332"
- },
- {
-  "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
-  "summary": "Insider Brief PRESS RELEASE — Quantinuum (Nasdaq: QNT), a leading full-stack quantum computing company, today announced that the UK government has awarded it a contract to develop a quantum computing development platform in the UK market. The project is intended as a first step toward a future large-scale, fault-tolerant quantum computer based in the UK, […]",
-  "link": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/",
-  "published": "Sun, 06 Dec 2026 09:31:34 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796583840.713738,
-  "id": "0cc4ef5ca8af"
- },
- {
-  "title": "Creotech Quantum Signs PLN 11 Million ($2.67 Million USD) Contract with Polish Agency for Enterprise Development for Hybrid QKD-PQC System",
-  "summary": "Creotech Quantum has secured an 11 million PLN (2.67 million USD) contract with the Polish Agency for Enterprise Development to develop a hybrid Quantum Key Distribution (QKD) and Post-Quantum Cryptography (PQC) system. This 24-month project focuses on creating a secure communication system for critical infrastructure, telecommunications, defense, public administration, and financial institutions. The development includes low-cost single-photon detectors, trusted hardware modules, and an integra",
-  "link": "https://quantumcomputingreport.com/creotech-quantum-signs-pln-11-million-2-67-million-usd-contract-with-polish-agency-for-enterprise-development-for-hybrid-qkd-pqc-system/",
-  "published": "Sun, 06 Dec 2026 04:51:33 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796689258.4700272,
-  "id": "a36e61047764"
- },
- {
-  "title": "UK Government Awards Over £140 Million ($181.8 Million USD) Across 11 Quantum Computing Firms Under ProQure Phase 1",
-  "summary": "The UK government has awarded over £140 million to 11 quantum computing firms in Phase 1 of the ProQure program. This funding supports the development of prototype quantum computers, manufacturing scale-up, and independent evaluation across various qubit architectures. The program aims to establish standardized evaluation benchmarks and pave the way for future investment in large-scale fault-tolerant quantum computers. The post UK Government Awards Over £140 Million ($181.8 Million USD) Across 1",
-  "link": "https://quantumcomputingreport.com/uk-government-awards-over-140-million-181-8-million-usd-across-11-quantum-computing-firms-under-proqure-phase-1/",
-  "published": "Sun, 06 Dec 2026 04:13:24 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796689258.4700272,
-  "id": "e1e15bad7d7b"
- },
- {
-  "title": "UK Government and 10 Enterprise Partners Publish Quantum Growth Alliance Statement of Intent",
-  "summary": "The UK government has partnered with 10 major enterprises to form the Quantum Growth Alliance. This initiative, announced at London Tech Week in June 2026, aims to define industry use cases for quantum computing and aggregate demand requirements for quantum sensing, networking, and timing technologies. The alliance will publish initial priority areas and end-user specifications by summer 2027 to guide future public investment. The post UK Government and 10 Enterprise Partners Publish Quantum Gro",
-  "link": "https://quantumcomputingreport.com/uk-government-and-10-enterprise-partners-publish-quantum-growth-alliance-statement-of-intent/",
-  "published": "Sun, 06 Dec 2026 04:11:37 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796583840.713738,
-  "id": "ed6a3161ef00"
- },
- {
-  "title": "Aegiq Secures £14 Million ($18.2 Million USD) UK ProQure Contract to Build Rack-Scale Photonic Quantum Testbed",
-  "summary": "Aegiq secured a £14 million UK ProQure contract to build a rack-scale photonic quantum testbed, expanding on their previous system at the National Quantum Computing Centre. This project combines advanced photon sources and silicon photonics with a focus on integrating with high-performance computing. The testbed aims to validate quantum computing for various industries and prepare for future large-scale procurement. The post Aegiq Secures £14 Million ($18.2 Million USD) UK ProQure Contract to Bu",
-  "link": "https://quantumcomputingreport.com/aegiq-secures-14-million-18-2-million-usd-uk-proqure-contract-to-build-rack-scale-photonic-quantum-testbed/",
-  "published": "Sun, 06 Dec 2026 02:39:36 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796583840.713738,
-  "id": "518132c3dabb"
- },
- {
-  "title": "IQM Selected to Lead £14 Million ($18.2 Million USD) UK ProQure Consortium for Superconducting Quantum Testbed",
-  "summary": "IQM Quantum Computers Plc will lead the FabriQ consortium, a nine-member group, in developing a superconducting quantum computing testbed in the UK. This initiative is part of the UK government's ProQure program and is valued at £14 million ($18.2 million USD). This follows IQM's earlier selection to lead the SuperPilot consortium in Germany. The post IQM Selected to Lead £14 Million ($18.2 Million USD) UK ProQure Consortium for Superconducting Quantum Testbed appeared first on Quantum Computing",
-  "link": "https://quantumcomputingreport.com/iqm-selected-to-lead-14-million-18-2-million-usd-uk-proqure-consortium-for-superconducting-quantum-testbed/",
-  "published": "Sun, 06 Dec 2026 02:30:46 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796583840.713738,
-  "id": "4e13aef103f4"
- },
- {
-  "title": "Quantinuum Awarded UK ProQure Contract to Build Trapped-Ion Development Testbed with Nu Quantum and Riverlane",
-  "summary": "Quantinuum, in collaboration with Nu Quantum and Riverlane, has been awarded a UK ProQure contract to develop a trapped-ion quantum computing testbed. This project, part of the UK's quantum technologies commitment, will expand Quantinuum's UK R&D operations. The testbed will integrate technologies from all three companies to advance fault-tolerant quantum computing. The post Quantinuum Awarded UK ProQure Contract to Build Trapped-Ion Development Testbed with Nu Quantum and Riverlane appeared fir",
-  "link": "https://quantumcomputingreport.com/quantinuum-awarded-uk-proqure-contract-to-build-trapped-ion-development-testbed-with-nu-quantum-and-riverlane/",
-  "published": "Sun, 06 Dec 2026 02:11:21 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796583840.713738,
-  "id": "2d8cc93f3621"
- },
- {
-  "title": "planqc Announces First Stage of Series B Financing Co-Led by Scaleup Europe Fund, Artal Group, and Firgun Ventures",
-  "summary": "Planqc, a Munich-based quantum computing company, has secured its first Series B funding round co-led by Scaleup Europe Fund, Artal Group, and Firgun Ventures. This investment will fuel the company's manufacturing expansion and commercial growth into North America and Asia, following its recent entry into the UK market. The funding will also support public contracts for developing 100-qubit and 1,000-qubit systems, and advance planqc's commercial initiatives, including a cloud interface with SAP",
-  "link": "https://quantumcomputingreport.com/planqc-announces-first-stage-of-series-b-financing-co-led-by-scaleup-europe-fund-artal-group-and-firgun-ventures/",
-  "published": "Sun, 06 Dec 2026 01:52:10 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796583840.713738,
-  "id": "7fcf6f6a5db0"
- },
- {
-  "title": "Quantum Motion Wins £14 Million ($18.2 Million USD) UK ProQure Contract to Deploy Next-Generation Silicon Spin Quantum Computer at NQCC",
-  "summary": "Quantum Motion secured a £14 million ($18.2 million USD) contract to deploy a next-generation silicon quantum computer at the National Quantum Computing Centre (NQCC) in Harwell, UK, under the ProQure program. This project, involving partners like Phasecraft and Johnson Matthey, aims to benchmark applications in materials discovery, battery design, and chemical modeling. This marks Quantum Motion's second hardware deployment at NQCC and follows a significant financing round and expansion. The po",
-  "link": "https://quantumcomputingreport.com/quantum-motion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-deploy-next-generation-silicon-spin-quantum-computer-at-nqcc/",
-  "published": "Sun, 06 Dec 2026 01:37:18 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796583840.713738,
-  "id": "26ce96a3d954"
- },
- {
-  "title": "Rigetti Computing Research Shows QAOA Navigates Spin-Glass Optimization Landscapes Without Exploiting Classical Parisi Structure",
-  "summary": "Rigetti Computing's research demonstrates that the Quantum Approximate Optimization Algorithm (QAOA) can navigate complex spin-glass optimization landscapes without relying on classical Parisi structure, unlike specialized classical solvers. The study, supported by the U.S. Department of Energy, investigates how QAOA lowers problem energy with increasing circuit depth. Their findings suggest a unique trajectory for QAOA, reaching near-optimal energies before typical Parisi overlap geometry emerg",
-  "link": "https://quantumcomputingreport.com/rigetti-computing-research-shows-qaoa-navigates-spin-glass-optimization-landscapes-without-exploiting-classical-parisi-structure/",
-  "published": "Sun, 06 Dec 2026 01:25:14 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796583840.713738,
-  "id": "08d8da133732"
- },
- {
-  "title": "Rigetti Secures £8.5 Million ($11.04 Million USD) UK ProQure Contract to Deploy 108-Qubit Chiplet Testbed",
-  "summary": "Rigetti UK Limited secured an £8.5 million ($11.04 million USD) contract from the UK government's ProQure program to deploy a 108-qubit quantum computing testbed. This project aims to advance hardware scaling, benchmarking, and real-time quantum error correction. The initiative involves a six-member UK consortium and expands Rigetti's presence at the National Quantum Computing Centre. The post Rigetti Secures £8.5 Million ($11.04 Million USD) UK ProQure Contract to Deploy 108-Qubit Chiplet Testb",
-  "link": "https://quantumcomputingreport.com/rigetti-secures-8-5-million-11-04-million-usd-uk-proqure-contract-to-deploy-108-qubit-chiplet-testbed/",
-  "published": "Sun, 06 Dec 2026 01:10:58 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796583840.713738,
-  "id": "cee6bc390f61"
- },
- {
-  "title": "UK Backs 11 Firms With £140 Million to Build and Test Quantum Computers",
-  "summary": "Insider Brief PRESS RELEASE — Quantum technology is set to turbocharge reindustrialisation across the UK thanks to new backing for cutting-edge companies to deliver jobs, growth and opportunities. New funding announced today (Saturday 5 December) will back eleven firms with a share of £140 million to help turn cutting-edge quantum research into game-changing technology – […]",
-  "link": "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/",
-  "published": "Sat, 05 Dec 2026 15:44:43 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796583840.713738,
-  "id": "b9d6ae69d566"
- },
- {
-  "title": "Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million",
-  "summary": "Insider Brief PRESS RELEASE — Rigetti UK Limited, a wholly owned subsidiary of Rigetti Computing, Inc. (Nasdaq: RGTI) (“Rigetti” or the “Company”), a pioneer in full-stack quantum-classical computing, today announced that it was selected to participate in Phase 1 of ProQure, the UK’s government program delivered by Innovate UK, to accelerate the development, validation and […]",
-  "link": "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/",
-  "published": "Sat, 05 Dec 2026 15:39:11 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796583840.713738,
-  "id": "e8e65d6e9905"
  }
 ]

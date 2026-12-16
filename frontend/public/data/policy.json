@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T08:19:52+00:00",
+ "generated_at": "2026-12-16T04:57:04+00:00",
  "programs": [
   {
    "slug": "us-nqi",
@@ -403,7 +403,7 @@
    "stage": "reported",
    "summary": "Reauthorizes the National Quantum Initiative Act.",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3597",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "companies": []
   },
   {
@@ -422,7 +422,7 @@
    "stage": "reported",
    "summary": "House version of the reauthorization of the National Quantum Initiative Act.",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8462",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "companies": []
   },
   {
@@ -441,7 +441,7 @@
    "stage": "committee",
    "summary": "Expands DOE's quantum research program and reauthorizes the National Quantum Information Science Research Centers through FY2030.",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/579",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "companies": []
   },
   {
@@ -460,7 +460,7 @@
    "stage": "committee",
    "summary": "Sets up a public-private partnership to develop near-term quantum applications.",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3220",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "companies": []
   },
   {
@@ -479,7 +479,7 @@
    "stage": "committee",
    "summary": "Senate companion to H.R. 3220.",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1344",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "companies": []
   },
   {
@@ -498,11 +498,26 @@
    "stage": "committee",
    "summary": "Adds quantum technology to the Export-Import Bank's program on China and transformational exports.",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9585",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "companies": []
   }
  ],
  "federal_register": [
+  {
+   "id": "2026-25447",
+   "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+   "type": "Rule",
+   "subtype": "",
+   "abstract": "The Bureau of Industry and Security (BIS) is implementing a worldwide licensing requirement on certain critical quantum and semiconductor commodities, software, and technologies that are essential to U.S. national security--namely, large-scale helium refrigeration systems, cryogenic electronic computer design automation (Cryo-ECAD) software, ultra stable resonator cavities, and backside power delivery (BSPD) software and technology. To establish these controls, this interim final rule (IFR) adds four new Export Control Classification Numbers (ECCNs) to the Commerce Control List (CCL) and revises four existing ECCNs. This IFR amends the Export Administration Regulations (EAR) to ensure that the licensing requirements and policies are consistent with U.S. national security concerns related to these critical quantum and semiconductor technologies. BIS solicits public comments on these actions.",
+   "date": "2026-12-15",
+   "agencies": [
+    "Commerce Department",
+    "Industry and Security Bureau"
+   ],
+   "citation": "91 FR 82664",
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+   "companies": []
+  },
   {
    "id": "2026-24372",
    "title": "Request for Information Regarding Information Technology Exams",
