@@ -1,5 +1,105 @@
 [
  {
+  "title": "Mesa Quantum Receives $2.1 Million Award to Develop Quantum-Optimised VCSELs",
+  "summary": "Insider Brief Mesa Quantum has received a $2.1 million Direct-to-Phase-II SBIR award from the Office of the Under Secretary of War for Research & Engineering to develop quantum-optimised VCSELs. The 30-month programme will cover the design, fabrication, testing and qualification of application-specific lasers for atomic clocks, magnetometers and other chip-scale quantum sensors. Mesa Quantum plans […]",
+  "link": "https://thequantuminsider.com/2026/12/16/mesa-quantum-2-1-million-award-quantum-optimised-vcsels/",
+  "published": "Wed, 16 Dec 2026 17:27:21 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797451821.7065063,
+  "id": "9ac22ddca8d3"
+ },
+ {
+  "title": "BTQ and DAOU DATA Sign Term Sheet for MIMIQ Distribution in South Korea",
+  "summary": "Insider Brief BTQ Technologies has signed a binding term sheet with South Korea’s DAOU DATA for exclusive distribution of its MIMIQ quantum emulation platform and a proposed joint venture in Seoul. The agreement includes minimum financial commitments to BTQ totalling US$8.5 million across the partnership’s second and third years, subject to definitive agreements. The proposed […]",
+  "link": "https://thequantuminsider.com/2026/12/16/btq-daou-data-term-sheet-mimiq-distribution-south-korea/",
+  "published": "Wed, 16 Dec 2026 13:33:28 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797451821.7065063,
+  "id": "c1660a27c9e0"
+ },
+ {
+  "title": "SEALSQ Agrees to $150 Million Registered Direct Offering",
+  "summary": "Insider Brief SEALSQ has entered into an agreement with institutional investors for a $150 million registered direct offering of ordinary shares or pre-funded warrants. The offering covers 50 million securities at $3 per share, while existing Class D Warrants will have their exercise price reduced from $9.25 to $5.60 upon closing. SEALSQ plans to use […]",
+  "link": "https://thequantuminsider.com/2026/12/16/sealsq-announces-150-million-registered-direct-offering/",
+  "published": "Wed, 16 Dec 2026 13:26:02 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797451821.7065063,
+  "id": "6ddba4bdb426"
+ },
+ {
+  "title": "Xanadu Releases PennyLane 2.0 for Fault-Tolerant Quantum Computing",
+  "summary": "Insider Brief Xanadu has released PennyLane 2.0 in open beta, adding updated tools for quantum resource estimation, compilation and the development of fault-tolerant quantum programs. The company says PennyLane 2.0 can compile substantially larger quantum programs in approximately three minutes on a standard laptop, compared with several hours for an earlier version. The release integrates […]",
+  "link": "https://thequantuminsider.com/2026/12/16/xanadu-releases-pennylane-2-fault-tolerant-quantum-computing/",
+  "published": "Wed, 16 Dec 2026 13:19:28 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797451821.7065063,
+  "id": "5b80e8794a6a"
+ },
+ {
+  "title": "QuantumCT Purchases a D-Wave Gate-Model Quantum Computer for $15M",
+  "summary": "Insider Brief QuantumCT has purchased a D-Wave gate-model quantum computer for $15 million, becoming the company’s first customer for its gate-model systems. D-Wave has completed its first 17-qubit gate-model system, which is now operational and undergoing benchmarking of error-detected and error-corrected operations. The system will be deployed and maintained in New Haven, Connecticut, where QuantumCT […]",
+  "link": "https://thequantuminsider.com/2026/12/16/quantumct-buys-dwave-gate-model-quantum-computer-15-million/",
+  "published": "Wed, 16 Dec 2026 13:14:07 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797451821.7065063,
+  "id": "003fe1d60462"
+ },
+ {
+  "title": "SemiQon Secures Exclusive Rights to VTT’s Chip-Scale Cooling Technology",
+  "summary": "Insider Brief SemiQon has secured exclusive commercialisation rights to VTT’s patented solid-state, chip-scale electrical cooling technology and related know-how. The technology generates cooling directly at the chip using electrical methods, with the aim of reducing reliance on large cryogenic systems and scarce refrigerants. Following successful laboratory demonstrations, SemiQon is working to develop a commercial solution […]",
+  "link": "https://thequantuminsider.com/2026/12/16/semiqon-exclusive-rights-vtt-chip-scale-cooling-technology/",
+  "published": "Wed, 16 Dec 2026 13:07:08 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797451821.7065063,
+  "id": "e6e57995e6d1"
+ },
+ {
+  "title": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers",
+  "summary": "Insider Brief QphoX raised €25 million ($29 million) in a Series A funding round co-led by Wind Capital and Santander Climate Fund to advance optical interconnects for distributed quantum computing. The company’s quantum transducer converts microwave photons into optical photons, enabling quantum processors to communicate over optical fiber, and is already in use by IBM […]",
+  "link": "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
+  "published": "Wed, 16 Dec 2026 13:05:00 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797451821.7065063,
+  "id": "e5578fa31f65"
+ },
+ {
+  "title": "MemStera Raises €2.5 Million to Build Photonic Memory Technology",
+  "summary": "Insider Brief Dutch startup MemStera raised €2.5 million in pre-seed funding led by Positron Ventures to advance its photonic memory technology for AI and high-performance computing toward a pilot planned for late 2027. The technology uses light to read and write magnetic data bits, eliminating the need for optical-to-electrical conversion and allowing data to be […]",
+  "link": "https://thequantuminsider.com/2026/12/16/memstera-raises-e2-5-million-to-build-photonic-memory-technology/",
+  "published": "Wed, 16 Dec 2026 12:55:19 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797451821.7065063,
+  "id": "24e7cd21ad9b"
+ },
+ {
+  "title": "SQC Partners with Maybell Quantum on Cryogenic Cooling Infrastructure",
+  "summary": "Insider Brief Silicon Quantum Computing (SQC) has partnered with Maybell Quantum to deploy its ColdCloud cryogenic cooling platform at SQC’s Sydney facility in 2027. The system will provide centralised cryogenic cooling power distributed across independent nodes, allowing SQC to expand cooling capacity as its quantum processors develop. The partnership supports SQC’s broader plan to develop […]",
+  "link": "https://thequantuminsider.com/2026/12/16/sqc-maybell-quantum-cryogenic-cooling-infrastructure/",
+  "published": "Wed, 16 Dec 2026 09:46:36 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797451821.7065063,
+  "id": "8969101ad220"
+ },
+ {
+  "title": "Sonicium Publishes Technical Paper on Its Cloud Quantum Randomness Service",
+  "summary": "Insider Brief Sonicium Quantum Lab has published an open arXiv preprint documenting the technical methods behind its cloud quantum randomness service, Sonicium Entropy. The paper reports entropy assessments on IBM Heron processors, including 0.853 bits per sample on ibm_marrakesh and a median of 0.839 bits per sample across 135 channels on ibm_fez. The authors report […]",
+  "link": "https://thequantuminsider.com/2026/12/16/sonicium-quantum-lab-technical-paper-quantum-randomness-service/",
+  "published": "Wed, 16 Dec 2026 09:39:22 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797451821.7065063,
+  "id": "6f1821331550"
+ },
+ {
   "title": "BTQ Technologies Announces Closing of US$30 Million Registered Direct Offering",
   "summary": "Insider Brief BTQ Technologies has closed a US$30 million registered direct offering with institutional investors. The offering includes 15,748,031 common shares and warrants to purchase up to an additional 15,748,031 shares. BTQ plans to use the proceeds for product development, commercialisation, sales, strategic investments, intellectual property and working capital. PRESS RELEASE — BTQ Technologies Corp. […]",
   "link": "https://thequantuminsider.com/2026/12/15/btq-technologies-closes-us30-million-share-offering/",
@@ -16,7 +116,7 @@
   "published": "Tue, 15 Dec 2026 18:33:17 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797397017.566647,
+  "fetched_at": 1797451821.7065063,
   "id": "1e6dceb61d34"
  },
  {
@@ -36,7 +136,7 @@
   "published": "Tue, 15 Dec 2026 18:17:47 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797397017.566647,
+  "fetched_at": 1797451821.7065063,
   "id": "b85275da6d2e"
  },
  {
@@ -66,7 +166,7 @@
   "published": "Tue, 15 Dec 2026 18:00:49 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797397017.566647,
+  "fetched_at": 1797451821.7065063,
   "id": "662bdbda18a0"
  },
  {
@@ -76,7 +176,7 @@
   "published": "Tue, 15 Dec 2026 17:18:05 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797397017.566647,
+  "fetched_at": 1797451821.7065063,
   "id": "70a8975a966c"
  },
  {
@@ -86,7 +186,7 @@
   "published": "Tue, 15 Dec 2026 17:17:33 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797397017.566647,
+  "fetched_at": 1797451821.7065063,
   "id": "8fc122cbc1a1"
  },
  {
@@ -96,7 +196,7 @@
   "published": "Tue, 15 Dec 2026 16:19:17 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797397017.566647,
+  "fetched_at": 1797451821.7065063,
   "id": "663659c6c4bd"
  },
  {
@@ -176,7 +276,7 @@
   "published": "Tue, 15 Dec 2026 06:13:17 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797397017.566647,
+  "fetched_at": 1797451821.7065063,
   "id": "c806ed480359"
  },
  {
@@ -186,7 +286,7 @@
   "published": "Tue, 15 Dec 2026 05:56:54 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797397017.566647,
+  "fetched_at": 1797451821.7065063,
   "id": "89f4c87124f9"
  },
  {
@@ -196,7 +296,7 @@
   "published": "Tue, 15 Dec 2026 04:40:37 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797397017.566647,
+  "fetched_at": 1797451821.7065063,
   "id": "dc86787cf3dd"
  },
  {
@@ -206,7 +306,7 @@
   "published": "Tue, 15 Dec 2026 04:21:44 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797397017.566647,
+  "fetched_at": 1797451821.7065063,
   "id": "608430961920"
  },
  {
@@ -1386,7 +1486,7 @@
   "published": "Tue, 08 Dec 2026 11:00:06 -0500",
   "source": "NSF",
   "category": "Government",
-  "fetched_at": 1797397017.566647,
+  "fetched_at": 1797451821.7065063,
   "id": "19822e3e91a1"
  },
  {
@@ -1898,105 +1998,5 @@
   "category": "Research",
   "fetched_at": 1796689258.4700272,
   "id": "f4e94e220ba6"
- },
- {
-  "title": "SNAP: a global synthesis protocol for quantum circuits",
-  "summary": "arXiv:2612.06657v1 Announce Type: new Abstract: In fault-tolerant quantum computation, one often needs to synthesize arbitrary single-qubit rotations into a discrete gate set such as Clifford+T. It is commonly stated in the literature that these rotations are costly, especially when they need to be approximated to high precision. We introduce a synthesis method that can substantially reduce the cost of rotations for many applications of interest, such as state preparation and Trotterized time ev",
-  "link": "https://arxiv.org/abs/2612.06657",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "9debf3f3d8e5"
- },
- {
-  "title": "Structural blind spots and certified logical risk in postselected quantum decoding",
-  "summary": "arXiv:2612.06668v1 Announce Type: new Abstract: A local decoder can assign zero error probability to a wrong logical prediction. At fixed syndrome, the interior class is unique exactly when $\\ker H_U\\subseteq\\ker L_U$. Minimum fault weights determine the low-noise limit of conditional failure. Canonical recomposition gives simultaneous risk bounds for multiple local solvers. In three-round surface memory, $R_5/R_7\\ge 2.90$ at equal acceptance for three rules at p=0.0005. We study standard predic",
-  "link": "https://arxiv.org/abs/2612.06668",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "4a396499e4bb"
- },
- {
-  "title": "A nonlinear lower bound of concurrence induced by conical 2-designs",
-  "summary": "arXiv:2612.06679v1 Announce Type: new Abstract: We derive a nonlinear lower bound for concurrence based on conical 2-designs. We prove that, for any bipartite state, our lower bound is tighter than several existing lower bounds. Moreover, the bound is independent of the choice of conical 2-designs, and it can be experimentally accessed without full state reconstruction via quantum measurements constituting conical 2-designs.",
-  "link": "https://arxiv.org/abs/2612.06679",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "18265917df5a"
- },
- {
-  "title": "Engineering Bright Nonclassical Steady States through Occupation-Selective Transport",
-  "summary": "arXiv:2612.06688v1 Announce Type: new Abstract: Maintaining a bright quantum field through continuous excitation and dissipation requires controlling the fluctuations introduced by the very processes that sustain it. We develop a theory of occupation-selective dissipative transport that separates the physical mechanisms responsible for number squeezing and localization in Fock space. While occupation-dependent pair injection can suppress number fluctuations, the concentration of population aroun",
-  "link": "https://arxiv.org/abs/2612.06688",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "a39fdc3157cf"
- },
- {
-  "title": "The Information Cost of Generalization in Quantum Learning of Cyclic Thresholds",
-  "summary": "arXiv:2612.06689v1 Announce Type: new Abstract: We determine the exact finite-sample information optimum for proper learners of noiseless cyclic thresholds on $2L$ points with uniform inputs, at a prescribed expected population risk. The information cost is the expected relative entropy of the prediction law to a uniform reference. As $m\\to\\infty$ with $L/m^2\\to\\infty$, the expected training--test gap and the excess cost over a predictor that knows the target both decrease as $m^{-2}$ at fixed e",
-  "link": "https://arxiv.org/abs/2612.06689",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "e93b007dcb2d"
- },
- {
-  "title": "Wide-field Quantum Imaging with Undetected Photons Using Bright Squeezed Vacuum",
-  "summary": "arXiv:2612.06783v1 Announce Type: new Abstract: Quantum imaging with undetected photons (QIUP) has attracted considerable attention, in part because of its seemingly counterintuitive properties. Early work on QIUP was limited to the use of weak pumping, where the light generated by the nonlinear interaction consists of individual photon pairs. At stronger pumping the generated light constitutes bright squeezed vacuum, which has very different statistical properties. We present laboratory results",
-  "link": "https://arxiv.org/abs/2612.06783",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "ee4759592ec5"
- },
- {
-  "title": "Optimal Control of Spin Qubit Shuttling in Silicon Devices",
-  "summary": "arXiv:2612.06832v1 Announce Type: new Abstract: Scalable silicon quantum processors require coherent connections between spatially separated qubits, and spin qubit shuttling offers a promising means of transmitting quantum information. However, current shuttling schemes based on adiabatic control are often limited by nonadiabatic excitations and spin decoherence during shuttling, so an approach that combines local adiabatic control with optimization of the final spin fidelity is highly desirable",
-  "link": "https://arxiv.org/abs/2612.06832",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "b86219ed0fc6"
- },
- {
-  "title": "Agent Is All You Need: An Adaptive Learner for Code Distance Certification at Scale",
-  "summary": "arXiv:2612.06857v1 Announce Type: new Abstract: Code distance quantifies the protection provided by a quantum error-correcting code, yet computing it exactly is NP-hard in general. For large quantum low-density parity-check codes, exact distances often remain unresolved. We introduce a language-model agent that analyzes code structures to design and implement tailored algorithms on the fly, reformulating both search strategies and pruning rules for each code. Across 30 codes with up to 32,768 qu",
-  "link": "https://arxiv.org/abs/2612.06857",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "3683de8a0e3d"
- },
- {
-  "title": "More on the cancellation controversy in the time-dependent Aharonov-Bohm effect",
-  "summary": "arXiv:2612.07025v1 Announce Type: new Abstract: Whether the time-dependent Aharonov-Bohm (AB) effect ever exists or not has been a subject of long-standing debate. What makes the problem difficult is the complicated function of the induced electric field generated by the time-dependent magnetic field. Based on the 4-dimensional Stokes theorem, Singleton et al. claim that the effect of the induced electric field precisely cancels the time-dependent part of the AB phase shift. On the other hand, i",
-  "link": "https://arxiv.org/abs/2612.07025",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "7bd4d22fab0f"
- },
- {
-  "title": "SynQBench: Hardware-Grounded Synthetic Benchmarks for Neural Quantum Error Correction Decoders",
-  "summary": "arXiv:2612.07034v1 Announce Type: new Abstract: Neural decoders for quantum error correction (QEC) rely heavily on synthetic data for both training and evaluation. However, the field currently lacks standardized, hardware-grounded benchmarks. Consequently, existing studies commonly depend on custom datasets with simplified noise assumptions, compromising the data quality and limiting the hardware relevance of resulting conclusions. In this work, we introduce SynQBench, a hardware-grounded synthe",
-  "link": "https://arxiv.org/abs/2612.07034",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "d2baed979293"
  }
 ]
