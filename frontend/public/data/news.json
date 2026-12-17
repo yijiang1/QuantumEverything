@@ -1,5 +1,145 @@
 [
  {
+  "title": "Chattanooga Quantum Collaborative Launches Quantum Power Prize",
+  "summary": "Insider Brief The Chattanooga Quantum Collaborative and The Company Lab have launched The Quantum Power Prize, a competition inviting teams to develop quantum-enabled solutions for energy industry challenges. The competition will focus on three tracks: grid security, grid optimisation and grid forecasting, with a total prize pool of $100,000 in cash and quantum computing credits. […]",
+  "link": "https://thequantuminsider.com/2026/12/17/chattanooga-quantum-collaborative-quantum-power-prize/",
+  "published": "Thu, 17 Dec 2026 14:31:05 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797527146.3876362,
+  "id": "437ce8b599d5"
+ },
+ {
+  "title": "Peter Shor Joins QuSecure’s Scientific Advisory Board as PQC Migration Accelerates",
+  "summary": "Insider Brief QuSecure has appointed MIT mathematician Peter Shor, known for Shor’s algorithm, to its newly formed Scientific Advisory Board. Shor will advise the company on developments in quantum computing and cryptanalysis, including quantum error correction, fault tolerance and advances that could affect the resources needed to break current cryptography. The appointment comes as the […]",
+  "link": "https://thequantuminsider.com/2026/12/17/peter-shor-joins-qusecure-scientific-advisory-board/",
+  "published": "Thu, 17 Dec 2026 14:21:47 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797527146.3876362,
+  "id": "7aab01c20308"
+ },
+ {
+  "title": "Northwest Quantum Nexus and PNWER Sign Two-Year Quantum Partnership",
+  "summary": "Insider Brief The Northwest Quantum Nexus (NQN) and the Pacific Northwest Economic Region (PNWER) have signed a two-year MoU to coordinate quantum technology development across the Pacific Northwest and Western Canada. The agreement covers joint funding efforts, cross-border collaboration between research, industry and government partners, and shared workshops and regional summits. Their planned 2027 activities […]",
+  "link": "https://thequantuminsider.com/2026/12/17/northwest-quantum-nexus-pnwer-two-year-partnership/",
+  "published": "Thu, 17 Dec 2026 12:53:58 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797527146.3876362,
+  "id": "463716fec669"
+ },
+ {
+  "title": "Megazone Cloud and Singularity Quantum Plan Quantum Test Infrastructure in South Korea",
+  "summary": "Insider Brief Megazone Cloud has signed an MoU with U.S.-based Singularity Quantum to develop quantum computing and quantum AI test infrastructure for South Korean companies. The planned infrastructure will include quantum processing units and quantum emulators, with both companies seeking pilot projects in manufacturing, finance and pharmaceuticals. The partnership also covers hardware and software R&D, […]",
+  "link": "https://thequantuminsider.com/2026/12/17/megazone-cloud-singularity-quantum-computing-mou/",
+  "published": "Thu, 17 Dec 2026 12:42:04 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797527146.3876362,
+  "id": "e7361c6f84b0"
+ },
+ {
+  "title": "Ten Years After AlphaGo, Moth Turns Go Into a Test for Quantum Computers",
+  "summary": "Insider Brief Moth has run its quantum-assisted Go-playing system on Quantinuum’s Helios and IBM’s Nighthawk r2, using quantum processors to help a classical AI system evaluate the board. In a test involving 81 qubits and 2,464 two-qubit operations, Helios reproduced a classically calculated map of the board’s influence with an average deviation of 2.5 percentage […]",
+  "link": "https://thequantuminsider.com/2026/12/17/ten-years-after-alphago-moth-turns-go-into-a-test-for-quantum-computers/",
+  "published": "Thu, 17 Dec 2026 11:56:50 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797527146.3876362,
+  "id": "90a2963174fc"
+ },
+ {
+  "title": "Spin Qubit Pioneer Daniel Loss Joins Qifrost as Scientific Advisor",
+  "summary": "Insider Brief Qifrost has appointed Daniel Loss, a pioneer of semiconductor spin-qubit quantum computing, as its scientific advisor. Loss and David DiVincenzo proposed using the spin of a single electron confined in a semiconductor quantum dot as a qubit in 1997, laying the groundwork for spin-qubit quantum computing. Qifrost is developing QELVIN, cryogenic control and […]",
+  "link": "https://thequantuminsider.com/2026/12/17/spin-qubit-pioneer-daniel-loss-joins-qifrost-as-scientific-advisor/",
+  "published": "Thu, 17 Dec 2026 10:21:20 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797527146.3876362,
+  "id": "4f331504a57d"
+ },
+ {
+  "title": "Quantum Logic Raises €1.1 Million to Develop Cryogenic Quantum Electronics",
+  "summary": "Insider Brief Quantum Logic has raised €1.1 million in pre-seed funding to develop cryogenic radio-frequency electronics for quantum computing systems. The funding will support team expansion, a proof-of-concept technology demonstrator and initial work with customers. Its first product, a cryogenic demultiplexer, aims to route control signals for up to 100 qubits through a single line, […]",
+  "link": "https://thequantuminsider.com/2026/12/17/quantum-logic-raises-1-1-million-pre-seed-funding/",
+  "published": "Thu, 17 Dec 2026 09:39:20 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797527146.3876362,
+  "id": "194bb1ce0712"
+ },
+ {
+  "title": "BAE Systems Backs Fortaegis as AI and Quantum Risks Reshape Defense Security",
+  "summary": "Insider Brief BAE Systems and Fortaegis Technologies have signed a partnership agreement to integrate Secure Compute technology into defense platforms, including autonomous systems and tactical networks. Fortaegis’ architecture uses unique silicon fingerprints to provide security across hardware and software as AI-enabled cyber threats and quantum computing emerge. BAE Systems will invest in Fortaegis through its […]",
+  "link": "https://thequantuminsider.com/2026/12/17/bae-systems-backs-fortaegis-as-ai-and-quantum-risks-reshape-defense-security/",
+  "published": "Thu, 17 Dec 2026 09:34:40 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797527146.3876362,
+  "id": "3e0a6284d459"
+ },
+ {
+  "title": "SEEQC and Great Sky Partner on Superconducting Neuromorphic Chips",
+  "summary": "Insider Brief SEEQC has signed a commercial foundry services agreement with Great Sky to prototype superconducting neuromorphic chips for AI computing applications. Great Sky will use SEEQC‘s superconducting foundry to develop chips based on an architecture designed to process and store information using artificial neurons and synapses. The companies are also exploring applications in quantum […]",
+  "link": "https://thequantuminsider.com/2026/12/17/seeqc-great-sky-foundry-agreement-ai-chip-prototyping/",
+  "published": "Thu, 17 Dec 2026 09:31:23 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797527146.3876362,
+  "id": "05732318f9d7"
+ },
+ {
+  "title": "ORCA Computing Raises £32 Million in Series B Funding",
+  "summary": "Insider Brief ORCA Computing has raised £32 million in Series B funding to expand its photonic quantum computing business and meet demand from enterprise data centres. The company has appointed former Sharp executive Graham Cairns as Chief Technology Officer, where he will lead R&D and product engineering. The funding will support further deployments of ORCA’s […]",
+  "link": "https://thequantuminsider.com/2026/12/17/orca-computing-raises-32-million-series-b-funding/",
+  "published": "Thu, 17 Dec 2026 09:07:09 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797527146.3876362,
+  "id": "cc3b333bbd9c"
+ },
+ {
+  "title": "QphoX Raises €25 Million ($25M USD) Series A for Optical Quantum Interconnects",
+  "summary": "Delft-based QphoX has closed a €25 million ($29 million USD at the time of closing) Series A funding round co-led by Wind Capital and Santander Climate Fund. QphoX develops single-photon quantum interfaces that bridge microwave, optical, and telecom frequencies. Its primary hardware product, a quantum transducer, converts single microwave photons into single optical photons, allowing separate quantum processing units (QPUs) to be linked via standard optical fiber. The post QphoX Raises €25 Milli",
+  "link": "https://quantumcomputingreport.com/qphox-raises-e25-million-25m-usd-series-a-for-optical-quantum-interconnects/",
+  "published": "Thu, 17 Dec 2026 04:21:11 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797527146.3876362,
+  "id": "0c32b458535c"
+ },
+ {
+  "title": "planqc UK Leads Nearly £14 Million ($17.9M USD) ProQure Consortium to Construct 1,000-Qubit Ytterbium-171 Neutral-Atom Testbed",
+  "summary": "planqc UK, in consortium with Phasecraft and researchers from the University of Cambridge, has been selected for a nearly £14 million ($17.9M USD) contract under the UK Government’s ProQure – Scaling UK Quantum Computing programme to construct and operate a full-stack neutral-atom quantum computing testbed in Cambridge containing at least 1,000 physical qubits. The post planqc UK Leads Nearly £14 Million ($17.9M USD) ProQure Consortium to Construct 1,000-Qubit Ytterbium-171 Neutral-Atom Testbed ",
+  "link": "https://quantumcomputingreport.com/planqc-uk-leads-nearly-14-million-17-9m-usd-proqure-consortium-to-construct-1000-qubit-ytterbium-171-neutral-atom-testbed/",
+  "published": "Thu, 17 Dec 2026 03:47:28 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797527146.3876362,
+  "id": "f4a825a74f6c"
+ },
+ {
+  "title": "U.S. Bureau of Industry and Security Implements Worldwide Export Controls on Four Quantum and Semiconductor Technologies",
+  "summary": "The U.S. Department of Commerce’s Bureau of Industry and Security (BIS) has published an interim final rule amending 15 CFR Parts 736, 740, 742, 772, and 774 to establish worldwide export, reexport, and in-country transfer licensing requirements for four quantum and semiconductor technology categories. The post U.S. Bureau of Industry and Security Implements Worldwide Export Controls on Four Quantum and Semiconductor Technologies appeared first on Quantum Computing Report .",
+  "link": "https://quantumcomputingreport.com/u-s-bureau-of-industry-and-security-implements-worldwide-export-controls-on-four-quantum-and-semiconductor-technologies/",
+  "published": "Thu, 17 Dec 2026 01:09:41 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797527146.3876362,
+  "id": "9ef8528edf18"
+ },
+ {
+  "title": "QuantumCT Enters $15 Million Purchase Agreement for D-Wave Dual-Rail Gate-Model Quantum Computer",
+  "summary": "QuantumCT, a Connecticut-based public-private partnership supported by the University of Connecticut, Yale University, and the Connecticut Department of Economic and Community Development, entered a $15 million purchase agreement with D-Wave Quantum Inc. for a gate-model quantum computer. The post QuantumCT Enters $15 Million Purchase Agreement for D-Wave Dual-Rail Gate-Model Quantum Computer appeared first on Quantum Computing Report .",
+  "link": "https://quantumcomputingreport.com/quantumct-enters-15-million-purchase-agreement-for-d-wave-dual-rail-gate-model-quantum-computer/",
+  "published": "Thu, 17 Dec 2026 00:12:47 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797527146.3876362,
+  "id": "aaae34573ca5"
+ },
+ {
   "title": "Mesa Quantum Receives $2.1 Million Award to Develop Quantum-Optimised VCSELs",
   "summary": "Insider Brief Mesa Quantum has received a $2.1 million Direct-to-Phase-II SBIR award from the Office of the Under Secretary of War for Research & Engineering to develop quantum-optimised VCSELs. The 30-month programme will cover the design, fabrication, testing and qualification of application-specific lasers for atomic clocks, magnetometers and other chip-scale quantum sensors. Mesa Quantum plans […]",
   "link": "https://thequantuminsider.com/2026/12/16/mesa-quantum-2-1-million-award-quantum-optimised-vcsels/",
@@ -116,7 +256,7 @@
   "published": "Tue, 15 Dec 2026 18:33:17 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797451821.7065063,
+  "fetched_at": 1797527146.3876362,
   "id": "1e6dceb61d34"
  },
  {
@@ -136,7 +276,7 @@
   "published": "Tue, 15 Dec 2026 18:17:47 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797451821.7065063,
+  "fetched_at": 1797527146.3876362,
   "id": "b85275da6d2e"
  },
  {
@@ -166,7 +306,7 @@
   "published": "Tue, 15 Dec 2026 18:00:49 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797451821.7065063,
+  "fetched_at": 1797527146.3876362,
   "id": "662bdbda18a0"
  },
  {
@@ -176,7 +316,7 @@
   "published": "Tue, 15 Dec 2026 17:18:05 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797451821.7065063,
+  "fetched_at": 1797527146.3876362,
   "id": "70a8975a966c"
  },
  {
@@ -186,7 +326,7 @@
   "published": "Tue, 15 Dec 2026 17:17:33 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797451821.7065063,
+  "fetched_at": 1797527146.3876362,
   "id": "8fc122cbc1a1"
  },
  {
@@ -196,7 +336,7 @@
   "published": "Tue, 15 Dec 2026 16:19:17 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797451821.7065063,
+  "fetched_at": 1797527146.3876362,
   "id": "663659c6c4bd"
  },
  {
@@ -1486,7 +1626,7 @@
   "published": "Tue, 08 Dec 2026 11:00:06 -0500",
   "source": "NSF",
   "category": "Government",
-  "fetched_at": 1797451821.7065063,
+  "fetched_at": 1797527146.3876362,
   "id": "19822e3e91a1"
  },
  {
@@ -1858,145 +1998,5 @@
   "category": "Research",
   "fetched_at": 1796689258.4700272,
   "id": "bc407743d9b2"
- },
- {
-  "title": "Circuit-dependent noise induces a non-variational bias in energy estimation on quantum computers",
-  "summary": "arXiv:2612.06436v1 Announce Type: new Abstract: Expectation-value-based quantum algorithms often rely on the variational principle, which bounds the energy of any quantum state from below by the ground-state energy. When a Hamiltonian is measured term by term with different circuits, circuit-dependent noise can break this bound. Using noise models and a superconducting quantum processor, we show that the resulting non-variational bias is controlled by the inhomogeneity of the noise across measur",
-  "link": "https://arxiv.org/abs/2612.06436",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "1dc17409e508"
- },
- {
-  "title": "Stochastic Decoding of Quantum LDPC Codes",
-  "summary": "arXiv:2612.06457v1 Announce Type: new Abstract: Stochastic low-density parity-check (LDPC) decoding has traditionally been developed as a low-complexity approximation of belief propagation (BP). We introduce flat tracking forecast memory (FTFM) for stochastic decoders, reversing that presumed relationship: a stochastic decoder with one-bit messages can substantially outperform BP in decoding quantum low-density parity-check (qLDPC) codes. We show that a tree-based tracking forecast memory (TFM) ",
-  "link": "https://arxiv.org/abs/2612.06457",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "4e6ba29e60b8"
- },
- {
-  "title": "Approaching Tsirelson's Bound on Ising Half-Chains Near Criticality",
-  "summary": "arXiv:2612.06468v1 Announce Type: new Abstract: At the critical field strength of the transverse-field quantum Ising chain, the ground-state supremum of the Clauser--Horne--Shimony--Holt (CHSH) expectation on complementary half-chains is known to equal Tsirelson's bound $2\\sqrt2$. Our aim is to bound the number of spins next to the cut that each observer needs to control to resolve the difference between $2\\sqrt2$ and the optimal half-chain expectation. Approaching criticality from the disordere",
-  "link": "https://arxiv.org/abs/2612.06468",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "ca90e1d22441"
- },
- {
-  "title": "Counting Quantum Emitters by Spatial Number and Brightness Analysis",
-  "summary": "arXiv:2612.06470v1 Announce Type: new Abstract: Determining the number of quantum emitters in an ensemble is essential for optimizing fabrication processes and for ensemble-based quantum technologies, yet existing approaches either fail beyond a few emitters or require external calibration. Inspired by Number and Brightness (N&B) analysis in fluorescence microscopy, we introduce spatial N&B (sN&B) to estimate the number of solid-state quantum emitters without an absolute single-emitter brightnes",
-  "link": "https://arxiv.org/abs/2612.06470",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "63bc54bd1f22"
- },
- {
-  "title": "Efficient estimation and verification of quantum properties by stopping early",
-  "summary": "arXiv:2612.06471v1 Announce Type: new Abstract: Accurately estimating properties of complex quantum systems with minimal resources is essential for quantum computing. In applications that require a prescribed accuracy and failure probability, preallocating a fixed number of shots based on universal concentration bounds can lead to excess sampling. Using recent statistical techniques for confidence sequences, which generalize confidence intervals to be valid uniformly over time, we introduce adap",
-  "link": "https://arxiv.org/abs/2612.06471",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "a88bad3c1c26"
- },
- {
-  "title": "Continuum scattering from discrete networks",
-  "summary": "arXiv:2612.06485v1 Announce Type: new Abstract: In this paper, we show that the most general unitary S-matrix for scattering of a 1D non-relativistic particle with arbitrary many input/output channels (or polarizations) can be obtained from a simple class of discrete models. First, we describe the most general self-adjoint Hamiltonian for a Hilbert space that is the direct sum of $N$ semi-infinite free non-relativistic particle systems and an arbitrary central Hilbert space to which these leads ",
-  "link": "https://arxiv.org/abs/2612.06485",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "f163d6c2b3cc"
- },
- {
-  "title": "Quantum Trust",
-  "summary": "arXiv:2612.06519v1 Announce Type: new Abstract: Social interactions ensure trust through signals and mechanisms such as escrows, contracts, voting protocols, and encrypted messages. Unfortunately, information disclosed during these interactions remains retrievable due to leaked keys, dishonest participants, or being hacked by clever algorithms or quantum computers. To improve trust in such situations, we introduce quantum mechanisms that permanently destroy the intermediate information used to d",
-  "link": "https://arxiv.org/abs/2612.06519",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "971dcf0d06f8"
- },
- {
-  "title": "VQuEST: A Benchmarking Protocol for Optimizing Quantum Circuit Compilation",
-  "summary": "arXiv:2612.06541v1 Announce Type: new Abstract: Evaluating quantum circuit optimizers on noisy hardware is confounded by calibration drift, differences in qubit placement, and gates added by routing. Here, we introduce VQuEST, a five-step, same-job hardware benchmarking protocol that verifies every output circuit, quantifies gate counts with open-source tools, executes the jobs on hardware, separates the measured gain by stage, and tests how well a per-gate error model fitted to the baseline pre",
-  "link": "https://arxiv.org/abs/2612.06541",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "b63a9ab1dc53"
- },
- {
-  "title": "Quantum sensing with two-qubit beat revivals: Tunable sensitivity via residual detuning",
-  "summary": "arXiv:2612.06561v1 Announce Type: new Abstract: We analyze a quantum clock formed by two resonantly coupled qubits with the anisotropic exchange interaction $\\hbar g\\,\\sigma_{1x}\\sigma_{2y}$. The counter-rotating piece of the coupling retains a residual detuning $f=\\omega/g$ even when the qubits are tuned to resonance. The single-qubit inversion then exhibits an exact two-frequency beat whose envelope period $\\tau_p(f)$ depends only on this residual detuning. Differentiating the exact amplitudes",
-  "link": "https://arxiv.org/abs/2612.06561",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "8a2ced497b73"
- },
- {
-  "title": "Resolution of the BB84 bound-secrecy problem and exact limits of classical key distillation",
-  "summary": "arXiv:2612.06566v1 Announce Type: new Abstract: With two-way classical post-processing, BB84 gives a secret key up to a bit-error rate of 20%, while the underlying state stays entangled up to 25%. Whether a cleverer classical protocol can close this gap has been open for more than two decades. We prove that none can. More generally, we show that repetition-code advantage distillation is optimal among all classical protocols in two settings. The first is every qubit source produced by a Pauli cha",
-  "link": "https://arxiv.org/abs/2612.06566",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "e8582b057048"
- },
- {
-  "title": "Exploiting Pauli Commutation Don't-Cares for Global Clifford+T Optimization",
-  "summary": "arXiv:2612.06602v1 Announce Type: new Abstract: T-count optimization is a central problem in quantum compilation, both for reducing fault-tolerant execution costs and for understanding non-Clifford resource requirements of quantum computing. Many existing methods exploit phase-polynomial identities but restrict optimization to commuting blocks. Recent work on multiproduct commutation relations (MCR) exposes optimization opportunities across Clifford frames by allowing certain blocks to be reorde",
-  "link": "https://arxiv.org/abs/2612.06602",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "6645df2998eb"
- },
- {
-  "title": "Spin-Driven Polarization Encoding for Quantum Communication by Four-Wave Mixing in CdSe Quantum Dots",
-  "summary": "arXiv:2612.06604v1 Announce Type: new Abstract: Quantum communication protocols are commonly implemented using attenuated laser pulses whose polarization states are prepared through external optical modulation. Here, we demonstrate that colloidal CdSe quantum dots can serve as a material-intrinsic source of polarization-encoded photons whose ellipticities emerge directly from exciton spin dynamics governing the nonlinear optical response. Circularly polarized laser pulses prepare a nonequilibriu",
-  "link": "https://arxiv.org/abs/2612.06604",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "37269da70987"
- },
- {
-  "title": "Near-optimal learning of observable dynamics in digital quantum simulation",
-  "summary": "arXiv:2612.06634v1 Announce Type: new Abstract: Digital quantum simulation (DQS) harnesses the power of programmable quantum processors to probe complex quantum many-body dynamics, bringing previously inaccessible physical phenomena within experimental reach. However, systematically exploring these dynamics across broad Hamiltonian parameter spaces remains prohibitively costly for quantum experiments and classical simulations. Here, we address this challenge by developing a classical surrogate, ",
-  "link": "https://arxiv.org/abs/2612.06634",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "d2df0d0a8b4e"
- },
- {
-  "title": "Action analysis of feedback-controlled quantum systems",
-  "summary": "arXiv:2612.06639v1 Announce Type: new Abstract: Feedback control can stabilize a quantum system to a target state by adjusting dynamics in real time based on measurement outcomes. We present a stochastic action analysis of feedback stabilization for a continuously monitored two-level quantum system, which highlights its geometric structure in phase space. We compare feedback protocols based on the dynamics obtained via ensemble averaging and extremizing the stochastic action to obtain the most l",
-  "link": "https://arxiv.org/abs/2612.06639",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "f4e94e220ba6"
  }
 ]
