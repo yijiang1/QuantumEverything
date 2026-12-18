@@ -1,12 +1,172 @@
 [
  {
+  "title": "Google Quantum AI and KTH Estimate Parallelized Quantum Fleet Could Cut secp256k1 On-Spend Attack Time to 21 Seconds",
+  "summary": "Researchers from Google Quantum AI and KTH estimate that parallelizing Shor's algorithm across a fleet of quantum computers could reduce the attack time on secp256k1 private keys to just 21 seconds. This dramatic speedup significantly increases the success probability of on-spend attacks across major proof-of-work blockchains, highlighting an urgent need for migration to post-quantum signatures. The post Google Quantum AI and KTH Estimate Parallelized Quantum Fleet Could Cut secp256k1 On-Spend A",
+  "link": "https://quantumcomputingreport.com/google-quantum-ai-and-kth-estimate-parallelized-quantum-fleet-could-cut-secp256k1-on-spend-attack-time-to-21-seconds/",
+  "published": "Fri, 18 Dec 2026 16:21:06 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797611859.2516167,
+  "id": "3341794de9fa"
+ },
+ {
+  "title": "Quantum Machines and Elevate Quantum Plan IBM Falcon Testbed in New Mexico",
+  "summary": "Insider Brief Quantum Machines and Elevate Quantum are developing an open quantum testbed in Albuquerque, New Mexico, combining a 27-qubit IBM Quantum Falcon chip with Quantum Machines‘ control electronics. The system will allow startups, researchers and industry partners to test and characterise components, control systems and software integrations using IBM quantum hardware. Elevate Quantum plans […]",
+  "link": "https://thequantuminsider.com/2026/12/18/quantum-machines-elevate-quantum-ibm-chip-testbed-new-mexico/",
+  "published": "Fri, 18 Dec 2026 14:38:59 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797611859.2516167,
+  "id": "7d5f2a7652e9"
+ },
+ {
+  "title": "Alice & Bob Reduces Logical Qubit Requirements for RSA-2048 Factoring",
+  "summary": "Insider Brief Alice & Bob has published new research reducing the estimated logical resources required for Shor’s algorithm to factor an RSA-2048 key. Its time-efficient design requires 1,388 logical qubits, while a space-efficient alternative reduces the requirement to approximately 1,200 at the cost of more Toffoli gates and quantum runs. The findings lower previous resource […]",
+  "link": "https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring/",
+  "published": "Fri, 18 Dec 2026 14:15:00 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797611859.2516167,
+  "id": "505a8e70c77d"
+ },
+ {
+  "title": "Sparrow Quantum Completes First Asian Hardware Installation at Singapore’s Centre for Quantum Technologies",
+  "summary": "Danish photonic developer Sparrow Quantum installed its first Asian hardware system at Singapore’s Centre for Quantum Technologies, featuring an MoU for quantum communication research. The modular platform uses the Sparrow Core chip inside a low-vibration cryostat to provide on-demand single photons. Professor Alexander Ling's group will utilize the technology to advance satellite quantum communications, quantum repeaters, and integrated photonics. The post Sparrow Quantum Completes First Asian ",
+  "link": "https://quantumcomputingreport.com/sparrow-quantum-completes-first-asian-hardware-installation-at-singapores-centre-for-quantum-technologies/",
+  "published": "Fri, 18 Dec 2026 13:03:29 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797611859.2516167,
+  "id": "9c1a0f0ed835"
+ },
+ {
+  "title": "Sparrow Quantum to Lead DKK 79.75 Million ($11.4 Million USD) OPTIC Copenhagen Photonic Quantum Test Centre",
+  "summary": "Sparrow Quantum will lead a four-member consortium to establish OPTIC Copenhagen, a shared photonic quantum testing and integration facility backed by $11.4 million USD. Scheduled to open in 2029, the center aims to eliminate industry bottlenecks by providing neutral infrastructure to benchmark components from separate specialist vendors. The post Sparrow Quantum to Lead DKK 79.75 Million ($11.4 Million USD) OPTIC Copenhagen Photonic Quantum Test Centre appeared first on Quantum Computing Report",
+  "link": "https://quantumcomputingreport.com/sparrow-quantum-to-lead-dkk-79-75-million-11-4-million-usd-optic-copenhagen-photonic-quantum-test-centre/",
+  "published": "Fri, 18 Dec 2026 12:56:42 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797611859.2516167,
+  "id": "59421e156a77"
+ },
+ {
+  "title": "Swiss Quantum Initiative Commits CHF 30 Million ($34.57 Million USD) Across Four National TRL-Enhancing Quantum Platforms",
+  "summary": "The Swiss Quantum Initiative is investing CHF 30 million across four public-private platforms to accelerate quantum communication, computing, and sensing technologies toward industrial deployment by 2029. These mission-driven projects pair top research institutes with commercial partners to build shared engineering and fabrication infrastructure across the national ecosystem. The post Swiss Quantum Initiative Commits CHF 30 Million ($34.57 Million USD) Across Four National TRL-Enhancing Quantum ",
+  "link": "https://quantumcomputingreport.com/swiss-quantum-initiative-commits-chf-30-million-34-57-million-usd-across-four-national-trl-enhancing-quantum-platforms/",
+  "published": "Fri, 18 Dec 2026 12:42:07 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797611859.2516167,
+  "id": "326706dbdddd"
+ },
+ {
+  "title": "Scientists Demonstrate Quantum Spin Control Inside Living Human Cells at Room Temperature",
+  "summary": "Insider’s Brief Researchers have demonstrated coherent control of electron spins in an engineered fluorescent protein inside living human cells at room temperature, a step toward developing genetically encoded quantum sensors. The team developed a technique that converts short-lived quantum activity into longer-lasting chemical changes that can be detected through fluorescence. The research could eventually enable […]",
+  "link": "https://thequantuminsider.com/2026/12/18/scientists-demonstrate-quantum-spin-control-inside-living-human-cells-at-room-temperature/",
+  "published": "Fri, 18 Dec 2026 12:41:26 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797611859.2516167,
+  "id": "6af252aba6a5"
+ },
+ {
+  "title": "IonQ and UAE Cyber Security Council Announce Strategic Collaboration to Explore Quantum Center of Excellence",
+  "summary": "IonQ and the UAE Cyber Security Council have announced a strategic collaboration to explore quantum technologies and cybersecurity, including a potential Quantum Technologies Center of Excellence in the UAE. The partnership will focus on training programs, quantum-safe cybersecurity challenges, and joint proofs of concept. This initiative follows IonQ's recent international expansion agreements in the Middle East and Asia-Pacific throughout December 2026. The post IonQ and UAE Cyber Security Cou",
+  "link": "https://quantumcomputingreport.com/ionq-and-uae-cyber-security-council-announce-strategic-collaboration-to-explore-quantum-center-of-excellence/",
+  "published": "Fri, 18 Dec 2026 12:21:45 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797611859.2516167,
+  "id": "97a42e34334f"
+ },
+ {
+  "title": "Help AG Partners with IonQ to Integrate PQC and QKD into Quantum 360 Managed Security Offering",
+  "summary": "Help AG has partnered with IonQ to integrate post-quantum cryptography and quantum key distribution technologies into its Quantum 360 managed security offering in the UAE and Saudi Arabia. Managed from Security Operations Centers in Dubai and Riyadh, the collaboration provides regional enterprises with a defense-in-depth, quantum-safe cybersecurity model that complies with local regulatory guidelines. The post Help AG Partners with IonQ to Integrate PQC and QKD into Quantum 360 Managed Security ",
+  "link": "https://quantumcomputingreport.com/help-ag-partners-with-ionq-to-integrate-pqc-and-qkd-into-quantum-360-managed-security-offering/",
+  "published": "Fri, 18 Dec 2026 12:19:27 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797611859.2516167,
+  "id": "75b2b19dd7b1"
+ },
+ {
+  "title": "IonQ and Indian Institute of Science Sign MoU to Establish Quantum Centre of Excellence in India",
+  "summary": "IonQ and the Indian Institute of Science have signed an MoU to establish a quantum computing Centre of Excellence in Bengaluru. The partnership provides researchers with cloud access to IonQ's quantum computers, implements IonQ Academy training programs, and focuses on joint quantum algorithm development. The post IonQ and Indian Institute of Science Sign MoU to Establish Quantum Centre of Excellence in India appeared first on Quantum Computing Report .",
+  "link": "https://quantumcomputingreport.com/ionq-and-indian-institute-of-science-sign-mou-to-establish-quantum-centre-of-excellence-in-india/",
+  "published": "Fri, 18 Dec 2026 12:00:08 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797611859.2516167,
+  "id": "e15982fca072"
+ },
+ {
+  "title": "Classiq and Inserimex Partner to Support Vietnam’s National Quantum Programme",
+  "summary": "Insider Brief Classiq and Inserimex have signed a strategic partnership in Hanoi to support Vietnam’s national quantum programme and advance the country’s quantum computing capabilities. The companies aim to develop local quantum software engineering talent, expand access to quantum software and hardware, and strengthen collaboration with government, academic and industry partners. The partnership also targets […]",
+  "link": "https://thequantuminsider.com/2026/12/18/classiq-inserimex-vietnam-quantum-programme-partnership/",
+  "published": "Fri, 18 Dec 2026 10:50:24 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797611859.2516167,
+  "id": "8c18eba1fd4c"
+ },
+ {
+  "title": "Quobly Details a Full CMOS Platform For Silicon Quantum Processors",
+  "summary": "Insider Brief Quobly and STMicroelectronics presented a joint paper at IEDM 2026 detailing a platform that integrates silicon spin qubits and their control and readout electronics using a commercial semiconductor manufacturing process. The QSOI platform, built on STMicroelectronics’ 28-nanometer FD-SOI process, enabled Quobly to demonstrate qubit readout and single- and two-qubit gates on a single […]",
+  "link": "https://thequantuminsider.com/2026/12/18/quobly-details-a-full-cmos-platform-for-silicon-quantum-processors/",
+  "published": "Fri, 18 Dec 2026 09:00:38 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797611859.2516167,
+  "id": "261d0123a96f"
+ },
+ {
+  "title": "BAE Systems Wins $1.8 Million AFRL Contract for Quantum Sensing Testbed",
+  "summary": "Insider Brief BAE Systems has received a $1.8 million contract from the Air Force Research Laboratory (AFRL) to develop the Distributed Rydberg Network Experimental Testbed (DRYNET) programme. The company will provide AFRL with a Rydberg quantum sensor to support new measurements for the U.S. Department of War. The programme builds on an existing BAE Systems-AFRL […]",
+  "link": "https://thequantuminsider.com/2026/12/18/bae-systems-1-8-million-air-force-quantum-sensing-contract/",
+  "published": "Fri, 18 Dec 2026 07:20:00 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797611859.2516167,
+  "id": "97918f26ff9f"
+ },
+ {
+  "title": "EigenQ Appoints Kineret Muller to Strengthen Global Market Presence",
+  "summary": "Insider Brief EigenQ has appointed Kineret Muller as VP of Marketing, Communications, and Market Influence to lead its global marketing and communications activities. Muller brings more than 20 years of B2B experience across financial services, telecommunications and digital health, including roles at NTT Innovation Laboratory Israel and Matrix USA. The appointment supports EigenQ‘s commercial growth […]",
+  "link": "https://thequantuminsider.com/2026/12/18/eigenq-appoints-kineret-muller-vp-marketing-communications/",
+  "published": "Fri, 18 Dec 2026 07:00:00 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797611859.2516167,
+  "id": "2da89de0af40"
+ },
+ {
+  "title": "Terra Quantum Submits Confidential Form F-4 for $3.5 Billion Business Combination with Axiom Intelligence Acquisition Corp 1",
+  "summary": "Terra Quantum AG and Axiom Intelligence Acquisition Corp 1 have confidentially submitted a draft registration statement on Form F-4 to the U.S. Securities and Exchange Commission (SEC) as part of their proposed business combination. The implied pro forma enterprise value of the transaction remains approximately $3.5 billion, with the overall transaction perimeter unchanged. Subject to regulatory approvals, stockholder votes, and customary closing conditions, the companies anticipate closing the ",
+  "link": "https://quantumcomputingreport.com/terra-quantum-submits-confidential-form-f-4-for-3-5-billion-business-combination-with-axiom-intelligence-acquisition-corp-1/",
+  "published": "Thu, 17 Dec 2026 19:47:14 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797611859.2516167,
+  "id": "239868367dc7"
+ },
+ {
+  "title": "ORCA Computing Closes £32 ($40.9M USD) Million Series B, Appoints Graham Cairns as CTO, and Advances ProQure Nonlinear Photonic System",
+  "summary": "ORCA Computing has closed a £32 ($40.9M USD) million Series B funding round, bringing the company’s total capital raised to £56.3 ($71.0M USD) million. The capital will be directed toward manufacturing and deploying additional PT-3 photonic quantum accelerators into enterprise data centers. The post ORCA Computing Closes £32 ($40.9M USD) Million Series B, Appoints Graham Cairns as CTO, and Advances ProQure Nonlinear Photonic System appeared first on Quantum Computing Report .",
+  "link": "https://quantumcomputingreport.com/orca-computing-closes-32-40-9m-usd-million-series-b-appoints-graham-cairns-as-cto-and-advances-proqure-nonlinear-photonic-system/",
+  "published": "Thu, 17 Dec 2026 19:09:30 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797611859.2516167,
+  "id": "6498cceaad08"
+ },
+ {
   "title": "Chattanooga Quantum Collaborative Launches Quantum Power Prize",
   "summary": "Insider Brief The Chattanooga Quantum Collaborative and The Company Lab have launched The Quantum Power Prize, a competition inviting teams to develop quantum-enabled solutions for energy industry challenges. The competition will focus on three tracks: grid security, grid optimisation and grid forecasting, with a total prize pool of $100,000 in cash and quantum computing credits. […]",
   "link": "https://thequantuminsider.com/2026/12/17/chattanooga-quantum-collaborative-quantum-power-prize/",
   "published": "Thu, 17 Dec 2026 14:31:05 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797527146.3876362,
+  "fetched_at": 1797611859.2516167,
   "id": "437ce8b599d5"
  },
  {
@@ -16,7 +176,7 @@
   "published": "Thu, 17 Dec 2026 14:21:47 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797527146.3876362,
+  "fetched_at": 1797611859.2516167,
   "id": "7aab01c20308"
  },
  {
@@ -26,7 +186,7 @@
   "published": "Thu, 17 Dec 2026 12:53:58 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797527146.3876362,
+  "fetched_at": 1797611859.2516167,
   "id": "463716fec669"
  },
  {
@@ -106,7 +266,7 @@
   "published": "Thu, 17 Dec 2026 04:21:11 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797527146.3876362,
+  "fetched_at": 1797611859.2516167,
   "id": "0c32b458535c"
  },
  {
@@ -1626,7 +1786,7 @@
   "published": "Tue, 08 Dec 2026 11:00:06 -0500",
   "source": "NSF",
   "category": "Government",
-  "fetched_at": 1797527146.3876362,
+  "fetched_at": 1797611859.2516167,
   "id": "19822e3e91a1"
  },
  {
@@ -1838,165 +1998,5 @@
   "category": "Industry",
   "fetched_at": 1796689258.4700272,
   "id": "7621f98c77d8"
- },
- {
-  "title": "NEC and QuEra Computing Sign MOU to Explore Hybrid AI and Neutral-Atom Quantum Applications",
-  "summary": "NEC and QuEra Computing have signed an MOU to jointly explore hybrid AI and neutral-atom quantum applications, initially focusing on drug discovery and materials development. The partnership combines NEC’s enterprise AI with QuEra's quantum processors to benchmark systems, optimize circuits, and support industrial quantum adoption. The post NEC and QuEra Computing Sign MOU to Explore Hybrid AI and Neutral-Atom Quantum Applications appeared first on Quantum Computing Report .",
-  "link": "https://quantumcomputingreport.com/nec-and-quera-computing-sign-mou-to-explore-hybrid-ai-and-neutral-atom-quantum-applications/",
-  "published": "Mon, 07 Dec 2026 15:28:49 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796689258.4700272,
-  "id": "4d4611e6ad71"
- },
- {
-  "title": "Anderon and Rigetti Computing Sign 300mm Wafer Manufacturing Agreement Following First Processor Tapeout",
-  "summary": "Anderon and Rigetti Computing have signed a 300mm wafer manufacturing agreement to scale commercial production of Rigetti’s superconducting quantum processors at Anderon's Albany, New York facility. Following Rigetti's first quantum processor tapeout using Anderon's PDK, the partnership leverages a $1 billion CHIPS Act award to advance domestic quantum foundry capacity and supply-chain scalability. The post Anderon and Rigetti Computing Sign 300mm Wafer Manufacturing Agreement Following First Pr",
-  "link": "https://quantumcomputingreport.com/anderon-and-rigetti-computing-sign-300mm-wafer-manufacturing-agreement-following-first-processor-tapeout/",
-  "published": "Mon, 07 Dec 2026 15:23:53 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796689258.4700272,
-  "id": "192bd2199d83"
- },
- {
-  "title": "Pasqal Integrates Quantum Processors into qBraid Platform",
-  "summary": "Insider Brief PRESS RELEASE — Pasqal (Nasdaq: PSQL), a global leader in neutral-atom quantum computing, and qBraid, a cloud platform for quantum software development, today announced the integration of Pasqal’s quantum processing units (QPUs) and emulators into the qBraid platform. The integration enables qBraid’s community of more than 35,000 developers across over 100 countries and […]",
-  "link": "https://thequantuminsider.com/2026/12/07/pasqal-quantum-processors-qbraid-platform-integration/",
-  "published": "Mon, 07 Dec 2026 15:02:04 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796689258.4700272,
-  "id": "6446902a737f"
- },
- {
-  "title": "Photonic Inc. and Maybell Target Scalable Cooling for Distributed Quantum Computing",
-  "summary": "Insider Brief PRESS RELEASE — Photonic Inc., a leader in distributed quantum computing, today announced it is working with Maybell Quantum, the quantum infrastructure company, to build a new approach to distributed cooling for distributed quantum computing systems. Maybell is bringing its ColdCloud® cryogenic technology to Photonic’s modular architecture, laying the groundwork for scalable quantum […]",
-  "link": "https://thequantuminsider.com/2026/12/07/photonic-maybell-quantum-modular-quantum-cooling/",
-  "published": "Mon, 07 Dec 2026 14:49:30 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796689258.4700272,
-  "id": "ef36241d7a51"
- },
- {
-  "title": "QIZ Security Raises $19 Million in Team8-Led Series A",
-  "summary": "Insider Brief PRESS RELEASE — QIZ Security announced Monday that it raised a Series A round led by Team8, bringing its total funding to $36 million. The cybersecurity startup said in its company announcement that it would use the financing to meet growing demand from organizations trying to identify and replace vulnerable cryptography. TechCrunch reported […]",
-  "link": "https://thequantuminsider.com/2026/12/07/qiz-security-raises-19-million-in-team8-led-series-a/",
-  "published": "Mon, 07 Dec 2026 14:14:04 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796689258.4700272,
-  "id": "c3dfb633be16"
- },
- {
-  "title": "Nord Quantique More Than Doubles Series A to US$64 Million as Additional Investors Join",
-  "summary": "Insider Brief PRESS RELEASE — Nord Quantique, a Canadian leader in quantum computing, today announced the second close of its Series A financing round, bringing the round size to US$64 million. The round includes a previously announced US$30 million initial close. Combined with non-dilutive funding from the Canadian Quantum Champions Program and DARPA’s Quantum Benchmarking […]",
-  "link": "https://thequantuminsider.com/2026/12/07/nord-quantique-more-than-doubles-series-a-to-us64-million-as-additional-investors-join/",
-  "published": "Mon, 07 Dec 2026 14:05:00 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796689258.4700272,
-  "id": "ceef20f89537"
- },
- {
-  "title": "Rigetti Taps Anderon Foundry to Make Superconducting Quantum Chips",
-  "summary": "Insider Brief PRESS RELEASE — Anderon, a pure-play quantum foundry, today announced a manufacturing agreement with Rigetti Computing, a leader in superconducting quantum computing systems. The agreement provides Rigetti Computing with access to Anderon’s quantum wafer manufacturing platform, bringing together process technologies, manufacturing capabilities, and supply chain resources to accelerate the commercialization of Rigetti Computing’s […]",
-  "link": "https://thequantuminsider.com/2026/12/07/rigetti-taps-anderon-foundry-to-make-superconducting-quantum-chips/",
-  "published": "Mon, 07 Dec 2026 13:05:00 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796689258.4700272,
-  "id": "9205c1fc61fe"
- },
- {
-  "title": "ORCA Computing Wins £11.8 Million UK Contract for Photonic Quantum Computer",
-  "summary": "Insider Brief PRESS RELEASE — ORCA Computing, the company pioneering commercial photonic quantum computers, today announced it has won a contract under ProQure, the UK government’s quantum computing procurement programme, delivered by Innovate UK, to accelerate the development, validation and future deployment of quantum computing technologies in the UK. The £11.8m contract will fund the […]",
-  "link": "https://thequantuminsider.com/2026/12/07/orca-computing-11-8-million-uk-contract-photonic-quantum-computer/",
-  "published": "Mon, 07 Dec 2026 13:00:45 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796689258.4700272,
-  "id": "9629999ee95f"
- },
- {
-  "title": "Rosatom Plans 2027 Launch for National Quantum Computing Cloud",
-  "summary": "Insider Brief PRESS RELEASE — Russia’s state nuclear corporation Rosatom plans to launch a national cloud platform in 2027 that would give researchers, students and industry professionals remote access to quantum computing tools, the Russian state news agency TASS reported. Users would be able to take courses and practice on software that emulates a quantum […]",
-  "link": "https://thequantuminsider.com/2026/12/07/rosatom-plans-2027-launch-for-national-quantum-computing-cloud/",
-  "published": "Mon, 07 Dec 2026 12:59:17 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796689258.4700272,
-  "id": "2a626dcdd010"
- },
- {
-  "title": "Phasecraft Selected as Algorithms Partner for Six ProQure Companies",
-  "summary": "Insider Brief PRESS RELEASE — Phasecraft, the quantum algorithms company, today announced it has been contracted as quantum algorithms partner for six of the hardware companies selected for Phase One of ProQure, the UK government’s programme, developed and delivered by Innovate UK to accelerate the development, validation and future deployment of quantum computing technologies in […]",
-  "link": "https://thequantuminsider.com/2026/12/07/phasecraft-algorithms-partner-six-proqure-companies/",
-  "published": "Mon, 07 Dec 2026 12:53:32 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796689258.4700272,
-  "id": "2cd5ba716972"
- },
- {
-  "title": "New Generalization Bounds for Quantum Learning via $f$-Divergences and Maximal Leakage",
-  "summary": "arXiv:2612.06325v1 Announce Type: new Abstract: We study single-draw, high-probability generalization guarantees for learning from classical-quantum data, following the framework of Caro et al. and Warsi et al. The analysis naturally separates into two layers: an inner quantum reference-tail bound, which accounts for quantum-state dependence in the loss, and an outer classical change-of-measure step, which accounts for the dependence between the training sample and the learned hypothesis. We ref",
-  "link": "https://arxiv.org/abs/2612.06325",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "325f9e35ea22"
- },
- {
-  "title": "Cluster Decoders Part I: Near-Optimality on the Surface Code",
-  "summary": "arXiv:2612.06400v1 Announce Type: new Abstract: We introduce a family of decoders for quantum error correction built directly from the statistical mechanics of the decoding problem. Starting from an exact identity, valid for any stabilizer code and any circuit-level noise model described by a detector error model, the partition function of each logical sector is rewritten as a cluster expansion of a hard-core polymer gas whose polymers are connected sets of faults. The resulting structure is a s",
-  "link": "https://arxiv.org/abs/2612.06400",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "4766da904ea8"
- },
- {
-  "title": "Classical Local Algorithms Beat QAOA on the Ring of Disagrees",
-  "summary": "arXiv:2612.06404v1 Announce Type: new Abstract: The ring of disagrees, or MaxCut on a cycle, is a minimal setting for studying optimisation with limited local information. The optimal expected cut fraction of the quantum approximate optimisation algorithm (QAOA) at level $p$ was recently shown to be $(2p+1)/(2p+2)$ on cycles of length $n\\ge2p+2$. Can a classical local algorithm, in which every vertex applies the same rule to independent random seeds within radius $p$, exceed this value? For inde",
-  "link": "https://arxiv.org/abs/2612.06404",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "212878a35335"
- },
- {
-  "title": "Maximum-Likelihood Quantum State Tomography via Riemannian Optimization",
-  "summary": "arXiv:2612.06411v1 Announce Type: new Abstract: The computational complexity of reconstructing a quantum state from measurement data remains one of the main bottlenecks in quantum tomography. We devise second-order trust-region methods to maximize the log-likelihood using parallel transport and geodesic retraction, concepts from Riemannian optimization on smooth manifolds. We achieve full-rank state tomography on 11 qubits within minutes and on 13 qubits in a few hours, identifying 67 million pa",
-  "link": "https://arxiv.org/abs/2612.06411",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "e8ec2c60b5f9"
- },
- {
-  "title": "Controlled chiral state transfer in a three-photon Kerr parametric oscillator",
-  "summary": "arXiv:2612.06417v1 Announce Type: new Abstract: Chiral state transfer has been investigated in networks of coupled systems. Here, we demonstrate controllable chiral state transfer among the three phase-space wells of a single three-photon Kerr parametric oscillator, a system realized in superconducting circuits. The threefold symmetry of the oscillator gives rise to energy-level triplets. We identify a simple relation between the frequency and amplitude of the three-photon drive that determines ",
-  "link": "https://arxiv.org/abs/2612.06417",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "99c9c06c3c9b"
- },
- {
-  "title": "The One Half Threshold for Local Additivity of R\\'{e}nyi Output Entropy",
-  "summary": "arXiv:2612.06433v1 Announce Type: new Abstract: Recent counterexamples show that the minimum output R\\'{e}nyi entropy is globally nonadditive at every positive order. But how much entanglement does it take to lower the output entropy near a product of locally minimizing inputs? We show that the answer changes sharply at $\\alpha=1/2$. For $0<\\alpha<1/2$, arbitrarily weak entanglement can lower the entropy even when both factor minima are full rank and nondegenerate. For $1/2<\\alpha<1$, products o",
-  "link": "https://arxiv.org/abs/2612.06433",
-  "published": "Mon, 07 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1796689258.4700272,
-  "id": "bc407743d9b2"
  }
 ]

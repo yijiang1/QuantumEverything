@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-17T17:05:59+00:00",
+ "generated_at": "2026-12-18T16:37:52+00:00",
  "boards": [
   {
    "company": "ionq",
    "ats": "greenhouse",
    "careers_url": "https://ionq.com/careers",
-   "open_roles": 120,
-   "checked": "2026-12-17"
+   "open_roles": 124,
+   "checked": "2026-12-18"
   },
   {
    "company": "quantinuum",
    "ats": "lever",
    "careers_url": "https://www.quantinuum.com/careers",
-   "open_roles": 119,
-   "checked": "2026-12-17"
+   "open_roles": 121,
+   "checked": "2026-12-18"
   },
   {
    "company": "rigetti",
    "ats": "lever",
    "careers_url": "https://www.rigetti.com/careers",
    "open_roles": 13,
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "company": "d-wave",
@@ -34,7 +34,7 @@
    "ats": "greenhouse",
    "careers_url": "https://www.psiquantum.com/careers",
    "open_roles": 97,
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "company": "xanadu",
@@ -48,7 +48,7 @@
    "ats": "greenhouse",
    "careers_url": "https://www.quera.com/careers",
    "open_roles": 86,
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "company": "pasqal",
@@ -61,8 +61,8 @@
    "company": "atom-computing",
    "ats": "lever",
    "careers_url": "https://atom-computing.com/careers/",
-   "open_roles": 51,
-   "checked": "2026-12-17"
+   "open_roles": 50,
+   "checked": "2026-12-18"
   },
   {
    "company": "infleqtion",
@@ -82,8 +82,8 @@
    "company": "alice-and-bob",
    "ats": "lever",
    "careers_url": "https://alice-bob.com/careers/",
-   "open_roles": 37,
-   "checked": "2026-12-17"
+   "open_roles": 38,
+   "checked": "2026-12-18"
   },
   {
    "company": "oqc",
@@ -131,8 +131,8 @@
    "company": "silicon-quantum-computing",
    "ats": "greenhouse",
    "careers_url": "https://sqc.com/careers",
-   "open_roles": 12,
-   "checked": "2026-12-17"
+   "open_roles": 13,
+   "checked": "2026-12-18"
   },
   {
    "company": "quantum-motion",
@@ -167,14 +167,14 @@
    "ats": "lever",
    "careers_url": "https://q-ctrl.com/careers",
    "open_roles": 27,
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "company": "riverlane",
    "ats": "greenhouse",
    "careers_url": "https://www.riverlane.com/careers",
-   "open_roles": 31,
-   "checked": "2026-12-17"
+   "open_roles": 30,
+   "checked": "2026-12-18"
   },
   {
    "company": "phasecraft",
@@ -201,8 +201,8 @@
    "company": "sandboxaq",
    "ats": "ashby",
    "careers_url": "https://www.sandboxaq.com/careers",
-   "open_roles": 27,
-   "checked": "2026-12-17"
+   "open_roles": 26,
+   "checked": "2026-12-18"
   },
   {
    "company": "horizon-quantum",
@@ -243,15 +243,15 @@
    "company": "zurich-instruments",
    "ats": "lever",
    "careers_url": "https://www.zhinst.com/en/company/careers/",
-   "open_roles": 9,
-   "checked": "2026-12-17"
+   "open_roles": 12,
+   "checked": "2026-12-18"
   },
   {
    "company": "pqshield",
    "ats": "greenhouse",
    "careers_url": "https://pqshield.com/careers/",
    "open_roles": 5,
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "company": "qunnect",
@@ -283,6 +283,72 @@
   }
  ],
  "jobs": [
+  {
+   "id": "lever:zurich-instruments:f4f219fb-5409-43ce-8555-eb4343d25313",
+   "company": "zurich-instruments",
+   "title": "Senior Hardware Test Engineer",
+   "location": "Zurich",
+   "department": "R&D",
+   "remote": false,
+   "url": "https://jobs.lever.co/zurichinstruments/f4f219fb-5409-43ce-8555-eb4343d25313",
+   "posted": "2026-12-18",
+   "source": "lever"
+  },
+  {
+   "id": "lever:zurich-instruments:a25258b9-9fad-4dc3-82b1-4b65a3d24a94",
+   "company": "zurich-instruments",
+   "title": "Senior Software Engineer Quantum Experimentation",
+   "location": "Munich",
+   "department": "R&D",
+   "remote": false,
+   "url": "https://jobs.lever.co/zurichinstruments/a25258b9-9fad-4dc3-82b1-4b65a3d24a94",
+   "posted": "2026-12-18",
+   "source": "lever"
+  },
+  {
+   "id": "lever:zurich-instruments:903c1e2b-1dbe-4765-bf56-560ebb96cda8",
+   "company": "zurich-instruments",
+   "title": "Senior Software Engineer Quantum Computing",
+   "location": "Munich",
+   "department": "R&D",
+   "remote": false,
+   "url": "https://jobs.lever.co/zurichinstruments/903c1e2b-1dbe-4765-bf56-560ebb96cda8",
+   "posted": "2026-12-18",
+   "source": "lever"
+  },
+  {
+   "id": "lever:quantinuum:6236f5cc-b251-437d-ba99-25936d2c30c1",
+   "company": "quantinuum",
+   "title": "Site Reliability Engineer - Web Team",
+   "location": "UK Cambridge",
+   "department": "Quantum Computing Software",
+   "remote": false,
+   "url": "https://jobs.eu.lever.co/quantinuum/6236f5cc-b251-437d-ba99-25936d2c30c1",
+   "posted": "2026-12-18",
+   "source": "lever"
+  },
+  {
+   "id": "lever:quantinuum:20fe98ff-582c-45f1-aa53-4c71b6c55b8b",
+   "company": "quantinuum",
+   "title": "Full-stack Engineer - Web Team",
+   "location": "UK Cambridge",
+   "department": "Quantum Computing Software",
+   "remote": false,
+   "url": "https://jobs.eu.lever.co/quantinuum/20fe98ff-582c-45f1-aa53-4c71b6c55b8b",
+   "posted": "2026-12-18",
+   "source": "lever"
+  },
+  {
+   "id": "lever:alice-and-bob:3dcce2fb-e791-4f12-b17c-efc26e9f987c",
+   "company": "alice-and-bob",
+   "title": "Quantum Error Correction Team Lead",
+   "location": "Paris",
+   "department": "Quantum Error Correction",
+   "remote": false,
+   "url": "https://jobs.lever.co/alice-bob/3dcce2fb-e791-4f12-b17c-efc26e9f987c",
+   "posted": "2026-12-18",
+   "source": "lever"
+  },
   {
    "id": "lever:quantinuum:1b376921-83d9-4580-aa97-aeb9a355950c",
    "company": "quantinuum",
@@ -317,6 +383,28 @@
    "source": "lever"
   },
   {
+   "id": "greenhouse:silicon-quantum-computing:4010708201",
+   "company": "silicon-quantum-computing",
+   "title": "People and Workplace Coordinator",
+   "location": "Sydney",
+   "department": "",
+   "remote": false,
+   "url": "https://job-boards.anz.greenhouse.io/sqc/jobs/4010708201",
+   "posted": "2026-12-17",
+   "source": "greenhouse"
+  },
+  {
+   "id": "greenhouse:ionq:6292166004",
+   "company": "ionq",
+   "title": "Staff Technical Program Manager, IT & AI Integration",
+   "location": "Remote, US",
+   "department": "",
+   "remote": true,
+   "url": "https://ionq.com/job?gh_jid=6292166004",
+   "posted": "2026-12-17",
+   "source": "greenhouse"
+  },
+  {
    "id": "greenhouse:ionq:6292068004",
    "company": "ionq",
    "title": "Senior Webinar Program Manager",
@@ -339,6 +427,50 @@
    "source": "greenhouse"
   },
   {
+   "id": "greenhouse:ionq:6290305004",
+   "company": "ionq",
+   "title": "Staff Technical Program Manager, IT & Employee Experience",
+   "location": "Remote, US",
+   "department": "",
+   "remote": true,
+   "url": "https://ionq.com/job?gh_jid=6290305004",
+   "posted": "2026-12-17",
+   "source": "greenhouse"
+  },
+  {
+   "id": "greenhouse:ionq:6285963004",
+   "company": "ionq",
+   "title": "Staff Service Reliability and Operational Intelligence Engineer",
+   "location": "Santa Clara, California, United States",
+   "department": "",
+   "remote": false,
+   "url": "https://ionq.com/job?gh_jid=6285963004",
+   "posted": "2026-12-17",
+   "source": "greenhouse"
+  },
+  {
+   "id": "greenhouse:ionq:6280485004",
+   "company": "ionq",
+   "title": "Staff Technical Program Manager, Photonics",
+   "location": "Boston, Massachusetts, United States",
+   "department": "",
+   "remote": false,
+   "url": "https://ionq.com/job?gh_jid=6280485004",
+   "posted": "2026-12-17",
+   "source": "greenhouse"
+  },
+  {
+   "id": "greenhouse:ionq:6234936004",
+   "company": "ionq",
+   "title": "Senior Research Scientist - Fault Tolerant Quantum Algorithms",
+   "location": "Toronto, Ontario, Canada",
+   "department": "",
+   "remote": false,
+   "url": "https://ionq.com/job?gh_jid=6234936004",
+   "posted": "2026-12-17",
+   "source": "greenhouse"
+  },
+  {
    "id": "lever:zurich-instruments:25b36d11-13f6-4e66-be74-9fc121ed2f98",
    "company": "zurich-instruments",
    "title": "Team Leader Procurement",
@@ -346,6 +478,17 @@
    "department": "Operations",
    "remote": false,
    "url": "https://jobs.lever.co/zurichinstruments/25b36d11-13f6-4e66-be74-9fc121ed2f98",
+   "posted": "2026-12-16",
+   "source": "lever"
+  },
+  {
+   "id": "lever:rigetti:737e2452-a69a-4e87-81ac-eae4e5029dd2",
+   "company": "rigetti",
+   "title": "Senior Process Engineer, Packaging",
+   "location": "Fremont, CA",
+   "department": "Fab Operations",
+   "remote": false,
+   "url": "https://jobs.lever.co/rigetti/737e2452-a69a-4e87-81ac-eae4e5029dd2",
    "posted": "2026-12-16",
    "source": "lever"
   },
@@ -480,6 +623,17 @@
    "url": "https://ionq.com/job?gh_jid=6281192004",
    "posted": "2026-12-15",
    "source": "greenhouse"
+  },
+  {
+   "id": "lever:quantinuum:ed29f90a-48dc-4735-a272-fa0d51269e87",
+   "company": "quantinuum",
+   "title": "Advanced Electrical Engineer - 1187",
+   "location": "US Broomfield, CO",
+   "department": "Quantum Computing Hardware",
+   "remote": false,
+   "url": "https://jobs.eu.lever.co/quantinuum/ed29f90a-48dc-4735-a272-fa0d51269e87",
+   "posted": "2026-12-14",
+   "source": "lever"
   },
   {
    "id": "lever:quantinuum:dfe0696a-2eba-412f-b97d-12badfe51b26",
@@ -977,17 +1131,6 @@
    "source": "greenhouse"
   },
   {
-   "id": "greenhouse:ionq:6264139004",
-   "company": "ionq",
-   "title": "Senior Executive Assistant",
-   "location": "College Park, Maryland, United States",
-   "department": "",
-   "remote": false,
-   "url": "https://ionq.com/job?gh_jid=6264139004",
-   "posted": "2026-12-09",
-   "source": "greenhouse"
-  },
-  {
    "id": "greenhouse:ionq:6261985004",
    "company": "ionq",
    "title": "Senior Manager, Strategic Sourcing",
@@ -1472,24 +1615,13 @@
    "source": "lever"
   },
   {
-   "id": "lever:atom-computing:47953d79-a4ef-401c-b5e9-90e986eebf23",
-   "company": "atom-computing",
-   "title": "Director, Systems Engineering",
-   "location": "Boulder, CO",
-   "department": "Research Programs",
-   "remote": false,
-   "url": "https://jobs.lever.co/atomcomputing/47953d79-a4ef-401c-b5e9-90e986eebf23",
-   "posted": "2026-12-01",
-   "source": "lever"
-  },
-  {
    "id": "greenhouse:psiquantum:8221832003",
    "company": "psiquantum",
    "title": "Staff Technology Communications Manager",
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8221832003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8221832003",
    "posted": "2026-12-01",
    "source": "greenhouse"
   },
@@ -1626,17 +1758,6 @@
    "source": "lever"
   },
   {
-   "id": "lever:atom-computing:75f9eedd-1d90-4218-b61d-20f94051a665",
-   "company": "atom-computing",
-   "title": "Senior Manager, Marketing Communications",
-   "location": "Boulder, CO",
-   "department": "Business Development & Marketing",
-   "remote": false,
-   "url": "https://jobs.lever.co/atomcomputing/75f9eedd-1d90-4218-b61d-20f94051a665",
-   "posted": "2026-11-24",
-   "source": "lever"
-  },
-  {
    "id": "lever:atom-computing:4301bdde-4717-41d6-b006-76bbcbd95ec9",
    "company": "atom-computing",
    "title": "Vacuum / Mechanical Engineer",
@@ -1753,7 +1874,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8214404003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8214404003",
    "posted": "2026-11-23",
    "source": "greenhouse"
   },
@@ -1764,7 +1885,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8214399003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8214399003",
    "posted": "2026-11-23",
    "source": "greenhouse"
   },
@@ -1962,7 +2083,7 @@
    "location": "U.S. Field - Illinois",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8207430003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8207430003",
    "posted": "2026-11-17",
    "source": "greenhouse"
   },
@@ -1973,7 +2094,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8207424003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8207424003",
    "posted": "2026-11-17",
    "source": "greenhouse"
   },
@@ -1984,7 +2105,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8044780003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8044780003",
    "posted": "2026-11-17",
    "source": "greenhouse"
   },
@@ -2044,24 +2165,13 @@
    "source": "lever"
   },
   {
-   "id": "greenhouse:riverlane:5034578101",
-   "company": "riverlane",
-   "title": "IT Risk & Controls Lead",
-   "location": "Cambridge, UK",
-   "department": "",
-   "remote": false,
-   "url": "https://www.riverlane.com/jobs?gh_jid=5034578101#vacancies",
-   "posted": "2026-11-16",
-   "source": "greenhouse"
-  },
-  {
    "id": "greenhouse:psiquantum:8205762003",
    "company": "psiquantum",
    "title": "Staff Supply Chain Manager / Supplier Engineer - Mechanical, Vacuum and Cryogenics",
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8205762003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8205762003",
    "posted": "2026-11-16",
    "source": "greenhouse"
   },
@@ -2072,7 +2182,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8205589003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8205589003",
    "posted": "2026-11-16",
    "source": "greenhouse"
   },
@@ -2149,7 +2259,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8203718003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8203718003",
    "posted": "2026-11-13",
    "source": "greenhouse"
   },
@@ -2160,7 +2270,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8203717003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8203717003",
    "posted": "2026-11-13",
    "source": "greenhouse"
   },
@@ -2171,7 +2281,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8203709003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8203709003",
    "posted": "2026-11-13",
    "source": "greenhouse"
   },
@@ -2182,7 +2292,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8203703003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8203703003",
    "posted": "2026-11-13",
    "source": "greenhouse"
   },
@@ -2297,17 +2407,6 @@
    "source": "greenhouse"
   },
   {
-   "id": "lever:quantinuum:0a46503e-63d6-423b-a308-a6486b7d9bf3",
-   "company": "quantinuum",
-   "title": "Mechanical Engineer - 1117",
-   "location": "US Broomfield, CO",
-   "department": "Quantum Computing Hardware",
-   "remote": false,
-   "url": "https://jobs.eu.lever.co/quantinuum/0a46503e-63d6-423b-a308-a6486b7d9bf3",
-   "posted": "2026-11-10",
-   "source": "lever"
-  },
-  {
    "id": "lever:q-ctrl:876f51d6-7e6c-410f-8fcb-b5dd31a4c107",
    "company": "q-ctrl",
    "title": "Laboratory and Safety Manager (WHS)",
@@ -2347,7 +2446,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8200665003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8200665003",
    "posted": "2026-11-10",
    "source": "greenhouse"
   },
@@ -2358,7 +2457,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8200649003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8200649003",
    "posted": "2026-11-10",
    "source": "greenhouse"
   },
@@ -2369,7 +2468,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8200617003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8200617003",
    "posted": "2026-11-10",
    "source": "greenhouse"
   },
@@ -2380,7 +2479,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8200573003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8200573003",
    "posted": "2026-11-10",
    "source": "greenhouse"
   },
@@ -2391,7 +2490,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8200567003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8200567003",
    "posted": "2026-11-10",
    "source": "greenhouse"
   },
@@ -2402,7 +2501,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8200566003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8200566003",
    "posted": "2026-11-10",
    "source": "greenhouse"
   },
@@ -2457,7 +2556,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8196819003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8196819003",
    "posted": "2026-11-09",
    "source": "greenhouse"
   },
@@ -2468,7 +2567,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8080205003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8080205003",
    "posted": "2026-11-09",
    "source": "greenhouse"
   },
@@ -2479,7 +2578,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8043401003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8043401003",
    "posted": "2026-11-09",
    "source": "greenhouse"
   },
@@ -2655,7 +2754,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8196949003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8196949003",
    "posted": "2026-11-05",
    "source": "greenhouse"
   },
@@ -2730,7 +2829,7 @@
    "company": "quantinuum",
    "title": "Advanced Compiler Engineer - Quantum Software - 1044",
    "location": "UK Cambridge",
-   "department": "Quantum Computing Software",
+   "department": "Quantum Computing Hardware",
    "remote": false,
    "url": "https://jobs.eu.lever.co/quantinuum/43102ff8-2cb9-44f3-8dc9-9dc4463a8830",
    "posted": "2026-11-04",
@@ -2761,7 +2860,7 @@
   {
    "id": "lever:atom-computing:b176f2c7-3ea4-4cc5-89d3-47e35f54f142",
    "company": "atom-computing",
-   "title": "Project Engineer",
+   "title": "Technical Project Engineer",
    "location": "Boulder, CO",
    "department": "Research Programs",
    "remote": false,
@@ -2831,7 +2930,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8184512003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8184512003",
    "posted": "2026-11-03",
    "source": "greenhouse"
   },
@@ -2842,7 +2941,7 @@
    "location": "New York",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8184378003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8184378003",
    "posted": "2026-11-03",
    "source": "greenhouse"
   },
@@ -2853,7 +2952,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8184266003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8184266003",
    "posted": "2026-11-03",
    "source": "greenhouse"
   },
@@ -2864,7 +2963,7 @@
    "location": "Palo Alto, California; United States",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8182734003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8182734003",
    "posted": "2026-11-03",
    "source": "greenhouse"
   },
@@ -2875,7 +2974,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8182664003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8182664003",
    "posted": "2026-11-03",
    "source": "greenhouse"
   },
@@ -2897,7 +2996,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8163526003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8163526003",
    "posted": "2026-11-02",
    "source": "greenhouse"
   },
@@ -2963,7 +3062,7 @@
    "location": "Brisbane, Queensland, Australia",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8044771003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8044771003",
    "posted": "2026-10-30",
    "source": "greenhouse"
   },
@@ -3051,7 +3150,7 @@
    "location": "Daresbury, England",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8087214003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8087214003",
    "posted": "2026-10-29",
    "source": "greenhouse"
   },
@@ -3062,7 +3161,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8044767003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8044767003",
    "posted": "2026-10-29",
    "source": "greenhouse"
   },
@@ -3117,7 +3216,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8052209003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8052209003",
    "posted": "2026-10-28",
    "source": "greenhouse"
   },
@@ -3128,7 +3227,7 @@
    "location": "Milpitas, California; Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8044810003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8044810003",
    "posted": "2026-10-28",
    "source": "greenhouse"
   },
@@ -3139,7 +3238,7 @@
    "location": "Daresbury, England",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8044789003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8044789003",
    "posted": "2026-10-28",
    "source": "greenhouse"
   },
@@ -3183,7 +3282,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8040245003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8040245003",
    "posted": "2026-10-26",
    "source": "greenhouse"
   },
@@ -3194,7 +3293,7 @@
    "location": "Canada; Daresbury, England; United States",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8039157003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8039157003",
    "posted": "2026-10-26",
    "source": "greenhouse"
   },
@@ -3337,7 +3436,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8037726003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8037726003",
    "posted": "2026-10-23",
    "source": "greenhouse"
   },
@@ -3491,7 +3590,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8038195003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8038195003",
    "posted": "2026-10-21",
    "source": "greenhouse"
   },
@@ -3843,7 +3942,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8034723003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8034723003",
    "posted": "2026-10-15",
    "source": "greenhouse"
   },
@@ -3854,7 +3953,7 @@
    "location": "Singapore",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8034705003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8034705003",
    "posted": "2026-10-15",
    "source": "greenhouse"
   },
@@ -3942,7 +4041,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8033613003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8033613003",
    "posted": "2026-10-14",
    "source": "greenhouse"
   },
@@ -3953,7 +4052,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8033608003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8033608003",
    "posted": "2026-10-14",
    "source": "greenhouse"
   },
@@ -4129,7 +4228,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7796329003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7796329003",
    "posted": "2026-10-08",
    "source": "greenhouse"
   },
@@ -4195,7 +4294,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8016292003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8016292003",
    "posted": "2026-10-07",
    "source": "greenhouse"
   },
@@ -4393,7 +4492,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8010626003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8010626003",
    "posted": "2026-10-01",
    "source": "greenhouse"
   },
@@ -4426,7 +4525,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8009539003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8009539003",
    "posted": "2026-09-30",
    "source": "greenhouse"
   },
@@ -4437,7 +4536,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8009521003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8009521003",
    "posted": "2026-09-30",
    "source": "greenhouse"
   },
@@ -4448,7 +4547,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8009508003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8009508003",
    "posted": "2026-09-30",
    "source": "greenhouse"
   },
@@ -4473,17 +4572,6 @@
    "url": "https://ionq.com/job?gh_jid=6205847004",
    "posted": "2026-09-30",
    "source": "greenhouse"
-  },
-  {
-   "id": "ashby:sandboxaq:d4413213-2286-41a7-b1c0-4220848946aa",
-   "company": "sandboxaq",
-   "title": "Staff Brand Designer, Graphic & Web",
-   "location": "United States",
-   "department": "Product",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/sandboxaq/d4413213-2286-41a7-b1c0-4220848946aa",
-   "posted": "2026-09-30",
-   "source": "ashby"
   },
   {
    "id": "lever:quantinuum:2cb181ff-b837-4a9f-ae15-8bdbbca93404",
@@ -4547,7 +4635,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8008536003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8008536003",
    "posted": "2026-09-29",
    "source": "greenhouse"
   },
@@ -4613,7 +4701,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8007039003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8007039003",
    "posted": "2026-09-28",
    "source": "greenhouse"
   },
@@ -4756,7 +4844,7 @@
    "location": "Daresbury, England",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=8004824003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8004824003",
    "posted": "2026-09-24",
    "source": "greenhouse"
   },
@@ -5086,7 +5174,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7994511003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7994511003",
    "posted": "2026-09-14",
    "source": "greenhouse"
   },
@@ -5097,7 +5185,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7994509003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7994509003",
    "posted": "2026-09-14",
    "source": "greenhouse"
   },
@@ -5262,7 +5350,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7989251003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7989251003",
    "posted": "2026-09-08",
    "source": "greenhouse"
   },
@@ -5350,7 +5438,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7918361003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7918361003",
    "posted": "2026-09-01",
    "source": "greenhouse"
   },
@@ -5394,7 +5482,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7979452003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7979452003",
    "posted": "2026-08-27",
    "source": "greenhouse"
   },
@@ -5405,7 +5493,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7978876003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7978876003",
    "posted": "2026-08-27",
    "source": "greenhouse"
   },
@@ -5548,7 +5636,7 @@
    "location": "Australia",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7919596003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7919596003",
    "posted": "2026-08-20",
    "source": "greenhouse"
   },
@@ -5603,7 +5691,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7896348003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7896348003",
    "posted": "2026-08-18",
    "source": "greenhouse"
   },
@@ -5713,7 +5801,7 @@
    "location": "Australia",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7821980003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7821980003",
    "posted": "2026-08-12",
    "source": "greenhouse"
   },
@@ -5724,7 +5812,7 @@
    "location": "District of Columbia",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7856097003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7856097003",
    "posted": "2026-08-11",
    "source": "greenhouse"
   },
@@ -5757,7 +5845,7 @@
    "location": "Australia",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7836098003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7836098003",
    "posted": "2026-08-07",
    "source": "greenhouse"
   },
@@ -5790,7 +5878,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7821951003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7821951003",
    "posted": "2026-07-30",
    "source": "greenhouse"
   },
@@ -5801,7 +5889,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7821940003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7821940003",
    "posted": "2026-07-30",
    "source": "greenhouse"
   },
@@ -5823,7 +5911,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7817826003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7817826003",
    "posted": "2026-07-27",
    "source": "greenhouse"
   },
@@ -5955,7 +6043,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7799308003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7799308003",
    "posted": "2026-07-13",
    "source": "greenhouse"
   },
@@ -5969,17 +6057,6 @@
    "url": "https://ionq.com/job?gh_jid=6111676004",
    "posted": "2026-07-13",
    "source": "greenhouse"
-  },
-  {
-   "id": "lever:rigetti:256218b9-f863-4583-b93b-bb08031929bf",
-   "company": "rigetti",
-   "title": "Senior Quantum Field Engineer",
-   "location": "US or UK Locations",
-   "department": "Quantum Engineering",
-   "remote": false,
-   "url": "https://jobs.lever.co/rigetti/256218b9-f863-4583-b93b-bb08031929bf",
-   "posted": "2026-07-08",
-   "source": "lever"
   },
   {
    "id": "greenhouse:quera:5310818008",
@@ -6032,7 +6109,7 @@
    "location": "Brisbane, Queensland, Australia; Daresbury, England",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7695577003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7695577003",
    "posted": "2026-06-23",
    "source": "greenhouse"
   },
@@ -6098,7 +6175,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7775554003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7775554003",
    "posted": "2026-06-16",
    "source": "greenhouse"
   },
@@ -6109,7 +6186,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7775551003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7775551003",
    "posted": "2026-06-16",
    "source": "greenhouse"
   },
@@ -6164,7 +6241,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7767571003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7767571003",
    "posted": "2026-06-09",
    "source": "greenhouse"
   },
@@ -6175,7 +6252,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7767551003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7767551003",
    "posted": "2026-06-09",
    "source": "greenhouse"
   },
@@ -6186,7 +6263,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7767545003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7767545003",
    "posted": "2026-06-09",
    "source": "greenhouse"
   },
@@ -6197,7 +6274,7 @@
    "location": "Daresbury, England",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7727655003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7727655003",
    "posted": "2026-06-05",
    "source": "greenhouse"
   },
@@ -6219,7 +6296,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7760358003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7760358003",
    "posted": "2026-06-01",
    "source": "greenhouse"
   },
@@ -6329,7 +6406,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7743064003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7743064003",
    "posted": "2026-05-21",
    "source": "greenhouse"
   },
@@ -6373,7 +6450,7 @@
    "location": "Daresbury, England",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7728563003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7728563003",
    "posted": "2026-05-08",
    "source": "greenhouse"
   },
@@ -6384,7 +6461,7 @@
    "location": "Daresbury, England",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7728553003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7728553003",
    "posted": "2026-05-08",
    "source": "greenhouse"
   },
@@ -6395,7 +6472,7 @@
    "location": "Daresbury, England",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7728495003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7728495003",
    "posted": "2026-05-08",
    "source": "greenhouse"
   },
@@ -6406,7 +6483,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7686599003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7686599003",
    "posted": "2026-05-06",
    "source": "greenhouse"
   },
@@ -6439,7 +6516,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7715494003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7715494003",
    "posted": "2026-04-29",
    "source": "greenhouse"
   },
@@ -6450,7 +6527,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7709053003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7709053003",
    "posted": "2026-04-29",
    "source": "greenhouse"
   },
@@ -6461,7 +6538,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7715471003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7715471003",
    "posted": "2026-04-28",
    "source": "greenhouse"
   },
@@ -6472,7 +6549,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7715451003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7715451003",
    "posted": "2026-04-28",
    "source": "greenhouse"
   },
@@ -6505,7 +6582,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7695744003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7695744003",
    "posted": "2026-04-15",
    "source": "greenhouse"
   },
@@ -6516,7 +6593,7 @@
    "location": "Remote",
    "department": "",
    "remote": true,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7695559003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7695559003",
    "posted": "2026-04-15",
    "source": "greenhouse"
   },
@@ -6527,7 +6604,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7695711003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7695711003",
    "posted": "2026-04-09",
    "source": "greenhouse"
   },
@@ -6538,7 +6615,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7695693003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7695693003",
    "posted": "2026-04-09",
    "source": "greenhouse"
   },
@@ -6582,7 +6659,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7685892003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7685892003",
    "posted": "2026-03-31",
    "source": "greenhouse"
   },
@@ -6813,7 +6890,7 @@
    "location": "Milpitas, California; Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7603137003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7603137003",
    "posted": "2026-01-26",
    "source": "greenhouse"
   },
@@ -6879,7 +6956,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7581305003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7581305003",
    "posted": "2026-01-07",
    "source": "greenhouse"
   },
@@ -6890,7 +6967,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7568801003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7568801003",
    "posted": "2025-12-22",
    "source": "greenhouse"
   },
@@ -6901,7 +6978,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7545267003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7545267003",
    "posted": "2025-12-03",
    "source": "greenhouse"
   },
@@ -6912,7 +6989,7 @@
    "location": "Milpitas, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7545260003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7545260003",
    "posted": "2025-12-02",
    "source": "greenhouse"
   },
@@ -6956,7 +7033,7 @@
    "location": "Australia",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=7519464003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7519464003",
    "posted": "2025-11-05",
    "source": "greenhouse"
   },
@@ -6981,6 +7058,17 @@
    "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/4957381008",
    "posted": "2025-10-16",
    "source": "greenhouse"
+  },
+  {
+   "id": "lever:atom-computing:da6f433e-2dbd-4b9c-aeb5-432dc94ae5ec",
+   "company": "atom-computing",
+   "title": "Facilities Operations Manager",
+   "location": "Boulder, CO",
+   "department": "Operations",
+   "remote": false,
+   "url": "https://jobs.lever.co/atomcomputing/da6f433e-2dbd-4b9c-aeb5-432dc94ae5ec",
+   "posted": "2025-07-23",
+   "source": "lever"
   },
   {
    "id": "greenhouse:quera:4772957008",
@@ -7033,7 +7121,7 @@
    "location": "Remote",
    "department": "",
    "remote": true,
-   "url": "https://www.psiquantum.com/apply?gh_jid=6536805003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=6536805003",
    "posted": "2025-04-24",
    "source": "greenhouse"
   },
@@ -7209,7 +7297,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=4633782003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=4633782003",
    "posted": "2021-07-27",
    "source": "greenhouse"
   },
@@ -7220,7 +7308,7 @@
    "location": "Palo Alto, California",
    "department": "",
    "remote": false,
-   "url": "https://www.psiquantum.com/apply?gh_jid=4621252003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=4621252003",
    "posted": "2021-07-27",
    "source": "greenhouse"
   },
