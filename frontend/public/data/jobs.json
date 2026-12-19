@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-18T16:37:52+00:00",
+ "generated_at": "2026-12-19T15:41:54+00:00",
  "boards": [
   {
    "company": "ionq",
    "ats": "greenhouse",
    "careers_url": "https://ionq.com/careers",
-   "open_roles": 124,
-   "checked": "2026-12-18"
+   "open_roles": 122,
+   "checked": "2026-12-19"
   },
   {
    "company": "quantinuum",
    "ats": "lever",
    "careers_url": "https://www.quantinuum.com/careers",
-   "open_roles": 121,
-   "checked": "2026-12-18"
+   "open_roles": 123,
+   "checked": "2026-12-19"
   },
   {
    "company": "rigetti",
    "ats": "lever",
    "careers_url": "https://www.rigetti.com/careers",
    "open_roles": 13,
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   {
    "company": "d-wave",
@@ -34,7 +34,7 @@
    "ats": "greenhouse",
    "careers_url": "https://www.psiquantum.com/careers",
    "open_roles": 97,
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   {
    "company": "xanadu",
@@ -48,7 +48,7 @@
    "ats": "greenhouse",
    "careers_url": "https://www.quera.com/careers",
    "open_roles": 86,
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   {
    "company": "pasqal",
@@ -61,8 +61,8 @@
    "company": "atom-computing",
    "ats": "lever",
    "careers_url": "https://atom-computing.com/careers/",
-   "open_roles": 50,
-   "checked": "2026-12-18"
+   "open_roles": 52,
+   "checked": "2026-12-19"
   },
   {
    "company": "infleqtion",
@@ -83,7 +83,7 @@
    "ats": "lever",
    "careers_url": "https://alice-bob.com/careers/",
    "open_roles": 38,
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   {
    "company": "oqc",
@@ -132,7 +132,7 @@
    "ats": "greenhouse",
    "careers_url": "https://sqc.com/careers",
    "open_roles": 13,
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   {
    "company": "quantum-motion",
@@ -167,14 +167,14 @@
    "ats": "lever",
    "careers_url": "https://q-ctrl.com/careers",
    "open_roles": 27,
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   {
    "company": "riverlane",
    "ats": "greenhouse",
    "careers_url": "https://www.riverlane.com/careers",
    "open_roles": 30,
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   {
    "company": "phasecraft",
@@ -202,7 +202,7 @@
    "ats": "ashby",
    "careers_url": "https://www.sandboxaq.com/careers",
    "open_roles": 26,
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   {
    "company": "horizon-quantum",
@@ -244,14 +244,14 @@
    "ats": "lever",
    "careers_url": "https://www.zhinst.com/en/company/careers/",
    "open_roles": 12,
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   {
    "company": "pqshield",
    "ats": "greenhouse",
    "careers_url": "https://pqshield.com/careers/",
    "open_roles": 5,
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   {
    "company": "qunnect",
@@ -317,9 +317,20 @@
    "source": "lever"
   },
   {
+   "id": "lever:quantinuum:7048893c-bbc4-4a79-a718-ebdb62b805c5",
+   "company": "quantinuum",
+   "title": "Backend engineer - Web team - 1204",
+   "location": "UK Cambridge",
+   "department": "Quantum Computing Software",
+   "remote": false,
+   "url": "https://jobs.eu.lever.co/quantinuum/7048893c-bbc4-4a79-a718-ebdb62b805c5",
+   "posted": "2026-12-18",
+   "source": "lever"
+  },
+  {
    "id": "lever:quantinuum:6236f5cc-b251-437d-ba99-25936d2c30c1",
    "company": "quantinuum",
-   "title": "Site Reliability Engineer - Web Team",
+   "title": "Site Reliability Engineer - Web Team - 1206",
    "location": "UK Cambridge",
    "department": "Quantum Computing Software",
    "remote": false,
@@ -330,11 +341,33 @@
   {
    "id": "lever:quantinuum:20fe98ff-582c-45f1-aa53-4c71b6c55b8b",
    "company": "quantinuum",
-   "title": "Full-stack Engineer - Web Team",
+   "title": "Full-stack Engineer - Web Team - 1205",
    "location": "UK Cambridge",
    "department": "Quantum Computing Software",
    "remote": false,
    "url": "https://jobs.eu.lever.co/quantinuum/20fe98ff-582c-45f1-aa53-4c71b6c55b8b",
+   "posted": "2026-12-18",
+   "source": "lever"
+  },
+  {
+   "id": "lever:atom-computing:a32c6ba5-070a-4a61-af56-3fac33739d8b",
+   "company": "atom-computing",
+   "title": "Opto-Mechanical Engineering Manager",
+   "location": "Boulder, CO",
+   "department": "Optical Engineering",
+   "remote": false,
+   "url": "https://jobs.lever.co/atomcomputing/a32c6ba5-070a-4a61-af56-3fac33739d8b",
+   "posted": "2026-12-18",
+   "source": "lever"
+  },
+  {
+   "id": "lever:atom-computing:1c0aa2f3-b6f2-469c-a880-114bc69349d0",
+   "company": "atom-computing",
+   "title": "Senior Quantum Error Correction Software Engineer",
+   "location": "Berkeley, CA",
+   "department": "Quantum Error Correction",
+   "remote": false,
+   "url": "https://jobs.lever.co/atomcomputing/1c0aa2f3-b6f2-469c-a880-114bc69349d0",
    "posted": "2026-12-18",
    "source": "lever"
   },
@@ -347,6 +380,28 @@
    "remote": false,
    "url": "https://jobs.lever.co/alice-bob/3dcce2fb-e791-4f12-b17c-efc26e9f987c",
    "posted": "2026-12-18",
+   "source": "lever"
+  },
+  {
+   "id": "lever:quantinuum:fb55a07d-8627-4f46-a7fc-f44cecd690e9",
+   "company": "quantinuum",
+   "title": "Mechanical Engineer II - 1201",
+   "location": "US Albuquerque, NM",
+   "department": "Quantum Computing Hardware",
+   "remote": false,
+   "url": "https://jobs.eu.lever.co/quantinuum/fb55a07d-8627-4f46-a7fc-f44cecd690e9",
+   "posted": "2026-12-17",
+   "source": "lever"
+  },
+  {
+   "id": "lever:quantinuum:ee895fd9-0e4c-4d63-b51a-b5be38bd5be2",
+   "company": "quantinuum",
+   "title": "Layout Engineering Manager - 1198",
+   "location": "US Brooklyn Park, MN",
+   "department": "Quantum Computing Hardware",
+   "remote": false,
+   "url": "https://jobs.eu.lever.co/quantinuum/ee895fd9-0e4c-4d63-b51a-b5be38bd5be2",
+   "posted": "2026-12-17",
    "source": "lever"
   },
   {
@@ -489,6 +544,17 @@
    "department": "Fab Operations",
    "remote": false,
    "url": "https://jobs.lever.co/rigetti/737e2452-a69a-4e87-81ac-eae4e5029dd2",
+   "posted": "2026-12-16",
+   "source": "lever"
+  },
+  {
+   "id": "lever:quantinuum:8a5ba02a-d22e-4cf8-82fa-832f8949c115",
+   "company": "quantinuum",
+   "title": "Advanced Test Engineer - 1194",
+   "location": "US Broomfield, CO",
+   "department": "Quantum Computing Hardware",
+   "remote": false,
+   "url": "https://jobs.eu.lever.co/quantinuum/8a5ba02a-d22e-4cf8-82fa-832f8949c115",
    "posted": "2026-12-16",
    "source": "lever"
   },
@@ -2216,17 +2282,6 @@
    "department": "Quantum Computing Hardware",
    "remote": false,
    "url": "https://jobs.eu.lever.co/quantinuum/811988f8-b0b9-4820-9002-73c671343b46",
-   "posted": "2026-11-13",
-   "source": "lever"
-  },
-  {
-   "id": "lever:quantinuum:20c67089-0a45-4e47-aaaf-c3e7e763d9c6",
-   "company": "quantinuum",
-   "title": "Software Engineer in Test -Quantum - 1134",
-   "location": "UK Cambridge",
-   "department": "Quantum Computing Hardware",
-   "remote": false,
-   "url": "https://jobs.eu.lever.co/quantinuum/20c67089-0a45-4e47-aaaf-c3e7e763d9c6",
    "posted": "2026-11-13",
    "source": "lever"
   },
@@ -4244,17 +4299,6 @@
    "source": "greenhouse"
   },
   {
-   "id": "lever:quantinuum:fb93d5c4-27a5-47d3-a9a5-2187a2d3b817",
-   "company": "quantinuum",
-   "title": "Principal Physicist – System Modeling & Operation Optimization | 1046",
-   "location": "US Remote",
-   "department": "Quantum Computing Hardware",
-   "remote": true,
-   "url": "https://jobs.eu.lever.co/quantinuum/fb93d5c4-27a5-47d3-a9a5-2187a2d3b817",
-   "posted": "2026-10-07",
-   "source": "lever"
-  },
-  {
    "id": "lever:quantinuum:90226dc0-8b2b-4ca5-a68d-aa72f7cb3ac3",
    "company": "quantinuum",
    "title": "Lead Manufacturing Engineer -1056",
@@ -4330,17 +4374,6 @@
    "url": "https://jobs.lever.co/atomcomputing/2ca607a9-d4b8-4a47-ab68-fb82d10082a9",
    "posted": "2026-10-06",
    "source": "lever"
-  },
-  {
-   "id": "greenhouse:ionq:6215966004",
-   "company": "ionq",
-   "title": "Quantum Network Support Engineer",
-   "location": "Chattanooga, Tennessee, United States",
-   "department": "",
-   "remote": false,
-   "url": "https://ionq.com/job?gh_jid=6215966004",
-   "posted": "2026-10-06",
-   "source": "greenhouse"
   },
   {
    "id": "greenhouse:ionq:6211957004",
@@ -5201,17 +5234,6 @@
    "source": "greenhouse"
   },
   {
-   "id": "greenhouse:ionq:6186549004",
-   "company": "ionq",
-   "title": "Senior Harness Engineer",
-   "location": "Louisville, Colorado, United States",
-   "department": "",
-   "remote": false,
-   "url": "https://ionq.com/job?gh_jid=6186549004",
-   "posted": "2026-09-14",
-   "source": "greenhouse"
-  },
-  {
    "id": "greenhouse:ionq:6186363004",
    "company": "ionq",
    "title": "Senior QPU Design Engineer",
@@ -5307,17 +5329,6 @@
    "department": "Quantum Computing Hardware",
    "remote": false,
    "url": "https://jobs.eu.lever.co/quantinuum/1d6e0d13-6ca5-48f9-b6e1-c7c84ff071f8",
-   "posted": "2026-09-09",
-   "source": "lever"
-  },
-  {
-   "id": "lever:atom-computing:3600b9c7-b55a-4619-9ab0-17c4769a7e2b",
-   "company": "atom-computing",
-   "title": "Laser Engineer",
-   "location": "Boulder, CO",
-   "department": "Quantum Engineering",
-   "remote": false,
-   "url": "https://jobs.lever.co/atomcomputing/3600b9c7-b55a-4619-9ab0-17c4769a7e2b",
    "posted": "2026-09-09",
    "source": "lever"
   },
@@ -6024,6 +6035,17 @@
    "url": "https://www.riverlane.com/jobs?gh_jid=4929827101#vacancies",
    "posted": "2026-07-16",
    "source": "greenhouse"
+  },
+  {
+   "id": "lever:atom-computing:a86e76a8-0848-494d-9f37-8f2a66b195fb",
+   "company": "atom-computing",
+   "title": "Senior Quantum Applications Engineer",
+   "location": "Berkeley, CA",
+   "department": "Quantum Error Correction",
+   "remote": false,
+   "url": "https://jobs.lever.co/atomcomputing/a86e76a8-0848-494d-9f37-8f2a66b195fb",
+   "posted": "2026-07-15",
+   "source": "lever"
   },
   {
    "id": "greenhouse:ionq:6114918004",

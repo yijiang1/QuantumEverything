@@ -1,12 +1,82 @@
 [
  {
+  "title": "PhiWorks Raises $2 Million Pre-Seed Round to Commercialize Rottnest Quantum Kernel",
+  "summary": "PhiWorks, a spin-out from the Centre for Quantum Software and Information at the University of Technology Sydney (UTS), has closed a $2 million USD pre-seed funding round led by Ground State Ventures (formerly QDNL Participations). The company is developing the Rottnest Quantum Kernel, a software stack designed to handle compilation, orchestration, scheduling, and runtime operations for quantum processors scaling to thousands or millions of physical qubits. The post PhiWorks Raises $2 Million Pr",
+  "link": "https://quantumcomputingreport.com/phiworks-raises-2-million-pre-seed-round-to-commercialize-rottnest-quantum-kernel/",
+  "published": "Sat, 19 Dec 2026 01:36:43 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797694900.8725166,
+  "id": "75064aadc013"
+ },
+ {
+  "title": "Elevate Quantum and Quantum Machines Establish Open Testbed Pairing 27-Qubit IBM Quantum Falcon Chip with Third-Party Control",
+  "summary": "Elevate Quantum and Quantum Machines are establishing an open quantum hardware testbed in Albuquerque, New Mexico, utilizing a 27-qubit IBM Quantum Falcon processor integrated with Quantum Machines control electronics. They will be taking advantage of a new IBM program to make the legacy IBM Quantum Falcon chip available to select organizations to support research, education, and ecosystem growth. The post Elevate Quantum and Quantum Machines Establish Open Testbed Pairing 27-Qubit IBM Quantum F",
+  "link": "https://quantumcomputingreport.com/elevate-quantum-and-quantum-machines-establish-open-testbed-pairing-27-qubit-ibm-quantum-falcon-chip-with-third-party-control/",
+  "published": "Sat, 19 Dec 2026 00:21:22 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797694900.8725166,
+  "id": "c887fbb62082"
+ },
+ {
+  "title": "Atom Computing Opens Toronto Research and Development Office for Quantum Photonics",
+  "summary": "Atom Computing, a Boulder, Colorado-based developer of neutral-atom quantum computers, is opening a new research and development office in Toronto, Ontario. The facility expands the company's international operations and is designated to advance photonics and optical technologies required for future hardware generations. The post Atom Computing Opens Toronto Research and Development Office for Quantum Photonics appeared first on Quantum Computing Report .",
+  "link": "https://quantumcomputingreport.com/atom-computing-opens-toronto-research-and-development-office-for-quantum-photonics/",
+  "published": "Fri, 18 Dec 2026 22:35:01 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797694900.8725166,
+  "id": "f757889cb590"
+ },
+ {
+  "title": "Silicon Quantum Computing and Maybell Quantum Partner on Modular Cryogenic Infrastructure for 2027 Sydney Deployment",
+  "summary": "Silicon Quantum Computing (SQC) has entered into a multi-year agreement with Maybell Quantum to deploy the ColdCloud cryogenic cooling platform at SQC's facility in Sydney, Australia, in 2027. The infrastructure deployment supports SQC's stated roadmap objective of delivering a universal, fault-tolerant quantum computer by 2033. The post Silicon Quantum Computing and Maybell Quantum Partner on Modular Cryogenic Infrastructure for 2027 Sydney Deployment appeared first on Quantum Computing Report ",
+  "link": "https://quantumcomputingreport.com/silicon-quantum-computing-and-maybell-quantum-partner-on-modular-cryogenic-infrastructure-for-2027-sydney-deployment/",
+  "published": "Fri, 18 Dec 2026 21:33:13 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797694900.8725166,
+  "id": "6d2c044135a2"
+ },
+ {
+  "title": "EigenOrbit Reruns Quantum Resource Estimates for RSA-2048 and Lattice Attacks",
+  "summary": "Insider Brief EigenOrbit has rerun published quantum resource estimates for factoring RSA-2048 and evaluated the cost formula for an Anthropic lattice algorithm, adding the results to its quantum threat register. Its analysis reproduced Craig Gidney’s 2025 RSA-2048 estimate and modelled how different hardware error rates could affect the physical qubit requirements. The company’s register tracks […]",
+  "link": "https://thequantuminsider.com/2026/12/18/eigenorbit-quantum-resource-estimates-rsa-2048-lattice-attacks/",
+  "published": "Fri, 18 Dec 2026 19:00:09 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797694900.8725166,
+  "id": "ea9632ce5ee0"
+ },
+ {
+  "title": "AFOSR and LPS Open FY2027 INQS Solicitation Targeting Up to Eight Novel Qubit Awards for Fault-Tolerant Systems",
+  "summary": "The AFOSR and LPS opened the FY2027 INQS solicitation to fund up to eight awards for non-incremental qubit architectures supporting fault-tolerant quantum computing. The program features two tiers: Level 1 provides up to $300,000 over two years for theoretical modeling, while Level 2 offers up to $1.5 million over three years for experimental demonstrations. White papers are due by January 26, 2027, followed by full proposals due April 2, 2027. The post AFOSR and LPS Open FY2027 INQS Solicitatio",
+  "link": "https://quantumcomputingreport.com/afosr-and-lps-open-fy2027-inqs-solicitation-targeting-up-to-eight-novel-qubit-awards-for-fault-tolerant-systems/",
+  "published": "Fri, 18 Dec 2026 17:13:10 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797694900.8725166,
+  "id": "4b0c7284dbd9"
+ },
+ {
+  "title": "Zapata Quantum Launches Dynamic Q-Day Clock Modeling 2030 ECC and 2031 RSA-2048 Threat Horizons",
+  "summary": "Zapata Quantum has launched a dynamic Q-Day Clock dashboard estimating that elliptic-curve cryptography (secp256k1) and RSA-2048 could be broken by 2030 and 2031, respectively. Powered by the Quantum Pilot platform, the tool continuously updates threat timelines based on real-time hardware roadmaps and cryptanalysis research. Designed to help enterprises plan post-quantum migrations, the platform also evaluates timelines for commercial quantum advantages in fields like drug discovery and finance",
+  "link": "https://quantumcomputingreport.com/zapata-quantum-launches-dynamic-q-day-clock-modeling-2030-ecc-and-2031-rsa-2048-threat-horizons/",
+  "published": "Fri, 18 Dec 2026 16:28:39 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797694900.8725166,
+  "id": "aede41476996"
+ },
+ {
   "title": "Google Quantum AI and KTH Estimate Parallelized Quantum Fleet Could Cut secp256k1 On-Spend Attack Time to 21 Seconds",
   "summary": "Researchers from Google Quantum AI and KTH estimate that parallelizing Shor's algorithm across a fleet of quantum computers could reduce the attack time on secp256k1 private keys to just 21 seconds. This dramatic speedup significantly increases the success probability of on-spend attacks across major proof-of-work blockchains, highlighting an urgent need for migration to post-quantum signatures. The post Google Quantum AI and KTH Estimate Parallelized Quantum Fleet Could Cut secp256k1 On-Spend A",
   "link": "https://quantumcomputingreport.com/google-quantum-ai-and-kth-estimate-parallelized-quantum-fleet-could-cut-secp256k1-on-spend-attack-time-to-21-seconds/",
   "published": "Fri, 18 Dec 2026 16:21:06 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797611859.2516167,
+  "fetched_at": 1797694900.8725166,
   "id": "3341794de9fa"
  },
  {
@@ -16,7 +86,7 @@
   "published": "Fri, 18 Dec 2026 14:38:59 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797611859.2516167,
+  "fetched_at": 1797694900.8725166,
   "id": "7d5f2a7652e9"
  },
  {
@@ -26,7 +96,7 @@
   "published": "Fri, 18 Dec 2026 14:15:00 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797611859.2516167,
+  "fetched_at": 1797694900.8725166,
   "id": "505a8e70c77d"
  },
  {
@@ -36,7 +106,7 @@
   "published": "Fri, 18 Dec 2026 13:03:29 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797611859.2516167,
+  "fetched_at": 1797694900.8725166,
   "id": "9c1a0f0ed835"
  },
  {
@@ -46,7 +116,7 @@
   "published": "Fri, 18 Dec 2026 12:56:42 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797611859.2516167,
+  "fetched_at": 1797694900.8725166,
   "id": "59421e156a77"
  },
  {
@@ -56,7 +126,7 @@
   "published": "Fri, 18 Dec 2026 12:42:07 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797611859.2516167,
+  "fetched_at": 1797694900.8725166,
   "id": "326706dbdddd"
  },
  {
@@ -66,7 +136,7 @@
   "published": "Fri, 18 Dec 2026 12:41:26 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797611859.2516167,
+  "fetched_at": 1797694900.8725166,
   "id": "6af252aba6a5"
  },
  {
@@ -106,7 +176,7 @@
   "published": "Fri, 18 Dec 2026 10:50:24 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797611859.2516167,
+  "fetched_at": 1797694900.8725166,
   "id": "8c18eba1fd4c"
  },
  {
@@ -116,7 +186,7 @@
   "published": "Fri, 18 Dec 2026 09:00:38 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797611859.2516167,
+  "fetched_at": 1797694900.8725166,
   "id": "261d0123a96f"
  },
  {
@@ -126,7 +196,7 @@
   "published": "Fri, 18 Dec 2026 07:20:00 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797611859.2516167,
+  "fetched_at": 1797694900.8725166,
   "id": "97918f26ff9f"
  },
  {
@@ -136,7 +206,7 @@
   "published": "Fri, 18 Dec 2026 07:00:00 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797611859.2516167,
+  "fetched_at": 1797694900.8725166,
   "id": "2da89de0af40"
  },
  {
@@ -166,7 +236,7 @@
   "published": "Thu, 17 Dec 2026 14:31:05 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797611859.2516167,
+  "fetched_at": 1797694900.8725166,
   "id": "437ce8b599d5"
  },
  {
@@ -176,7 +246,7 @@
   "published": "Thu, 17 Dec 2026 14:21:47 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797611859.2516167,
+  "fetched_at": 1797694900.8725166,
   "id": "7aab01c20308"
  },
  {
@@ -1786,7 +1856,7 @@
   "published": "Tue, 08 Dec 2026 11:00:06 -0500",
   "source": "NSF",
   "category": "Government",
-  "fetched_at": 1797611859.2516167,
+  "fetched_at": 1797694900.8725166,
   "id": "19822e3e91a1"
  },
  {
@@ -1928,75 +1998,5 @@
   "category": "Industry",
   "fetched_at": 1796768047.598708,
   "id": "0a0f2e54a52e"
- },
- {
-  "title": "Photonic Inc. and Maybell Quantum Partner on Modular Cryogenic Cooling for Distributed Quantum Systems",
-  "summary": "Photonic Inc. and Maybell Quantum have partnered to integrate Maybell's ColdCloud modular cryogenic infrastructure with Photonic's optically linked spin-qubit architecture. This collaboration aims to provide scalable, high-power 1 K cooling for distributed quantum processors within standard data-center footprints. The post Photonic Inc. and Maybell Quantum Partner on Modular Cryogenic Cooling for Distributed Quantum Systems appeared first on Quantum Computing Report .",
-  "link": "https://quantumcomputingreport.com/photonic-inc-and-maybell-quantum-partner-on-modular-cryogenic-cooling-for-distributed-quantum-systems/",
-  "published": "Tue, 08 Dec 2026 05:05:14 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796768047.598708,
-  "id": "b1277348c4e1"
- },
- {
-  "title": "Nord Quantique Expands Series A Financing to US$64 Million at US$1.4 Billion Valuation",
-  "summary": "Nord Quantique, a Sherbrooke-based quantum computing developer, has closed its Series A financing at US$64 million with a valuation of US$1.4 billion. Backed largely by Canadian investors, the funding will advance the company's superconducting bosonic processors and support its goal of achieving fault-tolerant quantum systems by 2030. The post Nord Quantique Expands Series A Financing to US$64 Million at US$1.4 Billion Valuation appeared first on Quantum Computing Report .",
-  "link": "https://quantumcomputingreport.com/nord-quantique-expands-series-a-financing-to-us64-million-at-us1-4-billion-valuation/",
-  "published": "Tue, 08 Dec 2026 05:00:56 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796768047.598708,
-  "id": "fb99214c1df3"
- },
- {
-  "title": "Inside Texas A&M’s Quantum Revolution",
-  "summary": "Insider Brief PRESS RELEASE — A technological race is underway — and Texas A&M University aims to put Texas and the nation at its forefront. Across the globe, scientists and engineers are racing to transform a once-theoretical frontier into technologies that could redefine how we compute, communicate, secure information and even understand the universe itself. […]",
-  "link": "https://thequantuminsider.com/2026/12/07/inside-texas-ams-quantum-revolution/",
-  "published": "Mon, 07 Dec 2026 17:28:14 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796689258.4700272,
-  "id": "b1f2ba25e77f"
- },
- {
-  "title": "Nine European QKD Developers Issue Joint Statement Urging Hybrid QKD and PQC Deployment for Digital Sovereignty",
-  "summary": "Nine European QKD companies have issued a joint statement urging public authorities and critical infrastructure operators to deploy hybrid QKD and Post-Quantum Cryptography architectures. Prompted by recent EU and U.S. policy and cybersecurity developments, the coalition outlines six priority actions—including aggressive migration timelines and long-term public procurement—to ensure Europe's digital sovereignty and mitigate future cryptographic risks. The post Nine European QKD Developers Issue ",
-  "link": "https://quantumcomputingreport.com/nine-european-qkd-developers-issue-joint-statement-urging-hybrid-qkd-and-pqc-deployment-for-digital-sovereignty/",
-  "published": "Mon, 07 Dec 2026 17:07:08 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796689258.4700272,
-  "id": "24cd3a60b488"
- },
- {
-  "title": "Quantum eMotion Launches Post-Quantum Cryptography Modernization Practice Following Plurilock Acquisition",
-  "summary": "Quantum eMotion has launched a Post-Quantum Cryptography Modernization Practice following its acquisition of Plurilock Security Inc. The initiative offers multi-tier migration services and workflow tools to help enterprises and government agencies transition to NIST-compliant quantum-secure standards by 2030-2031. Deployments leverage Quantum eMotion's hardware and software technologies alongside Plurilock's cybersecurity consulting. The post Quantum eMotion Launches Post-Quantum Cryptography Mo",
-  "link": "https://quantumcomputingreport.com/quantum-emotion-launches-post-quantum-cryptography-modernization-practice-following-plurilock-acquisition/",
-  "published": "Mon, 07 Dec 2026 16:11:07 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796689258.4700272,
-  "id": "083e1312f54e"
- },
- {
-  "title": "KQC Korea and KEPCO KDN Sign MoU on Quantum Security and Computing",
-  "summary": "Insider Brief PRESS RELEASE — Korea Quantum Computing Co., Ltd. (“KQC Korea”), a wholly owned subsidiary of KQC Quantum, Inc. (“KQC”), which helps enterprises adopt quantum computing and quantum-safe security, today announced that it has signed a non-binding memorandum of understanding (“MOU”) with KEPCO KDN, the energy information and communications technology (“ICT”) subsidiary of Korea […]",
-  "link": "https://thequantuminsider.com/2026/12/07/kqc-korea-kepco-kdn-quantum-security-computing-mou/",
-  "published": "Mon, 07 Dec 2026 16:02:15 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796689258.4700272,
-  "id": "3316d3d9a664"
- },
- {
-  "title": "Patero and Heptagon IT Partner on Cryptographic Discovery and Post-Quantum Migration for Public-Sector Agencies",
-  "summary": "Patero and Heptagon IT have partnered to help U.S. federal and Alabama state agencies discover cryptographic assets and migrate to post-quantum cryptography. The collaboration utilizes Patero's PanoQoR and CryptoQoR platforms alongside Heptagon IT's systems integration expertise. This initiative aims to ensure compliance with upcoming federal post-quantum security deadlines and inventory mandates. The post Patero and Heptagon IT Partner on Cryptographic Discovery and Post-Quantum Migration for P",
-  "link": "https://quantumcomputingreport.com/patero-and-heptagon-it-partner-on-cryptographic-discovery-and-post-quantum-migration-for-public-sector-agencies/",
-  "published": "Mon, 07 Dec 2026 15:54:34 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796689258.4700272,
-  "id": "7621f98c77d8"
  }
 ]
