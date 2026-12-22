@@ -1,12 +1,132 @@
 [
  {
+  "title": "From Submarine Detection to Stolen Data, Congressional Report Outlines China’s Growing Quantum Ambitions",
+  "summary": "Insider’s Brief China is expanding its national quantum technology strategy to pursue fault-tolerant quantum computing, integrated space-ground quantum communications and high-precision quantum sensing, according to a congressional commission. The commission warns that China is already collecting encrypted American data in anticipation of future quantum computing capabilities that could enable its decryption. Chinese researchers are also […]",
+  "link": "https://thequantuminsider.com/2026/12/22/from-submarine-detection-to-stolen-data-congressional-report-outlines-chinas-growing-quantum-ambitions/",
+  "published": "Tue, 22 Dec 2026 13:28:47 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797961897.9289832,
+  "id": "39f4c5ae2ce6"
+ },
+ {
+  "title": "Infleqtion Agrees to Acquire Rydberg Technologies to Expand Quantum RF Sensing",
+  "summary": "Insider Brief Infleqtion has signed a definitive agreement to acquire Rydberg Technologies and its Berlin-based affiliate, Rydberg Photonics, to expand its quantum RF sensing capabilities. The proposed acquisition combines the companies’ Rydberg atom-based sensing and photonics expertise to develop smaller radio-frequency receivers for defence and commercial applications. The transaction is expected to close in 2027, […]",
+  "link": "https://thequantuminsider.com/2026/12/22/infleqtion-agrees-acquire-rydberg-technologies/",
+  "published": "Tue, 22 Dec 2026 13:21:19 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797961897.9289832,
+  "id": "057131efbbbc"
+ },
+ {
+  "title": "Aalto University Secures €16.5 Million for Quantum and Space Research",
+  "summary": "Insider Brief The Technology Industries of Finland Centennial Foundation has awarded €16.5 million to two Aalto University-led research programmes covering scalable quantum computing and very low Earth orbit satellites. The €9 million SQLab project will develop an autonomous quantum processing unit that integrates qubit control, readout, memory and feedback to address quantum computing scalability challenges. […]",
+  "link": "https://thequantuminsider.com/2026/12/22/aalto-university-16-5-million-quantum-space-research/",
+  "published": "Tue, 22 Dec 2026 13:04:23 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797961897.9289832,
+  "id": "a7791a8f8cef"
+ },
+ {
+  "title": "Canada Announces Second Phase of Quantum Champions Program with $200 Million in Proposed Funding",
+  "summary": "Insider Brief Canada has announced Phase 2 of its Canadian Quantum Champions Program, with up to $200 million in proposed contributions to support domestic quantum computing companies. The funding aims to help eligible companies advance towards fault-tolerant quantum computing and strengthen Canada’s domestic technology capabilities. Companies that complete Phase 1 and meet eligibility requirements will […]",
+  "link": "https://thequantuminsider.com/2026/12/22/canada-quantum-champions-program-phase-2-200-million/",
+  "published": "Tue, 22 Dec 2026 12:55:10 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797961897.9289832,
+  "id": "1ddbf89708b0"
+ },
+ {
+  "title": "TQI’s 5 Most-Read Quantum Security Stories of 2026",
+  "summary": "As artificial intelligence and quantum computing matured in 2026, cryptography was — by no means an exaggeration and perhaps an understatement — one of the biggest topics in the quantum industry and unquestionably the biggest story in the quantum security sector. Here are the five security stories published this year that drew the most readers […]",
+  "link": "https://thequantuminsider.com/2026/12/22/tqis-5-most-read-quantum-security-stories-of-2026/",
+  "published": "Tue, 22 Dec 2026 12:43:40 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797961897.9289832,
+  "id": "fcf449ab070f"
+ },
+ {
+  "title": "Merlin Cyber and Keyfactor Partner on Federal PQC Readiness",
+  "summary": "Insider Brief Merlin Cyber and Keyfactor have partnered to help U.S. federal agencies identify cryptographic risks and prepare for the transition to post-quantum cryptography. The partnership combines Keyfactor‘s AgileSec cryptographic discovery and crypto-agility capabilities with Merlin Cyber’s federal expertise and pre-tested security architectures. The solution will help agencies inventory cryptographic assets, assess risks and plan […]",
+  "link": "https://thequantuminsider.com/2026/12/22/merlin-cyber-keyfactor-federal-pqc-readiness/",
+  "published": "Tue, 22 Dec 2026 08:00:00 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1797961897.9289832,
+  "id": "8aa810c618a9"
+ },
+ {
+  "title": "U.S. Department of Energy FY 2027 Open Solicitation Funds Quantum Routing, Materials, Bioimaging, and Nuclear Physics QIS",
+  "summary": "The U.S. Department of Energy's FY 2027 Open Solicitation allocates approximately $400 million across six core program offices to fund research in Quantum Information Science, including quantum routing, materials, bioimaging, and nuclear physics. Eligible applicants like U.S. universities, nonprofits, and companies can submit proposals through September 2027, while DOE national labs may participate only as subrecipients. Source",
+  "link": "https://quantumcomputingreport.com/u-s-department-of-energy-fy-2027-open-solicitation-funds-quantum-routing-materials-bioimaging-and-nuclear-physics-qis/",
+  "published": "Tue, 22 Dec 2026 00:05:26 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797961897.9289832,
+  "id": "211c7a8b8f7c"
+ },
+ {
+  "title": "IBM Silicon Spin Qubit Team Demonstrates Multi-Code QEC and Sub-ppm Repetition Codes on 18-Qubit Processor",
+  "summary": "The IBM Silicon Spin Qubit Team demonstrated multi-round quantum error correction across three codes on an 18-qubit silicon processor using a cryoCMOS controller. By mitigating spin-state leakage with reset-if-leaked units, they stabilized surface-code performance and achieved sub-ppm logical error rates on distance-9 repetition codes. However, projections indicate that scaling beyond break-even will require improved isotopic purity, faster measurements, and enhanced hardware-code co-design. Sou",
+  "link": "https://quantumcomputingreport.com/ibm-silicon-spin-qubit-team-demonstrates-multi-code-qec-and-sub-ppm-repetition-codes-on-18-qubit-processor/",
+  "published": "Mon, 21 Dec 2026 23:32:32 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797961897.9289832,
+  "id": "3ca70cbb12db"
+ },
+ {
+  "title": "SemiQon Licenses Exclusive Rights from VTT to Commercialize Chip-Scale Electrical Cryo-Coolers",
+  "summary": "SemiQon has licensed exclusive commercial rights from VTT for patented chip-scale electrical cryo-cooling technology developed via the EU SoCool project. This solid-state solution replaces scarce liquid helium-3 stages to significantly shrink quantum cooling infrastructure. The technology will be integrated into SemiQon's cryogenic electronics portfolio for quantum computers, radiation detectors, and space instruments. Source",
+  "link": "https://quantumcomputingreport.com/semiqon-licenses-exclusive-rights-from-vtt-to-commercialize-chip-scale-electrical-cryo-coolers/",
+  "published": "Mon, 21 Dec 2026 23:22:40 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797961897.9289832,
+  "id": "6ed9c36d942a"
+ },
+ {
+  "title": "Finland’s SQLab Receives €9 Million ($9.6 Million USD) to Develop 3D-Packaged Autonomous QPU Operating at 10 Millikelvin",
+  "summary": "Finland’s SQLab has received €9 million to develop a 3D-packaged autonomous quantum processing unit operating at 10 millikelvin. Led by Aalto University, VTT, and the University of Oulu, the project aims to eliminate cryogenic bottlenecks and scale superconducting quantum computers. Source",
+  "link": "https://quantumcomputingreport.com/finlands-sqlab-receives-e9-million-9-6-million-usd-to-develop-3d-packaged-autonomous-qpu-operating-at-10-millikelvin/",
+  "published": "Mon, 21 Dec 2026 23:08:34 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797961897.9289832,
+  "id": "09d454050ba7"
+ },
+ {
+  "title": "Canada Announces Proposed $200M CAD ($139.2M USD) Phase 2 of the Canadian Quantum Champions Program",
+  "summary": "Canada has proposed a $200 million CAD Phase 2 for the Canadian Quantum Champions Program to scale domestic quantum computing hardware companies toward fault-tolerant systems. Operating under the Defence Industrial Strategy, eligibility is restricted to Phase 1 recipients who meet independent technical milestones. The initiative aims to retain sovereign quantum intellectual property, talent, and manufacturing for defense, cybersecurity, and advanced applications. Source",
+  "link": "https://quantumcomputingreport.com/canada-announces-proposed-200m-cad-139-2m-usd-phase-2-of-the-canadian-quantum-champions-program/",
+  "published": "Mon, 21 Dec 2026 22:43:01 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797961897.9289832,
+  "id": "f496455c3e17"
+ },
+ {
+  "title": "Pasqal and FPT Corporation Sign Seven-Year Agreement to Deploy 140-Qubit Orion Gamma System in Vietnam",
+  "summary": "Pasqal and FPT Corporation have signed a seven-year agreement to deploy Vietnam's first 100+ qubit quantum computer, the 140-qubit Orion Gamma, at the FPT AI Factory by 2027. Integrated with GPU infrastructure, the system will deliver quantum computing as a service across Asia for applications like industrial optimization and materials simulation. Source",
+  "link": "https://quantumcomputingreport.com/pasqal-and-fpt-corporation-sign-seven-year-agreement-to-deploy-140-qubit-orion-gamma-system-in-vietnam/",
+  "published": "Mon, 21 Dec 2026 22:23:35 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1797961897.9289832,
+  "id": "396399cd8059"
+ },
+ {
   "title": "Pasqal And FPT to Deploy 100+ Qubit Quantum Computer in Vietnam",
   "summary": "Insider Brief Pasqal and FPT Corporation signed a seven-year agreement to deploy a 140-qubit neutral-atom quantum computer in Vietnam and offer quantum computing services across Asia. Expected to become operational in 2027, the Orion Gamma system will be Vietnam’s first quantum computer with more than 100 qubits and Pasqal’s first commercial quantum computer sale and […]",
   "link": "https://thequantuminsider.com/2026/12/21/pasqal-and-fpt-to-deploy-100-qubit-quantum-computer-in-vietnam/",
   "published": "Mon, 21 Dec 2026 12:55:21 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797883485.0063655,
+  "fetched_at": 1797961897.9289832,
   "id": "55ab82b7945b"
  },
  {
@@ -16,7 +136,7 @@
   "published": "Mon, 21 Dec 2026 12:46:31 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797883485.0063655,
+  "fetched_at": 1797961897.9289832,
   "id": "97e8ed75cbbe"
  },
  {
@@ -26,7 +146,7 @@
   "published": "Mon, 21 Dec 2026 11:52:46 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797883485.0063655,
+  "fetched_at": 1797961897.9289832,
   "id": "e583500f786e"
  },
  {
@@ -36,7 +156,7 @@
   "published": "Mon, 21 Dec 2026 10:56:32 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1797883485.0063655,
+  "fetched_at": 1797961897.9289832,
   "id": "33061f59f5ec"
  },
  {
@@ -71,42 +191,42 @@
  },
  {
   "title": "Open Quantum Institute, Google Quantum AI, Microsoft, and NVIDIA Catalog 24 Super-Quadratic Advantage Regimes",
-  "summary": "Researchers from major tech and quantum institutions published a comprehensive compendium evaluating 24 computational problems for genuine super-quadratic quantum advantages. The report emphasizes overcoming end-to-end bottlenecks like data-loading and tomography costs, offering enterprise buyers an algorithms-first checklist to separate verifiable fault-tolerant targets from heuristic claims. The post Open Quantum Institute, Google Quantum AI, Microsoft, and NVIDIA Catalog 24 Super-Quadratic Ad",
+  "summary": "Researchers from major tech and quantum institutions published a comprehensive compendium evaluating 24 computational problems for genuine super-quadratic quantum advantages. The report emphasizes overcoming end-to-end bottlenecks like data-loading and tomography costs, offering enterprise buyers an algorithms-first checklist to separate verifiable fault-tolerant targets from heuristic claims. Source",
   "link": "https://quantumcomputingreport.com/open-quantum-institute-google-quantum-ai-microsoft-and-nvidia-catalog-24-super-quadratic-advantage-regimes/",
   "published": "Mon, 21 Dec 2026 07:42:25 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797883485.0063655,
+  "fetched_at": 1797961897.9289832,
   "id": "cb278b1cf11e"
  },
  {
   "title": "Researchers Release QVerBench and QVerLink to Automate Qiskit Code Migration Across Breaking SDK Versions",
-  "summary": "Researchers have introduced QVerBench and QVerLink, an open-source benchmark and knowledge-graph-guided framework designed to automate Qiskit code migration across breaking SDK versions. The framework leverages a Version Migration Knowledge Graph (VM-KG) and LibAlign post-processing to significantly improve LLM migration accuracy while reducing over-migration and import-path hallucinations. The post Researchers Release QVerBench and QVerLink to Automate Qiskit Code Migration Across Breaking SDK ",
+  "summary": "Researchers have introduced QVerBench and QVerLink, an open-source benchmark and knowledge-graph-guided framework designed to automate Qiskit code migration across breaking SDK versions. The framework leverages a Version Migration Knowledge Graph (VM-KG) and LibAlign post-processing to significantly improve LLM migration accuracy while reducing over-migration and import-path hallucinations. Source",
   "link": "https://quantumcomputingreport.com/researchers-release-qverbench-and-qverlink-to-automate-qiskit-code-migration-across-breaking-sdk-versions/",
   "published": "Mon, 21 Dec 2026 05:59:17 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797883485.0063655,
+  "fetched_at": 1797961897.9289832,
   "id": "3b9b118277d0"
  },
  {
   "title": "Google.org and Google Quantum AI Award 16 Academic Projects Targeting Early Fault-Tolerant Algorithms and QPU Security",
-  "summary": "Google.org and Google Quantum AI have awarded 16 academic projects up to $100,000 each to advance early fault-tolerant quantum algorithms and QPU security. The grants support 25 researchers across 17 global institutions focusing on resource-minimal primitives, error mitigation, and cloud-based quantum processor isolation. The post Google.org and Google Quantum AI Award 16 Academic Projects Targeting Early Fault-Tolerant Algorithms and QPU Security appeared first on Quantum Computing Report .",
+  "summary": "Google.org and Google Quantum AI have awarded 16 academic projects up to $100,000 each to advance early fault-tolerant quantum algorithms and QPU security. The grants support 25 researchers across 17 global institutions focusing on resource-minimal primitives, error mitigation, and cloud-based quantum processor isolation. Source",
   "link": "https://quantumcomputingreport.com/google-org-and-google-quantum-ai-award-16-academic-projects-targeting-early-fault-tolerant-algorithms-and-qpu-security/",
   "published": "Mon, 21 Dec 2026 05:44:33 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797883485.0063655,
+  "fetched_at": 1797961897.9289832,
   "id": "e10d3c6d9c4f"
  },
  {
   "title": "Fundación Cotec Report Maps Spain’s Quantum Ecosystem and Outlines Ten Actions to Scale Industrial Adoption",
-  "summary": "Fundación Cotec’s report assesses Spain’s quantum ecosystem, highlighting strengths in software and cryptography alongside heavy reliance on foreign hardware. It outlines ten priority actions to accelerate industrial adoption, bridge the gap between academic research and commercial deployment, and overcome financing and IP barriers. The post Fundación Cotec Report Maps Spain’s Quantum Ecosystem and Outlines Ten Actions to Scale Industrial Adoption appeared first on Quantum Computing Report .",
+  "summary": "Fundación Cotec’s report assesses Spain’s quantum ecosystem, highlighting strengths in software and cryptography alongside heavy reliance on foreign hardware. It outlines ten priority actions to accelerate industrial adoption, bridge the gap between academic research and commercial deployment, and overcome financing and IP barriers. Source",
   "link": "https://quantumcomputingreport.com/fundacion-cotec-report-maps-spains-quantum-ecosystem-and-outlines-ten-actions-to-scale-industrial-adoption/",
   "published": "Mon, 21 Dec 2026 05:15:35 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1797883485.0063655,
+  "fetched_at": 1797961897.9289832,
   "id": "2fd36690f6cb"
  },
  {
@@ -236,7 +356,7 @@
   "published": "Sat, 19 Dec 2026 09:11:11 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1797883485.0063655,
+  "fetched_at": 1797961897.9289832,
   "id": "4147fbfba0fb"
  },
  {
@@ -1878,125 +1998,5 @@
   "category": "Industry",
   "fetched_at": 1796865539.3317497,
   "id": "9f1d35c19285"
- },
- {
-  "title": "Wellcome Leap Launches $40 Million Quantum for Bio 2.0 Program With IBM, Quantinuum, QuEra, AstraZeneca, and Novartis",
-  "summary": "Wellcome Leap has launched the $40 million Quantum for Bio 2.0 program, backed by industry leaders like IBM, Quantinuum, QuEra, AstraZeneca, and Novartis. The three-year initiative focuses on using quantum-classical computing to model human drug metabolism and predict cytochrome P450 enzyme interactions. Ultimately, the program aims to reduce computational overhead by 1,000 times to accelerate pharmaceutical development. The post Wellcome Leap Launches $40 Million Quantum for Bio 2.0 Program Wit",
-  "link": "https://quantumcomputingreport.com/wellcome-leap-launches-40-million-quantum-for-bio-2-0-program-with-ibm-quantinuum-quera-astrazeneca-and-novartis/",
-  "published": "Wed, 09 Dec 2026 19:23:46 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796865539.3317497,
-  "id": "a4749b931915"
- },
- {
-  "title": "IBM Expands Quantum Healthcare Footprint as Supporting Partner for Wellcome Leap’s $40 Million Q4Bio 2.0 Program",
-  "summary": "IBM has joined Wellcome Leap’s $40 million Q4Bio 2.0 program as a supporting hardware partner, providing research teams with access to quantum processors and technical support. Building on its success in the inaugural challenge, IBM will help tackle complex biomedical workloads where classical predictive reliability falls short. The three-year initiative aims to drive industrial utility by benchmarking quantum-classical predictions against classical methods and wet-lab assays. The post IBM Expan",
-  "link": "https://quantumcomputingreport.com/ibm-expands-quantum-healthcare-footprint-as-supporting-partner-for-wellcome-leaps-40-million-q4bio-2-0-program/",
-  "published": "Wed, 09 Dec 2026 19:20:03 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796865539.3317497,
-  "id": "dc0a8648b7b7"
- },
- {
-  "title": "QuEra Computing Joins Wellcome Leap’s $40 Million Quantum for Bio 2.0 Program to Align Drug Metabolism Algorithms With Fault-Tolerant Neutral-Atom Hardware",
-  "summary": "QuEra Computing has joined Wellcome Leap’s $40 million Quantum for Bio 2.0 program as a hardware partner to support drug metabolism simulations using neutral-atom quantum computers. Through a three-stage engagement funnel, QuEra will provide compute hours and algorithm co-design leading up to its 2028 Libra processor launch. The initiative aims to align pharmaceutical research needs with its fault-tolerant hardware roadmap through 2029. The post QuEra Computing Joins Wellcome Leap’s $40 Million ",
-  "link": "https://quantumcomputingreport.com/quera-computing-joins-wellcome-leaps-40-million-quantum-for-bio-2-0-program-to-align-drug-metabolism-algorithms-with-fault-tolerant-neutral-atom-hardware/",
-  "published": "Wed, 09 Dec 2026 19:17:50 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796865539.3317497,
-  "id": "89f02498f8ce"
- },
- {
-  "title": "Atom Computing Raises $355 Million Series D at $5.9 Billion Valuation to Scale Fault-Tolerant Quantum System Manufacturing",
-  "summary": "Boulder-based neutral-atom quantum computing company Atom Computing raised $355 million in a Series D round at a $5.9 billion valuation, bringing its total 2026 capital to over $780 million. The funding will expand manufacturing capacity in Boulder, scale production of next-generation fault-tolerant hardware, and advance quantum application software development. The post Atom Computing Raises $355 Million Series D at $5.9 Billion Valuation to Scale Fault-Tolerant Quantum System Manufacturing app",
-  "link": "https://quantumcomputingreport.com/atom-computing-raises-355-million-series-d-at-5-9-billion-valuation-to-scale-fault-tolerant-quantum-system-manufacturing/",
-  "published": "Wed, 09 Dec 2026 18:25:53 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796865539.3317497,
-  "id": "9ac591e6fa1d"
- },
- {
-  "title": "QTREX Partners with AmTechs to Expand in Japan’s Quantum Market",
-  "summary": "Insider Brief QTREX has entered a commercial collaboration with Tokyo-based AmTechs Corporation to market and distribute its additively manufactured cryogenic interconnects in Japan. AmTechs will provide local engineering support and use its existing relationships with Japanese research institutions, government agencies and quantum hardware companies to support QTREX‘s market access. The collaboration forms part of QTREX‘s […]",
-  "link": "https://thequantuminsider.com/2026/12/09/qtrex-amtechs-partnership-japan-quantum-market/",
-  "published": "Wed, 09 Dec 2026 16:43:45 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796865539.3317497,
-  "id": "b418cbec4b44"
- },
- {
-  "title": "Rhonexum Launches Cryo-CMOS Switch Matrix for Quantum Computers",
-  "summary": "Insider Brief Rhonexum has introduced the Bernina Switch Matrix Baseband (SM-BB), its first commercial product, designed to multiplex quantum computer control lines inside cryogenic refrigerators. The cryo-CMOS switch matrix supports multiplexing ratios of 2, 4 and 16 and is designed to work across five major quantum computing modalities. SM-BB is available in limited quantities through […]",
-  "link": "https://thequantuminsider.com/2026/12/09/rhonexum-launches-first-commercial-product-bernina-sm-bb/",
-  "published": "Wed, 09 Dec 2026 16:35:41 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796865539.3317497,
-  "id": "c7fb2cb94de6"
- },
- {
-  "title": "PsiQuantum and GlobalFoundries Extend Silicon Photonics Partnership",
-  "summary": "Insider Brief PsiQuantum and GlobalFoundries have extended and expanded their silicon photonics partnership by three years to advance manufacturing for utility-scale, fault-tolerant quantum computers. PsiQuantum expects its total investment in the programme to reach approximately $360 million by the end of 2029, covering the development and manufacturing of photonic and electronic integrated circuits. The expanded […]",
-  "link": "https://thequantuminsider.com/2026/12/09/psiquantum-globalfoundries-extend-silicon-photonics-partnership/",
-  "published": "Wed, 09 Dec 2026 15:24:22 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796865539.3317497,
-  "id": "df735862e522"
- },
- {
-  "title": "Quantum Computing Study Cuts Bitcoin Key-Recovery Estimate to 21 Seconds",
-  "summary": "Insider Brief Researchers estimate that a fleet of future quantum computers could recover a Bitcoin private key in about 21 seconds, down from nearly five minutes in an earlier estimate. The study puts the chance of recovering a Bitcoin key before the next block at about 97%, up from 61%, assuming access to fast, fault-tolerant […]",
-  "link": "https://thequantuminsider.com/2026/12/09/quantum-computing-study-cuts-bitcoin-key-recovery-estimate-to-21-seconds/",
-  "published": "Wed, 09 Dec 2026 14:14:13 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796865539.3317497,
-  "id": "0f2bc13ff6c9"
- },
- {
-  "title": "memQ Selects Infleqtion Technology for Quantum Networking Interoperability Testbed",
-  "summary": "Insider Brief memQ has selected Infleqtion‘s magneto-optical trap (MOT) technology as the initial qubit platform for its quantum networking interoperability and validation testbed. The Chicago-based testbed will combine Infleqtion‘s neutral-atom hardware with memQ‘s xQNA technology to test connectivity between quantum computing systems. The companies plan to publish research papers detailing their experiments and results, with […]",
-  "link": "https://thequantuminsider.com/2026/12/09/memq-selects-infleqtion-technology-quantum-networking-testbed/",
-  "published": "Wed, 09 Dec 2026 13:02:37 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796865539.3317497,
-  "id": "c1beec57ea6a"
- },
- {
-  "title": "Infleqtion Partners with Strathclyde Professor on Next-Generation Sqale System",
-  "summary": "Insider Brief Infleqtion has partnered with University of Strathclyde professor Jonathan Pritchard to support development of its next-generation Sqale neutral-atom quantum computing platform. Pritchard will work with Infleqtion‘s team on the system being developed under its £14 million Phase 1 ProQure contract, focusing on improving precision in individual qubit control. The collaboration will also explore […]",
-  "link": "https://thequantuminsider.com/2026/12/09/infleqtion-strathclyde-professor-next-generation-sqale-system/",
-  "published": "Wed, 09 Dec 2026 12:16:20 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796865539.3317497,
-  "id": "134fa4981ad9"
- },
- {
-  "title": "Toobit Launches $5 Million Fund for Post-Quantum Security Research",
-  "summary": "Insider Brief Toobit has announced a $5 million post-quantum research fund and a dedicated research team to address quantum computing threats to cryptocurrency security. The fund will support independent developers, academic researchers and security firms working on open-source wallet tools, security audits and migration research. Toobit will also assess its own custody systems and infrastructure […]",
-  "link": "https://thequantuminsider.com/2026/12/09/toobit-5-million-post-quantum-security-research-fund/",
-  "published": "Wed, 09 Dec 2026 12:10:04 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796865539.3317497,
-  "id": "05dfb5cf58e8"
- },
- {
-  "title": "Laser-Written Photon Sources Could Help Build Quantum Communication Chips",
-  "summary": "Insider Brief Researchers at Lithuania’s Center for Physical Sciences and Technology created near-infrared single-photon sources at predetermined locations in hexagonal boron nitride, a step toward integrating them into quantum communication devices. The team used ultrashort laser pulses to mark where the emitters would form, then heated the crystals in oxygen to produce near-infrared emission. Measurements […]",
-  "link": "https://thequantuminsider.com/2026/12/09/laser-written-photon-sources-could-help-build-quantum-communication-chips/",
-  "published": "Wed, 09 Dec 2026 12:03:16 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796865539.3317497,
-  "id": "02e01d9a9d3e"
  }
 ]
