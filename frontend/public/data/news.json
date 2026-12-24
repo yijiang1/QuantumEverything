@@ -1,12 +1,32 @@
 [
  {
+  "title": "TQI’s Top Quantum Research Stories of 2026",
+  "summary": "Research is centered at the heart of the quantum industry. It’s not a complete exaggeration to suggest that the success of quantum companies is based — and will be based — on advances in science. But, this goes beyond that. Over the years, research stories have been among the most popular stories on The Quantum […]",
+  "link": "https://thequantuminsider.com/2026/12/24/tqis-top-quantum-research-stories-of-2026/",
+  "published": "Thu, 24 Dec 2026 12:00:52 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1798133629.4430523,
+  "id": "ebd754f6cd93"
+ },
+ {
+  "title": "The Conversation: The Quantum Internet is Coming – Here’s What it Will Do and Why We Need It",
+  "summary": "By Domenico Vicinanza, Associate Professor of Intelligent Systems and Data Science, Anglia Ruskin University For The Conversation In the last three decades, the internet has transformed daily life across the globe. Email and video calls have made it easy to connect with friends, family and work contacts wherever they are, ending the need for costly […]",
+  "link": "https://thequantuminsider.com/2026/12/24/the-conversation-the-quantum-internet-is-coming-heres-what-it-will-do-and-why-we-need-it/",
+  "published": "Thu, 24 Dec 2026 11:41:40 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1798133629.4430523,
+  "id": "eb02d6bee028"
+ },
+ {
   "title": "Researchers Connect More Than 100 Atoms to a Single Optical Fiber in Step Toward Quantum Networks",
   "summary": "Insider Brief Researchers at Waseda University and RIKEN developed a fiber-optic quantum interface connecting more than 100 individually addressable atoms to a single optical nanofiber. The team used 200 optical tweezers to trap an average of 155 cesium atoms, achieving trapping times of up to 460 milliseconds, roughly 10 times longer than earlier nanofiber traps. […]",
   "link": "https://thequantuminsider.com/2026/12/23/researchers-connect-more-than-100-atoms-to-a-single-optical-fiber-in-step-toward-quantum-networks/",
   "published": "Wed, 23 Dec 2026 15:05:40 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798047890.1243968,
+  "fetched_at": 1798133629.4430523,
   "id": "2f8fbc79fe44"
  },
  {
@@ -16,7 +36,7 @@
   "published": "Wed, 23 Dec 2026 09:42:37 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798047890.1243968,
+  "fetched_at": 1798133629.4430523,
   "id": "7b22f102e630"
  },
  {
@@ -26,7 +46,7 @@
   "published": "Wed, 23 Dec 2026 07:00:00 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798047890.1243968,
+  "fetched_at": 1798133629.4430523,
   "id": "ecbe9e19f702"
  },
  {
@@ -36,7 +56,7 @@
   "published": "Tue, 22 Dec 2026 23:27:05 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798047890.1243968,
+  "fetched_at": 1798133629.4430523,
   "id": "6fe23efb3e66"
  },
  {
@@ -46,7 +66,7 @@
   "published": "Tue, 22 Dec 2026 23:26:37 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798047890.1243968,
+  "fetched_at": 1798133629.4430523,
   "id": "9b246cd0e6b4"
  },
  {
@@ -56,7 +76,7 @@
   "published": "Tue, 22 Dec 2026 23:19:15 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798047890.1243968,
+  "fetched_at": 1798133629.4430523,
   "id": "1e63913fc36a"
  },
  {
@@ -66,7 +86,7 @@
   "published": "Tue, 22 Dec 2026 22:54:56 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798047890.1243968,
+  "fetched_at": 1798133629.4430523,
   "id": "4975b3a01175"
  },
  {
@@ -76,7 +96,7 @@
   "published": "Tue, 22 Dec 2026 22:47:57 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798047890.1243968,
+  "fetched_at": 1798133629.4430523,
   "id": "ca8beaa12a79"
  },
  {
@@ -86,7 +106,7 @@
   "published": "Tue, 22 Dec 2026 22:47:33 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798047890.1243968,
+  "fetched_at": 1798133629.4430523,
   "id": "9a17d043c6e4"
  },
  {
@@ -96,7 +116,7 @@
   "published": "Tue, 22 Dec 2026 22:10:20 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798047890.1243968,
+  "fetched_at": 1798133629.4430523,
   "id": "6ea2e1799574"
  },
  {
@@ -106,7 +126,7 @@
   "published": "Tue, 22 Dec 2026 22:09:22 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798047890.1243968,
+  "fetched_at": 1798133629.4430523,
   "id": "4ad4f52e5c4d"
  },
  {
@@ -116,7 +136,7 @@
   "published": "Tue, 22 Dec 2026 13:28:47 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798047890.1243968,
+  "fetched_at": 1798133629.4430523,
   "id": "39f4c5ae2ce6"
  },
  {
@@ -126,7 +146,7 @@
   "published": "Tue, 22 Dec 2026 13:21:19 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798047890.1243968,
+  "fetched_at": 1798133629.4430523,
   "id": "057131efbbbc"
  },
  {
@@ -136,7 +156,7 @@
   "published": "Tue, 22 Dec 2026 13:04:23 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798047890.1243968,
+  "fetched_at": 1798133629.4430523,
   "id": "a7791a8f8cef"
  },
  {
@@ -146,7 +166,7 @@
   "published": "Tue, 22 Dec 2026 12:55:10 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798047890.1243968,
+  "fetched_at": 1798133629.4430523,
   "id": "1ddbf89708b0"
  },
  {
@@ -156,7 +176,7 @@
   "published": "Tue, 22 Dec 2026 12:43:40 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798047890.1243968,
+  "fetched_at": 1798133629.4430523,
   "id": "fcf449ab070f"
  },
  {
@@ -176,7 +196,7 @@
   "published": "Tue, 22 Dec 2026 00:05:26 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798047890.1243968,
+  "fetched_at": 1798133629.4430523,
   "id": "211c7a8b8f7c"
  },
  {
@@ -186,7 +206,7 @@
   "published": "Mon, 21 Dec 2026 23:32:32 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798047890.1243968,
+  "fetched_at": 1798133629.4430523,
   "id": "3ca70cbb12db"
  },
  {
@@ -466,7 +486,7 @@
   "published": "Sat, 19 Dec 2026 09:11:11 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1798047890.1243968,
+  "fetched_at": 1798133629.4430523,
   "id": "4147fbfba0fb"
  },
  {
@@ -1978,25 +1998,5 @@
   "category": "Industry",
   "fetched_at": 1796962291.934189,
   "id": "715c8715e171"
- },
- {
-  "title": "New Protocol ‘Purifies’ Qubits to Preserve Fragile States",
-  "summary": "Insider Brief MIT researchers developed a protocol called quantum purity amplification that reduces noise in qubits without requiring detailed knowledge of the noise or the quantum state. The protocol combines multiple noisy copies of the same quantum state to produce a cleaner state that can be used in further computations. In tests on IBM’s superconducting […]",
-  "link": "https://thequantuminsider.com/2026/12/10/new-protocol-purifies-qubits-to-preserve-fragile-states/",
-  "published": "Thu, 10 Dec 2026 15:58:34 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796962291.934189,
-  "id": "a82724edac9b"
- },
- {
-  "title": "IBM Projects Annual Revenue Potential of $30 Billion Within a Decade",
-  "summary": "Insider Brief IBM projects nearly $5 billion in annual quantum business by 2030 and says quantum could generate $30 billion in annual revenue within a decade. IBM plans to invest more than $10 billion in quantum computing over five years and says about 350 organizations already run workloads on its quantum systems. IBM plans to […]",
-  "link": "https://thequantuminsider.com/2026/12/10/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade/",
-  "published": "Thu, 10 Dec 2026 15:46:34 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796962291.934189,
-  "id": "065cbc0d4e5c"
  }
 ]

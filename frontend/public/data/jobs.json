@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-23T17:45:04+00:00",
+ "generated_at": "2026-12-24T17:34:02+00:00",
  "boards": [
   {
    "company": "ionq",
    "ats": "greenhouse",
    "careers_url": "https://ionq.com/careers",
    "open_roles": 119,
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "company": "quantinuum",
    "ats": "lever",
    "careers_url": "https://www.quantinuum.com/careers",
    "open_roles": 123,
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "company": "rigetti",
    "ats": "lever",
    "careers_url": "https://www.rigetti.com/careers",
    "open_roles": 11,
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "company": "d-wave",
@@ -33,8 +33,8 @@
    "company": "psiquantum",
    "ats": "greenhouse",
    "careers_url": "https://www.psiquantum.com/careers",
-   "open_roles": 96,
-   "checked": "2026-12-23"
+   "open_roles": 95,
+   "checked": "2026-12-24"
   },
   {
    "company": "xanadu",
@@ -48,7 +48,7 @@
    "ats": "greenhouse",
    "careers_url": "https://www.quera.com/careers",
    "open_roles": 89,
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "company": "pasqal",
@@ -61,8 +61,8 @@
    "company": "atom-computing",
    "ats": "lever",
    "careers_url": "https://atom-computing.com/careers/",
-   "open_roles": 55,
-   "checked": "2026-12-23"
+   "open_roles": 58,
+   "checked": "2026-12-24"
   },
   {
    "company": "infleqtion",
@@ -82,8 +82,8 @@
    "company": "alice-and-bob",
    "ats": "lever",
    "careers_url": "https://alice-bob.com/careers/",
-   "open_roles": 37,
-   "checked": "2026-12-23"
+   "open_roles": 34,
+   "checked": "2026-12-24"
   },
   {
    "company": "oqc",
@@ -131,8 +131,8 @@
    "company": "silicon-quantum-computing",
    "ats": "greenhouse",
    "careers_url": "https://sqc.com/careers",
-   "open_roles": 14,
-   "checked": "2026-12-23"
+   "open_roles": 13,
+   "checked": "2026-12-24"
   },
   {
    "company": "quantum-motion",
@@ -166,15 +166,15 @@
    "company": "q-ctrl",
    "ats": "lever",
    "careers_url": "https://q-ctrl.com/careers",
-   "open_roles": 26,
-   "checked": "2026-12-23"
+   "open_roles": 25,
+   "checked": "2026-12-24"
   },
   {
    "company": "riverlane",
    "ats": "greenhouse",
    "careers_url": "https://www.riverlane.com/careers",
    "open_roles": 30,
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "company": "phasecraft",
@@ -202,7 +202,7 @@
    "ats": "ashby",
    "careers_url": "https://www.sandboxaq.com/careers",
    "open_roles": 26,
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "company": "horizon-quantum",
@@ -244,14 +244,14 @@
    "ats": "lever",
    "careers_url": "https://www.zhinst.com/en/company/careers/",
    "open_roles": 13,
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "company": "pqshield",
    "ats": "greenhouse",
    "careers_url": "https://pqshield.com/careers/",
    "open_roles": 5,
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "company": "qunnect",
@@ -283,6 +283,28 @@
   }
  ],
  "jobs": [
+  {
+   "id": "lever:quantinuum:44aa7a37-8197-4868-b509-9f55087832a6",
+   "company": "quantinuum",
+   "title": "Principal R&D Scientist, Quantum Chemistry - 1211",
+   "location": "Singapore",
+   "department": "Quantum Applications Group",
+   "remote": false,
+   "url": "https://jobs.eu.lever.co/quantinuum/44aa7a37-8197-4868-b509-9f55087832a6",
+   "posted": "2026-12-24",
+   "source": "lever"
+  },
+  {
+   "id": "greenhouse:quera:5520009008",
+   "company": "quera",
+   "title": "Senior Scientific Software Engineer - Logical SDK",
+   "location": "Boston, MA, USA",
+   "department": "",
+   "remote": false,
+   "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5520009008",
+   "posted": "2026-12-24",
+   "source": "greenhouse"
+  },
   {
    "id": "lever:zurich-instruments:9f8c295d-04b6-4feb-8e4e-bac9d89e0e25",
    "company": "zurich-instruments",
@@ -324,6 +346,28 @@
    "department": "Manufacturing",
    "remote": false,
    "url": "https://jobs.lever.co/atomcomputing/e6c57b9f-4500-4eb3-acd4-5260e0b28e5d",
+   "posted": "2026-12-23",
+   "source": "lever"
+  },
+  {
+   "id": "lever:atom-computing:a4cb279c-beed-47e4-b364-a7c31bd87245",
+   "company": "atom-computing",
+   "title": "Optical Process Engineer",
+   "location": "Boulder, CO",
+   "department": "Manufacturing",
+   "remote": false,
+   "url": "https://jobs.lever.co/atomcomputing/a4cb279c-beed-47e4-b364-a7c31bd87245",
+   "posted": "2026-12-23",
+   "source": "lever"
+  },
+  {
+   "id": "lever:atom-computing:108aecd8-5449-479d-a448-28ebe9166d70",
+   "company": "atom-computing",
+   "title": "Senior IT Systems Engineer",
+   "location": "Boulder, CO",
+   "department": "IT",
+   "remote": false,
+   "url": "https://jobs.lever.co/atomcomputing/108aecd8-5449-479d-a448-28ebe9166d70",
    "posted": "2026-12-23",
    "source": "lever"
   },
@@ -372,17 +416,6 @@
    "source": "greenhouse"
   },
   {
-   "id": "greenhouse:quera:5519208008",
-   "company": "quera",
-   "title": "Applied AI Engineer-Intern",
-   "location": "Boston, MA, USA",
-   "department": "",
-   "remote": false,
-   "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008",
-   "posted": "2026-12-23",
-   "source": "greenhouse"
-  },
-  {
    "id": "greenhouse:ionq:6304524004",
    "company": "ionq",
    "title": "Staff Site Reliability Engineer",
@@ -390,6 +423,17 @@
    "department": "",
    "remote": true,
    "url": "https://ionq.com/job?gh_jid=6304524004",
+   "posted": "2026-12-23",
+   "source": "greenhouse"
+  },
+  {
+   "id": "greenhouse:ionq:6299378004",
+   "company": "ionq",
+   "title": "Senior Facilites Coordinator",
+   "location": "Boulder, Colorado, United States",
+   "department": "",
+   "remote": false,
+   "url": "https://ionq.com/job?gh_jid=6299378004",
    "posted": "2026-12-23",
    "source": "greenhouse"
   },
@@ -1417,17 +1461,6 @@
    "source": "greenhouse"
   },
   {
-   "id": "greenhouse:ionq:6281386004",
-   "company": "ionq",
-   "title": "Senior Fabrication Engineer",
-   "location": "Santa Barbara, California, United States",
-   "department": "",
-   "remote": false,
-   "url": "https://ionq.com/job?gh_jid=6281386004",
-   "posted": "2026-12-09",
-   "source": "greenhouse"
-  },
-  {
    "id": "greenhouse:ionq:6261985004",
    "company": "ionq",
    "title": "Senior Manager, Strategic Sourcing",
@@ -2040,6 +2073,17 @@
    "department": "Quantum Computing Hardware",
    "remote": false,
    "url": "https://jobs.eu.lever.co/quantinuum/55333a4c-7122-4498-a074-1de31ac44566",
+   "posted": "2026-11-24",
+   "source": "lever"
+  },
+  {
+   "id": "lever:atom-computing:75f9eedd-1d90-4218-b61d-20f94051a665",
+   "company": "atom-computing",
+   "title": "Senior Manager, Marketing Communications",
+   "location": "Boulder, CO",
+   "department": "Business Development & Marketing",
+   "remote": false,
+   "url": "https://jobs.lever.co/atomcomputing/75f9eedd-1d90-4218-b61d-20f94051a665",
    "posted": "2026-11-24",
    "source": "lever"
   },
@@ -2726,17 +2770,6 @@
    "source": "greenhouse"
   },
   {
-   "id": "greenhouse:psiquantum:8200573003",
-   "company": "psiquantum",
-   "title": "Cryogenic Mechanical Engineer",
-   "location": "Milpitas, California",
-   "department": "",
-   "remote": false,
-   "url": "https://www.psiquantum.com/open-roles?gh_jid=8200573003",
-   "posted": "2026-11-10",
-   "source": "greenhouse"
-  },
-  {
    "id": "greenhouse:psiquantum:8200567003",
    "company": "psiquantum",
    "title": "Senior Cryogenic System Engineer",
@@ -3129,17 +3162,6 @@
    "department": "Operations",
    "remote": false,
    "url": "https://jobs.lever.co/q-ctrl/dbd3451a-b3ee-442e-96bd-6c0ce874eac7",
-   "posted": "2026-11-03",
-   "source": "lever"
-  },
-  {
-   "id": "lever:q-ctrl:112dfc16-dc30-49e5-b70d-a10458efb7a3",
-   "company": "q-ctrl",
-   "title": "Senior Research Scientist, Quantum Compilation",
-   "location": "Los Angeles",
-   "department": "Computing Research",
-   "remote": false,
-   "url": "https://jobs.lever.co/q-ctrl/112dfc16-dc30-49e5-b70d-a10458efb7a3",
    "posted": "2026-11-03",
    "source": "lever"
   },
@@ -3837,17 +3859,6 @@
    "source": "ashby"
   },
   {
-   "id": "lever:alice-and-bob:e291b0c7-adb2-4ac7-8f51-59d650be431c",
-   "company": "alice-and-bob",
-   "title": "Nanofabrication AOI software Intern M/F",
-   "location": "Aubervilliers",
-   "department": "TCP - Test, Characterization & Packaging (backend nano)",
-   "remote": false,
-   "url": "https://jobs.lever.co/alice-bob/e291b0c7-adb2-4ac7-8f51-59d650be431c",
-   "posted": "2026-10-20",
-   "source": "lever"
-  },
-  {
    "id": "lever:alice-and-bob:742cc9a1-e697-4ed7-ac97-f216a128e759",
    "company": "alice-and-bob",
    "title": "Nanofabrication Test & Automation Intern M/F",
@@ -3855,17 +3866,6 @@
    "department": "TCP - Test, Characterization & Packaging (backend nano)",
    "remote": false,
    "url": "https://jobs.lever.co/alice-bob/742cc9a1-e697-4ed7-ac97-f216a128e759",
-   "posted": "2026-10-20",
-   "source": "lever"
-  },
-  {
-   "id": "lever:alice-and-bob:4eae6b97-cbab-49f5-8b01-941fc592e953",
-   "company": "alice-and-bob",
-   "title": "Nanofabrication Intern M/F",
-   "location": "Aubervilliers",
-   "department": "PDE - Process Development Engineering (Nanof front)",
-   "remote": false,
-   "url": "https://jobs.lever.co/alice-bob/4eae6b97-cbab-49f5-8b01-941fc592e953",
    "posted": "2026-10-20",
    "source": "lever"
   },
@@ -3998,17 +3998,6 @@
    "department": "Compilation",
    "remote": false,
    "url": "https://jobs.lever.co/alice-bob/849e313f-10df-4f77-9246-26ad78177495",
-   "posted": "2026-10-19",
-   "source": "lever"
-  },
-  {
-   "id": "lever:alice-and-bob:28de561c-d343-46ef-bb52-5c484db862f2",
-   "company": "alice-and-bob",
-   "title": "Physical Resource Estimation Intern M/F",
-   "location": "Paris",
-   "department": "Applications",
-   "remote": false,
-   "url": "https://jobs.lever.co/alice-bob/28de561c-d343-46ef-bb52-5c484db862f2",
    "posted": "2026-10-19",
    "source": "lever"
   },
@@ -5135,17 +5124,6 @@
    "source": "lever"
   },
   {
-   "id": "lever:quantinuum:6b28b2e2-482a-40ef-9eb7-886dc4a749ef",
-   "company": "quantinuum",
-   "title": "Optics R&D Technician Intern - 1019",
-   "location": "US Albuquerque, NM",
-   "department": "Internships/Students",
-   "remote": false,
-   "url": "https://jobs.eu.lever.co/quantinuum/6b28b2e2-482a-40ef-9eb7-886dc4a749ef",
-   "posted": "2026-09-17",
-   "source": "lever"
-  },
-  {
    "id": "greenhouse:riverlane:4979359101",
    "company": "riverlane",
    "title": "Senior Software Engineer (Research)",
@@ -5705,17 +5683,6 @@
    "url": "https://jobs.lever.co/rigetti/251caffa-84df-47c1-8470-9c57a0897871",
    "posted": "2026-08-19",
    "source": "lever"
-  },
-  {
-   "id": "greenhouse:silicon-quantum-computing:4005861201",
-   "company": "silicon-quantum-computing",
-   "title": "People Operations Partner",
-   "location": "Sydney",
-   "department": "",
-   "remote": false,
-   "url": "https://job-boards.anz.greenhouse.io/sqc/jobs/4005861201",
-   "posted": "2026-08-18",
-   "source": "greenhouse"
   },
   {
    "id": "greenhouse:quera:5393820008",
