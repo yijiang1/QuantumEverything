@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-24T17:34:02+00:00",
+ "generated_at": "2026-12-25T17:30:34+00:00",
  "boards": [
   {
    "company": "ionq",
    "ats": "greenhouse",
    "careers_url": "https://ionq.com/careers",
    "open_roles": 119,
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   {
    "company": "quantinuum",
    "ats": "lever",
    "careers_url": "https://www.quantinuum.com/careers",
-   "open_roles": 123,
-   "checked": "2026-12-24"
+   "open_roles": 122,
+   "checked": "2026-12-25"
   },
   {
    "company": "rigetti",
    "ats": "lever",
    "careers_url": "https://www.rigetti.com/careers",
-   "open_roles": 11,
-   "checked": "2026-12-24"
+   "open_roles": 10,
+   "checked": "2026-12-25"
   },
   {
    "company": "d-wave",
@@ -34,7 +34,7 @@
    "ats": "greenhouse",
    "careers_url": "https://www.psiquantum.com/careers",
    "open_roles": 95,
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   {
    "company": "xanadu",
@@ -48,7 +48,7 @@
    "ats": "greenhouse",
    "careers_url": "https://www.quera.com/careers",
    "open_roles": 89,
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   {
    "company": "pasqal",
@@ -62,7 +62,7 @@
    "ats": "lever",
    "careers_url": "https://atom-computing.com/careers/",
    "open_roles": 58,
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   {
    "company": "infleqtion",
@@ -83,7 +83,7 @@
    "ats": "lever",
    "careers_url": "https://alice-bob.com/careers/",
    "open_roles": 34,
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   {
    "company": "oqc",
@@ -131,8 +131,8 @@
    "company": "silicon-quantum-computing",
    "ats": "greenhouse",
    "careers_url": "https://sqc.com/careers",
-   "open_roles": 13,
-   "checked": "2026-12-24"
+   "open_roles": 14,
+   "checked": "2026-12-25"
   },
   {
    "company": "quantum-motion",
@@ -167,14 +167,14 @@
    "ats": "lever",
    "careers_url": "https://q-ctrl.com/careers",
    "open_roles": 25,
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   {
    "company": "riverlane",
    "ats": "greenhouse",
    "careers_url": "https://www.riverlane.com/careers",
    "open_roles": 30,
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   {
    "company": "phasecraft",
@@ -202,7 +202,7 @@
    "ats": "ashby",
    "careers_url": "https://www.sandboxaq.com/careers",
    "open_roles": 26,
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   {
    "company": "horizon-quantum",
@@ -244,14 +244,14 @@
    "ats": "lever",
    "careers_url": "https://www.zhinst.com/en/company/careers/",
    "open_roles": 13,
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   {
    "company": "pqshield",
    "ats": "greenhouse",
    "careers_url": "https://pqshield.com/careers/",
    "open_roles": 5,
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   {
    "company": "qunnect",
@@ -4519,17 +4519,6 @@
    "source": "greenhouse"
   },
   {
-   "id": "lever:quantinuum:9bff375b-d87a-4a35-b19c-34f8322be492",
-   "company": "quantinuum",
-   "title": "Sr. Developer Advocate / シニア・デベロッパー・アドボケイト - 1012",
-   "location": "Japan Tokyo",
-   "department": "Quantum Product Management",
-   "remote": false,
-   "url": "https://jobs.eu.lever.co/quantinuum/9bff375b-d87a-4a35-b19c-34f8322be492",
-   "posted": "2026-10-04",
-   "source": "lever"
-  },
-  {
    "id": "lever:quantinuum:ef18fd02-8ab3-466b-ba4d-eadc51f4d76e",
    "company": "quantinuum",
    "title": "Ion Transport Designer - 1051",
@@ -4946,17 +4935,6 @@
    "url": "https://www.psiquantum.com/open-roles?gh_jid=8004824003",
    "posted": "2026-09-24",
    "source": "greenhouse"
-  },
-  {
-   "id": "lever:rigetti:121db263-301c-4305-8296-99b5b8ebac96",
-   "company": "rigetti",
-   "title": "Senior Software Engineer, Internal Systems",
-   "location": "Berkeley, CA or Fremont, CA",
-   "department": "Internal Software Engineering",
-   "remote": false,
-   "url": "https://jobs.lever.co/rigetti/121db263-301c-4305-8296-99b5b8ebac96",
-   "posted": "2026-09-23",
-   "source": "lever"
   },
   {
    "id": "lever:quantinuum:85715e43-0170-4db8-aa9a-3316ea8a71ab",
@@ -5683,6 +5661,17 @@
    "url": "https://jobs.lever.co/rigetti/251caffa-84df-47c1-8470-9c57a0897871",
    "posted": "2026-08-19",
    "source": "lever"
+  },
+  {
+   "id": "greenhouse:silicon-quantum-computing:4005861201",
+   "company": "silicon-quantum-computing",
+   "title": "People Operations Partner",
+   "location": "Sydney",
+   "department": "",
+   "remote": false,
+   "url": "https://job-boards.anz.greenhouse.io/sqc/jobs/4005861201",
+   "posted": "2026-08-18",
+   "source": "greenhouse"
   },
   {
    "id": "greenhouse:quera:5393820008",
