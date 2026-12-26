@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-25T17:30:34+00:00",
+ "generated_at": "2026-12-26T16:47:31+00:00",
  "boards": [
   {
    "company": "ionq",
    "ats": "greenhouse",
    "careers_url": "https://ionq.com/careers",
    "open_roles": 119,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "company": "quantinuum",
    "ats": "lever",
    "careers_url": "https://www.quantinuum.com/careers",
    "open_roles": 122,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "company": "rigetti",
    "ats": "lever",
    "careers_url": "https://www.rigetti.com/careers",
    "open_roles": 10,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "company": "d-wave",
@@ -34,7 +34,7 @@
    "ats": "greenhouse",
    "careers_url": "https://www.psiquantum.com/careers",
    "open_roles": 95,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "company": "xanadu",
@@ -48,7 +48,7 @@
    "ats": "greenhouse",
    "careers_url": "https://www.quera.com/careers",
    "open_roles": 89,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "company": "pasqal",
@@ -62,7 +62,7 @@
    "ats": "lever",
    "careers_url": "https://atom-computing.com/careers/",
    "open_roles": 58,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "company": "infleqtion",
@@ -82,8 +82,8 @@
    "company": "alice-and-bob",
    "ats": "lever",
    "careers_url": "https://alice-bob.com/careers/",
-   "open_roles": 34,
-   "checked": "2026-12-25"
+   "open_roles": 31,
+   "checked": "2026-12-26"
   },
   {
    "company": "oqc",
@@ -132,7 +132,7 @@
    "ats": "greenhouse",
    "careers_url": "https://sqc.com/careers",
    "open_roles": 14,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "company": "quantum-motion",
@@ -167,14 +167,14 @@
    "ats": "lever",
    "careers_url": "https://q-ctrl.com/careers",
    "open_roles": 25,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "company": "riverlane",
    "ats": "greenhouse",
    "careers_url": "https://www.riverlane.com/careers",
    "open_roles": 30,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "company": "phasecraft",
@@ -202,7 +202,7 @@
    "ats": "ashby",
    "careers_url": "https://www.sandboxaq.com/careers",
    "open_roles": 26,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "company": "horizon-quantum",
@@ -244,14 +244,14 @@
    "ats": "lever",
    "careers_url": "https://www.zhinst.com/en/company/careers/",
    "open_roles": 13,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "company": "pqshield",
    "ats": "greenhouse",
    "careers_url": "https://pqshield.com/careers/",
    "open_roles": 5,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "company": "qunnect",
@@ -2462,17 +2462,6 @@
    "source": "lever"
   },
   {
-   "id": "lever:alice-and-bob:b6135aa8-d30a-403a-831f-2844b1b502e1",
-   "company": "alice-and-bob",
-   "title": "Experimental Quantum Physics Intern M/F",
-   "location": "Aubervilliers",
-   "department": "HERMES",
-   "remote": false,
-   "url": "https://jobs.lever.co/alice-bob/b6135aa8-d30a-403a-831f-2844b1b502e1",
-   "posted": "2026-11-16",
-   "source": "lever"
-  },
-  {
    "id": "lever:alice-and-bob:78869091-1ff7-4597-94b0-b286b117b8a1",
    "company": "alice-and-bob",
    "title": "Senior Superconducting Thin Film Engineer H/F",
@@ -3386,17 +3375,6 @@
    "source": "lever"
   },
   {
-   "id": "lever:alice-and-bob:7858ac54-9160-4977-a3e2-f51b6a9a581d",
-   "company": "alice-and-bob",
-   "title": "Business Development Intern (US) M/F",
-   "location": "Boston",
-   "department": "North America",
-   "remote": false,
-   "url": "https://jobs.lever.co/alice-bob/7858ac54-9160-4977-a3e2-f51b6a9a581d",
-   "posted": "2026-10-29",
-   "source": "lever"
-  },
-  {
    "id": "greenhouse:quera:5467128008",
    "company": "quera",
    "title": "Mechanical Technician — Hardware Engineering",
@@ -3756,17 +3734,6 @@
    "department": "IT Support Services",
    "remote": false,
    "url": "https://jobs.eu.lever.co/quantinuum/22100ea6-ca23-4697-95be-b1a86b0cebd3",
-   "posted": "2026-10-22",
-   "source": "lever"
-  },
-  {
-   "id": "lever:alice-and-bob:9a5d464f-cccb-4200-8cfb-dc4945e67000",
-   "company": "alice-and-bob",
-   "title": "Export Control Intern M/F",
-   "location": "Paris",
-   "department": "Finance & Legal",
-   "remote": false,
-   "url": "https://jobs.lever.co/alice-bob/9a5d464f-cccb-4200-8cfb-dc4945e67000",
    "posted": "2026-10-22",
    "source": "lever"
   },
