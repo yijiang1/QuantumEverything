@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, type ComponentType }
 import { createPortal } from 'react-dom'
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom'
 import {
-  Banknote, BookOpen, Building2, CalendarDays, ChevronDown, Cpu, FileText, GraduationCap, Landmark,
+  Banknote, BookOpen, Building2, CalendarDays, ChevronDown, CirclePlay, Cpu, FileText, GraduationCap, Landmark,
   LayoutGrid, LineChart, MapPin, Menu, Moon, Newspaper, Rocket, Route, Search, Sparkles, Sun, TrendingUp, X,
 } from 'lucide-react'
 import { loadData, type CompanyRecord } from '../lib/data'
@@ -41,6 +41,7 @@ export const GROUPS: Group[] = [
       { to: '/policy', label: 'Policy', icon: Landmark, blurb: 'National programs, laws and rules' },
       { to: '/facilities', label: 'Facilities', icon: MapPin, blurb: 'Labs and sites on a world map' },
       { to: '/news', label: 'News', icon: Newspaper, blurb: 'Headlines from quantum news feeds' },
+      { to: '/videos', label: 'Videos', icon: CirclePlay, blurb: 'Recent YouTube videos, summarized' },
     ],
   },
   {

@@ -49,6 +49,10 @@ jobs:
           # Optional. OpenAlex shares a small daily budget among keyless requests
           # from the same IP address, so a free key keeps paper fetches reliable.
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          # Optional. YouTube finds new videos and Gemini summarizes them for the
+          # Videos page. Without both, no new videos are added.
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python -m pipeline.update_data
       - name: Commit data
         run: |
