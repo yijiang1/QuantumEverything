@@ -1,12 +1,52 @@
 [
  {
+  "title": "Seoul Allocates KRW 63.1 Billion ($47.1M) Through 2030 for Industrial Quantum Adoption and Packaging Infrastructure",
+  "summary": "Seoul has announced a KRW 63.1 billion (~$47.1 million) quantum industry promotion plan through 2030 to drive industrial adoption, infrastructure development, and workforce training. Designated as a national quantum computing cluster, the city's strategy focuses on \"Quantum Transformation\" (QX) across sectors like drug discovery, finance, and semiconductors. Key initiatives include the Seoul QX Flagship Project, a dedicated Quantum Packaging Room in Hongneung, and attracting significant global i",
+  "link": "https://quantumcomputingreport.com/seoul-allocates-krw-63-1-billion-47-1m-through-2030-for-industrial-quantum-adoption-and-packaging-infrastructure/",
+  "published": "Sun, 27 Dec 2026 01:16:24 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1798391828.7306273,
+  "id": "42745f09af99"
+ },
+ {
+  "title": "Srsti Quantum and SRMIST Unveil 10-Qubit Superconducting Processor in Amaravati, Target 65 Qubits in Mid-2027",
+  "summary": "Srsti Quantum and SRMIST unveiled India's domestically developed 10-qubit superconducting transmon processor in Amaravati, targeting 65 qubits by mid-2027 and 100 qubits by the end of 2027. The Quantum Leap Day event also featured announcements for an open quantum chip foundry, local cryogenic hardware exports, and multiple institutional cybersecurity and communications initiatives. Source",
+  "link": "https://quantumcomputingreport.com/srsti-quantum-and-srmist-unveil-10-qubit-superconducting-processor-in-amaravati-target-65-qubits-in-mid-2027/",
+  "published": "Sun, 27 Dec 2026 01:03:31 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1798391828.7306273,
+  "id": "78b9b62494bb"
+ },
+ {
+  "title": "USCC Urges Congress to Mandate Binding Federal Post-Quantum Cryptography Migration",
+  "summary": "The U.S.-China Economic and Security Review Commission's 2026 report urges Congress to mandate and fund an accelerated, binding federal migration to post-quantum cryptography. Citing severe agency readiness gaps and ongoing \"Harvest Now, Decrypt Later\" threats from China, the proposal recommends strict six-month progress certifications and PQC procurement requirements. Source",
+  "link": "https://quantumcomputingreport.com/uscc-urges-congress-to-mandate-binding-federal-post-quantum-cryptography-migration/",
+  "published": "Sun, 27 Dec 2026 00:16:22 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1798391828.7306273,
+  "id": "8de62309178d"
+ },
+ {
+  "title": "Waseda, RIKEN, and NICT Couple Over 100 Individually Addressable Atoms to a Single Optical Nanofiber",
+  "summary": "Researchers from Waseda University, RIKEN, and NICT have coupled an average of 155 individually addressable cesium atoms to a single optical nanofiber using holographic optical tweezers. This architecture achieves long trap lifetimes without active cooling and enables site-resolved single-atom addressing, offering a promising platform for distributed quantum computing and waveguide QED. Source",
+  "link": "https://quantumcomputingreport.com/waseda-riken-and-nict-couple-over-100-individually-addressable-atoms-to-a-single-optical-nanofiber/",
+  "published": "Sat, 26 Dec 2026 23:53:06 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1798391828.7306273,
+  "id": "db3f354e7884"
+ },
+ {
   "title": "Quantum computers keep breaking records. So why does a Los Alamos scientist call them “just toys”?",
   "summary": "Insider brief Scott Pakin, a computer scientist at Los Alamos National Laboratory and chief scientist on the Quantum Science Center’s leadership team, calls today’s quantum computers “interesting toys” and “physics experiments” in the latest episode of The Quantum Kid. He expects quantum computers and supercomputers to stay good at different things: supercomputers at working through […]",
   "link": "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/",
   "published": "Sat, 26 Dec 2026 13:04:10 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798303634.369542,
+  "fetched_at": 1798391828.7306273,
   "id": "fadb5932e2f3"
  },
  {
@@ -16,7 +56,7 @@
   "published": "Thu, 24 Dec 2026 12:00:52 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798303634.369542,
+  "fetched_at": 1798391828.7306273,
   "id": "ebd754f6cd93"
  },
  {
@@ -26,7 +66,7 @@
   "published": "Thu, 24 Dec 2026 11:41:40 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798303634.369542,
+  "fetched_at": 1798391828.7306273,
   "id": "eb02d6bee028"
  },
  {
@@ -36,7 +76,7 @@
   "published": "Wed, 23 Dec 2026 15:05:40 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798303634.369542,
+  "fetched_at": 1798391828.7306273,
   "id": "2f8fbc79fe44"
  },
  {
@@ -46,7 +86,7 @@
   "published": "Wed, 23 Dec 2026 09:42:37 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798303634.369542,
+  "fetched_at": 1798391828.7306273,
   "id": "7b22f102e630"
  },
  {
@@ -56,7 +96,7 @@
   "published": "Wed, 23 Dec 2026 07:00:00 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798303634.369542,
+  "fetched_at": 1798391828.7306273,
   "id": "ecbe9e19f702"
  },
  {
@@ -66,7 +106,7 @@
   "published": "Tue, 22 Dec 2026 23:27:05 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798303634.369542,
+  "fetched_at": 1798391828.7306273,
   "id": "6fe23efb3e66"
  },
  {
@@ -76,7 +116,7 @@
   "published": "Tue, 22 Dec 2026 23:26:37 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798303634.369542,
+  "fetched_at": 1798391828.7306273,
   "id": "9b246cd0e6b4"
  },
  {
@@ -86,7 +126,7 @@
   "published": "Tue, 22 Dec 2026 23:19:15 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798303634.369542,
+  "fetched_at": 1798391828.7306273,
   "id": "1e63913fc36a"
  },
  {
@@ -96,7 +136,7 @@
   "published": "Tue, 22 Dec 2026 22:54:56 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798303634.369542,
+  "fetched_at": 1798391828.7306273,
   "id": "4975b3a01175"
  },
  {
@@ -106,7 +146,7 @@
   "published": "Tue, 22 Dec 2026 22:47:57 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798303634.369542,
+  "fetched_at": 1798391828.7306273,
   "id": "ca8beaa12a79"
  },
  {
@@ -116,7 +156,7 @@
   "published": "Tue, 22 Dec 2026 22:47:33 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798303634.369542,
+  "fetched_at": 1798391828.7306273,
   "id": "9a17d043c6e4"
  },
  {
@@ -146,7 +186,7 @@
   "published": "Tue, 22 Dec 2026 13:28:47 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798303634.369542,
+  "fetched_at": 1798391828.7306273,
   "id": "39f4c5ae2ce6"
  },
  {
@@ -156,7 +196,7 @@
   "published": "Tue, 22 Dec 2026 13:21:19 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798303634.369542,
+  "fetched_at": 1798391828.7306273,
   "id": "057131efbbbc"
  },
  {
@@ -166,7 +206,7 @@
   "published": "Tue, 22 Dec 2026 13:04:23 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798303634.369542,
+  "fetched_at": 1798391828.7306273,
   "id": "a7791a8f8cef"
  },
  {
@@ -176,7 +216,7 @@
   "published": "Tue, 22 Dec 2026 12:55:10 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798303634.369542,
+  "fetched_at": 1798391828.7306273,
   "id": "1ddbf89708b0"
  },
  {
@@ -496,7 +536,7 @@
   "published": "Sat, 19 Dec 2026 09:11:11 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1798303634.369542,
+  "fetched_at": 1798391828.7306273,
   "id": "4147fbfba0fb"
  },
  {
@@ -1958,45 +1998,5 @@
   "category": "Industry",
   "fetched_at": 1797047935.6702752,
   "id": "de7f04edb0f3"
- },
- {
-  "title": "PsiQuantum and GlobalFoundries Expand Silicon Photonics Partnership Under $360 Million Program Through 2029",
-  "summary": "PsiQuantum and GlobalFoundries have extended their silicon photonics partnership through a $360 million program spanning to 2029. Utilizing GlobalFoundries' 300mm facilities in New York, the agreement scales production of photonic and electronic integrated circuits to millions of chips. This hardware will supply PsiQuantum’s test systems and utility-scale quantum computing sites in the U.S. and Australia. The post PsiQuantum and GlobalFoundries Expand Silicon Photonics Partnership Under $360 Mil",
-  "link": "https://quantumcomputingreport.com/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership-under-360-million-program-through-2029/",
-  "published": "Thu, 10 Dec 2026 23:21:15 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796962291.934189,
-  "id": "6e698c57b5b1"
- },
- {
-  "title": "Google Quantum AI and MIT Announce First Commercial On-Premises Quantum Computer Deployment at MIT’s Quantum Systems Laboratory",
-  "summary": "Google Quantum AI and MIT have agreed to deploy Google's first commercial on-premises superconducting quantum computer at MIT's new Quantum Systems Laboratory, with installation set for 2027 and operations in 2028. The shared-use facility will support research in quantum simulation, error correction, and workforce training across various scientific disciplines. The post Google Quantum AI and MIT Announce First Commercial On-Premises Quantum Computer Deployment at MIT’s Quantum Systems Laboratory",
-  "link": "https://quantumcomputingreport.com/google-quantum-ai-and-mit-announce-first-commercial-on-premises-quantum-computer-deployment-at-mits-quantum-systems-laboratory/",
-  "published": "Thu, 10 Dec 2026 23:05:40 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796962291.934189,
-  "id": "ee5d74b95f23"
- },
- {
-  "title": "U.S. National Science Foundation Launches $33 Million Quantum+X Grand Research Challenge With Eight Industry Partners",
-  "summary": "The U.S. National Science Foundation launched the $33 million Quantum+X Grand Research Challenge, a three-year prize competition to accelerate quantum algorithm development across energy, biotechnology, and financial services. Developed in partnership with eight major industry collaborators, the milestone-based challenge is structured in multiple phases to foster practical quantum applications and hardware implementation. The post U.S. National Science Foundation Launches $33 Million Quantum+X G",
-  "link": "https://quantumcomputingreport.com/u-s-national-science-foundation-launches-33-million-quantumx-grand-research-challenge-with-eight-industry-partners/",
-  "published": "Thu, 10 Dec 2026 22:27:37 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1796962291.934189,
-  "id": "0000efc2ae86"
- },
- {
-  "title": "Classiq and ParityQC Complete First Phase of EUREKA Project on Connectivity-Aware Compilation",
-  "summary": "Insider Brief Classiq and ParityQC have completed the first phase of their EUREKA project, testing ParityQC‘s connectivity-aware quantum Fourier transform (Twine QFT) within Classiq‘s synthesis engine. In an eight-qubit benchmark on a 3 × 3 grid with nearest-neighbour connectivity, the approach reduced circuit depth from 94 to 36 layers and two-qubit gate count from 76 […]",
-  "link": "https://thequantuminsider.com/2026/12/10/classiq-parityqc-connectivity-aware-quantum-compilation/",
-  "published": "Thu, 10 Dec 2026 17:10:42 +0000",
-  "source": "The Quantum Insider",
-  "category": "Industry",
-  "fetched_at": 1796962291.934189,
-  "id": "be1fa2658ac2"
  }
 ]
