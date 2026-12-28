@@ -1,12 +1,62 @@
 [
  {
+  "title": "Israel Allocates NIS 250 Million ($75M USD) for National Quantum Computing Center in Jerusalem",
+  "summary": "Israel is establishing a national quantum computing center in Jerusalem backed by a total investment of NIS 250 million ($75 million). Construction of the Jerusalem facility is scheduled for completion toward the end of 2027, with the objective of providing commercial-grade infrastructure to close existing deployment gaps with global competitors. Source",
+  "link": "https://quantumcomputingreport.com/israel-allocates-nis-250-million-75m-usd-for-national-quantum-computing-center-in-jerusalem/",
+  "published": "Mon, 28 Dec 2026 20:18:38 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1798492997.2216275,
+  "id": "52332c06727b"
+ },
+ {
+  "title": "Podcast with Sanket Deshpande & Aishwarya Das, Cofounders of Dirac Labs",
+  "summary": "Sanket Deshpande and Aishwarya Das, co-founders of Dirac Labs, explain how tiny variations in Earth's magnetic field can correct the drift of inertial sensors, why they chose nitrogen-vacancy diamond sensors, which are less sensitive today, because a commercial foundry can make them, and much more. Source",
+  "link": "https://quantumcomputingreport.com/podcast-with-sanket-deshpande-aishwarya-das-cofounders-of-dirac-labs/",
+  "published": "Mon, 28 Dec 2026 18:56:58 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1798492997.2216275,
+  "id": "3c4e8c23280f"
+ },
+ {
+  "title": "SEALSQ Earmarks $150 Million for U.S. Expansion and Quantum Investments",
+  "summary": "Insider Brief SEALSQ plans to allocate $150 million in 2027 to expand its U.S. semiconductor operations and pursue quantum technology investments and acquisitions. The company has earmarked $100 million for U.S. expansion, including semiconductor design, testing, post-quantum security operations in Dallas and engineering recruitment. The remaining $50 million will target investments and acquisitions in quantum […]",
+  "link": "https://thequantuminsider.com/2026/12/28/sealsq-earmarks-150-million-for-u-s-expansion-and-quantum-investments/",
+  "published": "Mon, 28 Dec 2026 09:12:11 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1798492997.2216275,
+  "id": "524fcda5d3f2"
+ },
+ {
+  "title": "Where Is Quantum Headed in 2027? We Asked the Experts",
+  "summary": "One of our end–of-year traditions at The Quantum Insider is to gather quantum-related predictions about the upcoming year from experts around the world. The list has grown from just a few — that were gathered primarily through a combination of groveling and multiple emails — to this years list of forecasts, most of them contributed […]",
+  "link": "https://thequantuminsider.com/2026/12/28/where-is-quantum-headed-in-2027-we-asked-the-experts/",
+  "published": "Mon, 28 Dec 2026 08:57:07 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1798492997.2216275,
+  "id": "5559b2b9e617"
+ },
+ {
+  "title": "Guest Post: Quantum Computing Predictions for 2027",
+  "summary": "Guest Post By Dr Ellen Devereux, Chief Quantum Strategist at Fsas Technologies, a Fujitsu Company. For years, quantum computing (QC) has been discussed in extremes. Either it is portrayed as a revolutionary force about to transform industries overnight, or it is dismissed as a distant scientific exercise with little immediate relevance to business. In 2027, […]",
+  "link": "https://thequantuminsider.com/2026/12/28/quantum-computing-predictions-2027-infrastructure-applications/",
+  "published": "Mon, 28 Dec 2026 08:00:00 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1798492997.2216275,
+  "id": "bc3d98150dc1"
+ },
+ {
   "title": "Seoul Allocates KRW 63.1 Billion ($47.1M) Through 2030 for Industrial Quantum Adoption and Packaging Infrastructure",
   "summary": "Seoul has announced a KRW 63.1 billion (~$47.1 million) quantum industry promotion plan through 2030 to drive industrial adoption, infrastructure development, and workforce training. Designated as a national quantum computing cluster, the city's strategy focuses on \"Quantum Transformation\" (QX) across sectors like drug discovery, finance, and semiconductors. Key initiatives include the Seoul QX Flagship Project, a dedicated Quantum Packaging Room in Hongneung, and attracting significant global i",
   "link": "https://quantumcomputingreport.com/seoul-allocates-krw-63-1-billion-47-1m-through-2030-for-industrial-quantum-adoption-and-packaging-infrastructure/",
   "published": "Sun, 27 Dec 2026 01:16:24 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798391828.7306273,
+  "fetched_at": 1798492997.2216275,
   "id": "42745f09af99"
  },
  {
@@ -16,7 +66,7 @@
   "published": "Sun, 27 Dec 2026 01:03:31 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798391828.7306273,
+  "fetched_at": 1798492997.2216275,
   "id": "78b9b62494bb"
  },
  {
@@ -26,7 +76,7 @@
   "published": "Sun, 27 Dec 2026 00:16:22 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798391828.7306273,
+  "fetched_at": 1798492997.2216275,
   "id": "8de62309178d"
  },
  {
@@ -36,7 +86,7 @@
   "published": "Sat, 26 Dec 2026 23:53:06 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798391828.7306273,
+  "fetched_at": 1798492997.2216275,
   "id": "db3f354e7884"
  },
  {
@@ -46,7 +96,7 @@
   "published": "Sat, 26 Dec 2026 13:04:10 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798391828.7306273,
+  "fetched_at": 1798492997.2216275,
   "id": "fadb5932e2f3"
  },
  {
@@ -56,7 +106,7 @@
   "published": "Thu, 24 Dec 2026 12:00:52 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798391828.7306273,
+  "fetched_at": 1798492997.2216275,
   "id": "ebd754f6cd93"
  },
  {
@@ -66,7 +116,7 @@
   "published": "Thu, 24 Dec 2026 11:41:40 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798391828.7306273,
+  "fetched_at": 1798492997.2216275,
   "id": "eb02d6bee028"
  },
  {
@@ -76,7 +126,7 @@
   "published": "Wed, 23 Dec 2026 15:05:40 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798391828.7306273,
+  "fetched_at": 1798492997.2216275,
   "id": "2f8fbc79fe44"
  },
  {
@@ -86,7 +136,7 @@
   "published": "Wed, 23 Dec 2026 09:42:37 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798391828.7306273,
+  "fetched_at": 1798492997.2216275,
   "id": "7b22f102e630"
  },
  {
@@ -96,7 +146,7 @@
   "published": "Wed, 23 Dec 2026 07:00:00 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798391828.7306273,
+  "fetched_at": 1798492997.2216275,
   "id": "ecbe9e19f702"
  },
  {
@@ -106,7 +156,7 @@
   "published": "Tue, 22 Dec 2026 23:27:05 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798391828.7306273,
+  "fetched_at": 1798492997.2216275,
   "id": "6fe23efb3e66"
  },
  {
@@ -116,7 +166,7 @@
   "published": "Tue, 22 Dec 2026 23:26:37 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798391828.7306273,
+  "fetched_at": 1798492997.2216275,
   "id": "9b246cd0e6b4"
  },
  {
@@ -126,7 +176,7 @@
   "published": "Tue, 22 Dec 2026 23:19:15 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798391828.7306273,
+  "fetched_at": 1798492997.2216275,
   "id": "1e63913fc36a"
  },
  {
@@ -136,7 +186,7 @@
   "published": "Tue, 22 Dec 2026 22:54:56 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798391828.7306273,
+  "fetched_at": 1798492997.2216275,
   "id": "4975b3a01175"
  },
  {
@@ -186,7 +236,7 @@
   "published": "Tue, 22 Dec 2026 13:28:47 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798391828.7306273,
+  "fetched_at": 1798492997.2216275,
   "id": "39f4c5ae2ce6"
  },
  {
@@ -536,7 +586,7 @@
   "published": "Sat, 19 Dec 2026 09:11:11 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1798391828.7306273,
+  "fetched_at": 1798492997.2216275,
   "id": "4147fbfba0fb"
  },
  {
@@ -1948,55 +1998,5 @@
   "category": "Industry",
   "fetched_at": 1797047935.6702752,
   "id": "1dcf0be24dc3"
- },
- {
-  "title": "IBM Projects Nearly $5 Billion Annual Quantum Book of Business by 2030 and $30 Billion Revenue Potential Within a Decade",
-  "summary": "During its Quantum Day 2026 event, IBM projected nearly $5 billion in annual quantum book of business by 2030 and $30 billion in revenue potential within a decade. The company also highlighted a network of 350 clients, a daily execution rate of 1.5 billion quantum circuits, and a hardware roadmap scaling toward a 2029 fault-tolerant target. The post IBM Projects Nearly $5 Billion Annual Quantum Book of Business by 2030 and $30 Billion Revenue Potential Within a Decade appeared first on Quantum C",
-  "link": "https://quantumcomputingreport.com/ibm-projects-nearly-5-billion-annual-quantum-book-of-business-by-2030-and-30-billion-revenue-potential-within-a-decade/",
-  "published": "Fri, 11 Dec 2026 03:54:59 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1797047935.6702752,
-  "id": "983277e0f252"
- },
- {
-  "title": "Illinois and Google.org Launch $3 Million Quantum Built in Illinois Talent (QBIT) Workforce Initiative",
-  "summary": "The State of Illinois and Google.org launched the $3 million Quantum Built in Illinois Talent (QBIT) initiative, administered by the Illinois EDC and CQE. The two-year statewide program aims to reach over 18,800 students, educators, and adult workers through a coalition of six organizations. It prepares a technical and operational workforce for the Illinois Quantum and Microelectronics Park and regional technology sector. The post Illinois and Google.org Launch $3 Million Quantum Built in Illino",
-  "link": "https://quantumcomputingreport.com/illinois-and-google-org-launch-3-million-quantum-built-in-illinois-talent-qbit-workforce-initiative/",
-  "published": "Fri, 11 Dec 2026 03:32:24 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1797047935.6702752,
-  "id": "80f71f978161"
- },
- {
-  "title": "Quantum eMotion Lists eShield-Q Post-Quantum VPN Gateway on AWS Marketplace and Google Cloud Marketplace",
-  "summary": "Quantum eMotion has listed its eShield-Q post-quantum VPN Gateway on AWS Marketplace and Google Cloud Marketplace, with Azure to follow. The virtual appliance provides hybrid post-quantum IPsec VPN and firewall capabilities designed to protect multi-cloud environments against harvest-now, decrypt-later attacks. It combines NIST-compliant algorithms with SecureKey runtime protection and optional quantum entropy seeding without requiring application code modifications. The post Quantum eMotion Lis",
-  "link": "https://quantumcomputingreport.com/quantum-emotion-lists-eshield-q-post-quantum-vpn-gateway-on-aws-marketplace-and-google-cloud-marketplace/",
-  "published": "Fri, 11 Dec 2026 02:33:30 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1797047935.6702752,
-  "id": "4cd6380b166a"
- },
- {
-  "title": "IonQ and Honeywell Aerospace Expand Quantum Inertial Navigation Partnership for GPS-Denied Aviation and Defense Missions",
-  "summary": "IonQ and Honeywell Aerospace have expanded their partnership via an MOU to advance quantum inertial navigation systems for GPS-denied aviation and defense missions. Building on successful flight tests and the integration of IonQ's photonic technologies, the collaboration targets further size, weight, and power (SWaP) reductions. Upcoming flight campaigns on Honeywell's Embraer 170 and military aircraft are planned for 2027. The post IonQ and Honeywell Aerospace Expand Quantum Inertial Navigation",
-  "link": "https://quantumcomputingreport.com/ionq-and-honeywell-aerospace-expand-quantum-inertial-navigation-partnership-for-gps-denied-aviation-and-defense-missions/",
-  "published": "Fri, 11 Dec 2026 02:09:30 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1797047935.6702752,
-  "id": "2f71fd44ec9a"
- },
- {
-  "title": "Tennessee Awards $43 Million Through QUBIT Program to Expand Statewide Quantum Networking and Computing Infrastructure",
-  "summary": "Tennessee has launched a statewide quantum initiative funded through TNECD’s QUBIT framework, establishing regional testbeds and fiber networks led by UTC, Tennessee Tech, ORNL, and MTSU. These hubs—partnering with utilities like EPB and MTE—are expanding quantum computing, networking, and workforce training opportunities across the state, including for rural and underserved institutions. The post Tennessee Awards $43 Million Through QUBIT Program to Expand Statewide Quantum Networking and Compu",
-  "link": "https://quantumcomputingreport.com/tennessee-awards-43-million-through-qubit-program-to-expand-statewide-quantum-networking-and-computing-infrastructure/",
-  "published": "Fri, 11 Dec 2026 01:49:52 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1797047935.6702752,
-  "id": "de7f04edb0f3"
  }
 ]

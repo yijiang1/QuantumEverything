@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-27T17:17:28+00:00",
+ "generated_at": "2026-12-28T21:23:30+00:00",
  "boards": [
   {
    "company": "ionq",
    "ats": "greenhouse",
    "careers_url": "https://ionq.com/careers",
-   "open_roles": 119,
-   "checked": "2026-12-27"
+   "open_roles": 118,
+   "checked": "2026-12-28"
   },
   {
    "company": "quantinuum",
    "ats": "lever",
    "careers_url": "https://www.quantinuum.com/careers",
-   "open_roles": 122,
-   "checked": "2026-12-27"
+   "open_roles": 121,
+   "checked": "2026-12-28"
   },
   {
    "company": "rigetti",
    "ats": "lever",
    "careers_url": "https://www.rigetti.com/careers",
    "open_roles": 10,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "company": "d-wave",
@@ -34,7 +34,7 @@
    "ats": "greenhouse",
    "careers_url": "https://www.psiquantum.com/careers",
    "open_roles": 95,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "company": "xanadu",
@@ -48,7 +48,7 @@
    "ats": "greenhouse",
    "careers_url": "https://www.quera.com/careers",
    "open_roles": 89,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "company": "pasqal",
@@ -62,7 +62,7 @@
    "ats": "lever",
    "careers_url": "https://atom-computing.com/careers/",
    "open_roles": 58,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "company": "infleqtion",
@@ -83,7 +83,7 @@
    "ats": "lever",
    "careers_url": "https://alice-bob.com/careers/",
    "open_roles": 31,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "company": "oqc",
@@ -132,7 +132,7 @@
    "ats": "greenhouse",
    "careers_url": "https://sqc.com/careers",
    "open_roles": 14,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "company": "quantum-motion",
@@ -167,14 +167,14 @@
    "ats": "lever",
    "careers_url": "https://q-ctrl.com/careers",
    "open_roles": 25,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "company": "riverlane",
    "ats": "greenhouse",
    "careers_url": "https://www.riverlane.com/careers",
    "open_roles": 30,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "company": "phasecraft",
@@ -202,7 +202,7 @@
    "ats": "ashby",
    "careers_url": "https://www.sandboxaq.com/careers",
    "open_roles": 26,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "company": "horizon-quantum",
@@ -244,14 +244,14 @@
    "ats": "lever",
    "careers_url": "https://www.zhinst.com/en/company/careers/",
    "open_roles": 13,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "company": "pqshield",
    "ats": "greenhouse",
    "careers_url": "https://pqshield.com/careers/",
    "open_roles": 5,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "company": "qunnect",
@@ -284,14 +284,14 @@
  ],
  "jobs": [
   {
-   "id": "lever:quantinuum:44aa7a37-8197-4868-b509-9f55087832a6",
+   "id": "lever:quantinuum:985524d7-0df2-4822-a1ae-b11ce9fcb919",
    "company": "quantinuum",
-   "title": "Principal R&D Scientist, Quantum Chemistry - 1211",
-   "location": "Singapore",
-   "department": "Quantum Applications Group",
+   "title": "Advanced Materials Engineer, Metallics -1209",
+   "location": "US Broomfield, CO",
+   "department": "Hardware Manufacturing",
    "remote": false,
-   "url": "https://jobs.eu.lever.co/quantinuum/44aa7a37-8197-4868-b509-9f55087832a6",
-   "posted": "2026-12-24",
+   "url": "https://jobs.eu.lever.co/quantinuum/985524d7-0df2-4822-a1ae-b11ce9fcb919",
+   "posted": "2026-12-28",
    "source": "lever"
   },
   {
@@ -368,6 +368,17 @@
    "department": "IT",
    "remote": false,
    "url": "https://jobs.lever.co/atomcomputing/108aecd8-5449-479d-a448-28ebe9166d70",
+   "posted": "2026-12-23",
+   "source": "lever"
+  },
+  {
+   "id": "lever:alice-and-bob:03081f33-f6f5-4a8a-8df0-e9b16bc143d6",
+   "company": "alice-and-bob",
+   "title": "Responsable Travaux Neufs & Maintenance, Infrastructures techniques",
+   "location": "Aubervilliers",
+   "department": "Building & Lab Facilities",
+   "remote": false,
+   "url": "https://jobs.lever.co/alice-bob/03081f33-f6f5-4a8a-8df0-e9b16bc143d6",
    "posted": "2026-12-23",
    "source": "lever"
   },
@@ -984,17 +995,6 @@
    "department": "Quantum Computing Hardware",
    "remote": false,
    "url": "https://jobs.eu.lever.co/quantinuum/ed29f90a-48dc-4735-a272-fa0d51269e87",
-   "posted": "2026-12-14",
-   "source": "lever"
-  },
-  {
-   "id": "lever:quantinuum:dfe0696a-2eba-412f-b97d-12badfe51b26",
-   "company": "quantinuum",
-   "title": "Hardware Operations Engineer - 1191",
-   "location": "US Salt Lake City, UT",
-   "department": "Hardware Manufacturing",
-   "remote": false,
-   "url": "https://jobs.eu.lever.co/quantinuum/dfe0696a-2eba-412f-b97d-12badfe51b26",
    "posted": "2026-12-14",
    "source": "lever"
   },
@@ -1710,17 +1710,6 @@
    "department": "Hardware Platform Operations",
    "remote": false,
    "url": "https://jobs.lever.co/alice-bob/c2b4e234-494d-417a-9610-1ca74db5491d",
-   "posted": "2026-12-04",
-   "source": "lever"
-  },
-  {
-   "id": "lever:alice-and-bob:bd6587de-67d7-4555-bae0-9153cff11a5d",
-   "company": "alice-and-bob",
-   "title": "Agent logistique junior H/F",
-   "location": "Aubervilliers",
-   "department": "Hardware Platform Operations",
-   "remote": false,
-   "url": "https://jobs.lever.co/alice-bob/bd6587de-67d7-4555-bae0-9153cff11a5d",
    "posted": "2026-12-04",
    "source": "lever"
   },
@@ -3718,7 +3707,7 @@
   {
    "id": "lever:quantinuum:67550ec0-3163-4df8-8949-8b94020b2dd3",
    "company": "quantinuum",
-   "title": "Advanced/Mechanical Design Engineer - Cryo, Optical, Vacuum Systems - 1088",
+   "title": "Sr. Advanced/Mechanical Design Engineer - Cryo, Optical, Vacuum Systems - 1088",
    "location": "US Broomfield, CO",
    "department": "Quantum Computing Hardware",
    "remote": false,
@@ -5725,17 +5714,6 @@
    "department": "",
    "remote": false,
    "url": "https://ionq.com/job?gh_jid=6137809004",
-   "posted": "2026-08-13",
-   "source": "greenhouse"
-  },
-  {
-   "id": "greenhouse:ionq:6134775004",
-   "company": "ionq",
-   "title": "Staff Product Manager - Deployment Excellence",
-   "location": "Bothell, Washington, United States",
-   "department": "",
-   "remote": false,
-   "url": "https://ionq.com/job?gh_jid=6134775004",
    "posted": "2026-08-13",
    "source": "greenhouse"
   },
