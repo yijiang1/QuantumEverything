@@ -1,12 +1,42 @@
 [
  {
+  "title": "Quantum computer errors are down to five in a million. Will they ever reach zero?",
+  "summary": "Insider brief In October, Quantinuum reported about five errors per million on its Helios quantum computer. For the long calculations companies are planning, that’s still far too many. Some errors come from outside the machine: cosmic rays hit one set of test qubits about every ten minutes. Better error correction also changes when quantum computers […]",
+  "link": "https://thequantuminsider.com/2026/12/29/quantum-computer-errors-are-down-to-five-in-a-million-will-they-ever-reach-zero/",
+  "published": "Tue, 29 Dec 2026 17:44:02 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1798569146.7946546,
+  "id": "2d70d86872ab"
+ },
+ {
+  "title": "Israel Launches Regulatory Sandbox for Quantum Technologies in Finance",
+  "summary": "Insider Brief The Israel Innovation Authority and the Bank of Israel launched a joint regulatory sandbox to help Israeli companies test quantum computing and quantum security technologies in a controlled financial environment. Pilot projects will focus on testing post-quantum cryptography and quantum key distribution to protect financial systems, as well as exploring quantum computing applications […]",
+  "link": "https://thequantuminsider.com/2026/12/29/israel-launches-regulatory-sandbox-for-quantum-technologies-in-finance/",
+  "published": "Tue, 29 Dec 2026 12:33:47 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1798569146.7946546,
+  "id": "92dc95afe579"
+ },
+ {
+  "title": "Error-Correction Method Cuts Impact of Atom Loss in Quantum Computing Simulations",
+  "summary": "Insider Brief Researchers developed an error-correction algorithm that reduced logical error rates by up to 78 times in simulations of neutral-atom quantum computers where atom loss was the sole source of error. The algorithm improves decoding accuracy by accounting for the physical constraint that each atom can disappear only once during its lifetime in a […]",
+  "link": "https://thequantuminsider.com/2026/12/29/error-correction-method-cuts-impact-of-atom-loss-in-quantum-computing-simulations/",
+  "published": "Tue, 29 Dec 2026 09:22:55 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1798569146.7946546,
+  "id": "8eb72ad81e93"
+ },
+ {
   "title": "Israel Allocates NIS 250 Million ($75M USD) for National Quantum Computing Center in Jerusalem",
   "summary": "Israel is establishing a national quantum computing center in Jerusalem backed by a total investment of NIS 250 million ($75 million). Construction of the Jerusalem facility is scheduled for completion toward the end of 2027, with the objective of providing commercial-grade infrastructure to close existing deployment gaps with global competitors. Source",
   "link": "https://quantumcomputingreport.com/israel-allocates-nis-250-million-75m-usd-for-national-quantum-computing-center-in-jerusalem/",
   "published": "Mon, 28 Dec 2026 20:18:38 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798492997.2216275,
+  "fetched_at": 1798569146.7946546,
   "id": "52332c06727b"
  },
  {
@@ -16,7 +46,7 @@
   "published": "Mon, 28 Dec 2026 18:56:58 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798492997.2216275,
+  "fetched_at": 1798569146.7946546,
   "id": "3c4e8c23280f"
  },
  {
@@ -26,7 +56,7 @@
   "published": "Mon, 28 Dec 2026 09:12:11 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798492997.2216275,
+  "fetched_at": 1798569146.7946546,
   "id": "524fcda5d3f2"
  },
  {
@@ -36,7 +66,7 @@
   "published": "Mon, 28 Dec 2026 08:57:07 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798492997.2216275,
+  "fetched_at": 1798569146.7946546,
   "id": "5559b2b9e617"
  },
  {
@@ -46,7 +76,7 @@
   "published": "Mon, 28 Dec 2026 08:00:00 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798492997.2216275,
+  "fetched_at": 1798569146.7946546,
   "id": "bc3d98150dc1"
  },
  {
@@ -56,7 +86,7 @@
   "published": "Sun, 27 Dec 2026 01:16:24 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798492997.2216275,
+  "fetched_at": 1798569146.7946546,
   "id": "42745f09af99"
  },
  {
@@ -66,7 +96,7 @@
   "published": "Sun, 27 Dec 2026 01:03:31 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798492997.2216275,
+  "fetched_at": 1798569146.7946546,
   "id": "78b9b62494bb"
  },
  {
@@ -76,7 +106,7 @@
   "published": "Sun, 27 Dec 2026 00:16:22 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798492997.2216275,
+  "fetched_at": 1798569146.7946546,
   "id": "8de62309178d"
  },
  {
@@ -86,7 +116,7 @@
   "published": "Sat, 26 Dec 2026 23:53:06 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798492997.2216275,
+  "fetched_at": 1798569146.7946546,
   "id": "db3f354e7884"
  },
  {
@@ -96,7 +126,7 @@
   "published": "Sat, 26 Dec 2026 13:04:10 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798492997.2216275,
+  "fetched_at": 1798569146.7946546,
   "id": "fadb5932e2f3"
  },
  {
@@ -106,7 +136,7 @@
   "published": "Thu, 24 Dec 2026 12:00:52 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798492997.2216275,
+  "fetched_at": 1798569146.7946546,
   "id": "ebd754f6cd93"
  },
  {
@@ -116,7 +146,7 @@
   "published": "Thu, 24 Dec 2026 11:41:40 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798492997.2216275,
+  "fetched_at": 1798569146.7946546,
   "id": "eb02d6bee028"
  },
  {
@@ -126,7 +156,7 @@
   "published": "Wed, 23 Dec 2026 15:05:40 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798492997.2216275,
+  "fetched_at": 1798569146.7946546,
   "id": "2f8fbc79fe44"
  },
  {
@@ -156,7 +186,7 @@
   "published": "Tue, 22 Dec 2026 23:27:05 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798492997.2216275,
+  "fetched_at": 1798569146.7946546,
   "id": "6fe23efb3e66"
  },
  {
@@ -166,7 +196,7 @@
   "published": "Tue, 22 Dec 2026 23:26:37 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798492997.2216275,
+  "fetched_at": 1798569146.7946546,
   "id": "9b246cd0e6b4"
  },
  {
@@ -176,7 +206,7 @@
   "published": "Tue, 22 Dec 2026 23:19:15 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798492997.2216275,
+  "fetched_at": 1798569146.7946546,
   "id": "1e63913fc36a"
  },
  {
@@ -186,7 +216,7 @@
   "published": "Tue, 22 Dec 2026 22:54:56 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798492997.2216275,
+  "fetched_at": 1798569146.7946546,
   "id": "4975b3a01175"
  },
  {
@@ -586,7 +616,7 @@
   "published": "Sat, 19 Dec 2026 09:11:11 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1798492997.2216275,
+  "fetched_at": 1798569146.7946546,
   "id": "4147fbfba0fb"
  },
  {
@@ -1968,35 +1998,5 @@
   "category": "Research",
   "fetched_at": 1797047935.6702752,
   "id": "19dbfb61f781"
- },
- {
-  "title": "Kinetics of many-body subradiance in atom chains with strong hopping",
-  "summary": "arXiv:2612.16374v1 Announce Type: new Abstract: We numerically study the spontaneous emission from a periodic subwavelength chain of $N$ two-level atoms collectively emitting photons into free space. We reveal two general features of the decay kinetics in the regime of strong nearest-neighbor hopping between the atoms. First, while the initial decay is nonuniversal and sensitive to the array period $d$, the total number of photons emitted after about $2$-$2.6$ atom lifetimes $1/\\Gamma_{0}$ is cl",
-  "link": "https://arxiv.org/abs/2612.16374",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1797047935.6702752,
-  "id": "8282d5e60dde"
- },
- {
-  "title": "System-Size-Independent Entanglement Benchmarking in Untrusted Quantum Networks",
-  "summary": "arXiv:2612.16409v1 Announce Type: new Abstract: Fidelity benchmarking of quantum networks suffers from measurement artifacts scaling with node count. Here, we show that for any $q$-colorable graph state, lower-bounding fidelities to certify genuine multipartite multilevel entanglement and steering beyond classical mimicry requires only $q$ uncharacterized settings in total across untrusted nodes, given at least one trusted quantum node. This independence extends to hyperentanglement using $q$ se",
-  "link": "https://arxiv.org/abs/2612.16409",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1797047935.6702752,
-  "id": "2ff7df3794eb"
- },
- {
-  "title": "Universal Quantum Joins NEDO-Backed Advanced Packaging Project in Japan With Kyocera and AIST",
-  "summary": "UK-based Universal Quantum has joined Japan’s NEDO-backed Advanced Packaging Project, collaborating with Kyocera and AIST to develop cryogenic-compatible chip packaging for modular trapped-ion quantum computers. The company is also establishing a local team in Japan to support the initiative and its broader Asia-Pacific operations. The post Universal Quantum Joins NEDO-Backed Advanced Packaging Project in Japan With Kyocera and AIST appeared first on Quantum Computing Report .",
-  "link": "https://quantumcomputingreport.com/universal-quantum-joins-nedo-backed-advanced-packaging-project-in-japan-with-kyocera-and-aist/",
-  "published": "Fri, 11 Dec 2026 04:02:39 +0000",
-  "source": "Quantum Computing Report",
-  "category": "Industry",
-  "fetched_at": 1797047935.6702752,
-  "id": "1dcf0be24dc3"
  }
 ]

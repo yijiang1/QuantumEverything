@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-28T21:23:30+00:00",
+ "generated_at": "2026-12-29T18:32:55+00:00",
  "boards": [
   {
    "company": "ionq",
    "ats": "greenhouse",
    "careers_url": "https://ionq.com/careers",
-   "open_roles": 118,
-   "checked": "2026-12-28"
+   "open_roles": 117,
+   "checked": "2026-12-29"
   },
   {
    "company": "quantinuum",
    "ats": "lever",
    "careers_url": "https://www.quantinuum.com/careers",
-   "open_roles": 121,
-   "checked": "2026-12-28"
+   "open_roles": 120,
+   "checked": "2026-12-29"
   },
   {
    "company": "rigetti",
    "ats": "lever",
    "careers_url": "https://www.rigetti.com/careers",
    "open_roles": 10,
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "company": "d-wave",
@@ -34,7 +34,7 @@
    "ats": "greenhouse",
    "careers_url": "https://www.psiquantum.com/careers",
    "open_roles": 95,
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "company": "xanadu",
@@ -48,7 +48,7 @@
    "ats": "greenhouse",
    "careers_url": "https://www.quera.com/careers",
    "open_roles": 89,
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "company": "pasqal",
@@ -62,7 +62,7 @@
    "ats": "lever",
    "careers_url": "https://atom-computing.com/careers/",
    "open_roles": 58,
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "company": "infleqtion",
@@ -82,8 +82,8 @@
    "company": "alice-and-bob",
    "ats": "lever",
    "careers_url": "https://alice-bob.com/careers/",
-   "open_roles": 31,
-   "checked": "2026-12-28"
+   "open_roles": 33,
+   "checked": "2026-12-29"
   },
   {
    "company": "oqc",
@@ -132,7 +132,7 @@
    "ats": "greenhouse",
    "careers_url": "https://sqc.com/careers",
    "open_roles": 14,
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "company": "quantum-motion",
@@ -167,14 +167,14 @@
    "ats": "lever",
    "careers_url": "https://q-ctrl.com/careers",
    "open_roles": 25,
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "company": "riverlane",
    "ats": "greenhouse",
    "careers_url": "https://www.riverlane.com/careers",
    "open_roles": 30,
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "company": "phasecraft",
@@ -202,7 +202,7 @@
    "ats": "ashby",
    "careers_url": "https://www.sandboxaq.com/careers",
    "open_roles": 26,
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "company": "horizon-quantum",
@@ -244,14 +244,14 @@
    "ats": "lever",
    "careers_url": "https://www.zhinst.com/en/company/careers/",
    "open_roles": 13,
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "company": "pqshield",
    "ats": "greenhouse",
    "careers_url": "https://pqshield.com/careers/",
    "open_roles": 5,
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "company": "qunnect",
@@ -283,6 +283,17 @@
   }
  ],
  "jobs": [
+  {
+   "id": "lever:alice-and-bob:c98085a6-0045-4bad-971d-e668d97513c3",
+   "company": "alice-and-bob",
+   "title": "VP Operations M/F",
+   "location": "Paris",
+   "department": "Strategy",
+   "remote": false,
+   "url": "https://jobs.lever.co/alice-bob/c98085a6-0045-4bad-971d-e668d97513c3",
+   "posted": "2026-12-29",
+   "source": "lever"
+  },
   {
    "id": "lever:quantinuum:985524d7-0df2-4822-a1ae-b11ce9fcb919",
    "company": "quantinuum",
@@ -423,17 +434,6 @@
    "department": "",
    "remote": false,
    "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5519227008",
-   "posted": "2026-12-23",
-   "source": "greenhouse"
-  },
-  {
-   "id": "greenhouse:ionq:6304524004",
-   "company": "ionq",
-   "title": "Staff Site Reliability Engineer",
-   "location": "Remote, US",
-   "department": "",
-   "remote": true,
-   "url": "https://ionq.com/job?gh_jid=6304524004",
    "posted": "2026-12-23",
    "source": "greenhouse"
   },
@@ -1710,6 +1710,17 @@
    "department": "Hardware Platform Operations",
    "remote": false,
    "url": "https://jobs.lever.co/alice-bob/c2b4e234-494d-417a-9610-1ca74db5491d",
+   "posted": "2026-12-04",
+   "source": "lever"
+  },
+  {
+   "id": "lever:alice-and-bob:bd6587de-67d7-4555-bae0-9153cff11a5d",
+   "company": "alice-and-bob",
+   "title": "Agent logistique junior H/F",
+   "location": "Aubervilliers",
+   "department": "Hardware Platform Operations",
+   "remote": false,
+   "url": "https://jobs.lever.co/alice-bob/bd6587de-67d7-4555-bae0-9153cff11a5d",
    "posted": "2026-12-04",
    "source": "lever"
   },
@@ -5241,17 +5252,6 @@
    "department": "Internships/Students",
    "remote": false,
    "url": "https://jobs.eu.lever.co/quantinuum/ef4b4db2-4ce1-47f5-bfd1-12dfc8a90107",
-   "posted": "2026-09-10",
-   "source": "lever"
-  },
-  {
-   "id": "lever:quantinuum:84cd4e05-408c-4410-8ac5-176ef8be93d9",
-   "company": "quantinuum",
-   "title": "Support Services Intern - 986",
-   "location": "US Broomfield, CO",
-   "department": "Internships/Students",
-   "remote": false,
-   "url": "https://jobs.eu.lever.co/quantinuum/84cd4e05-408c-4410-8ac5-176ef8be93d9",
    "posted": "2026-09-10",
    "source": "lever"
   },
