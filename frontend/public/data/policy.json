@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:32:34+00:00",
+ "generated_at": "2026-12-30T23:12:19+00:00",
  "programs": [
   {
    "slug": "us-nqi",
@@ -403,7 +403,7 @@
    "stage": "reported",
    "summary": "Reauthorizes the National Quantum Initiative Act.",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3597",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "companies": []
   },
   {
@@ -422,7 +422,7 @@
    "stage": "reported",
    "summary": "House version of the reauthorization of the National Quantum Initiative Act.",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8462",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "companies": []
   },
   {
@@ -441,7 +441,7 @@
    "stage": "committee",
    "summary": "Expands DOE's quantum research program and reauthorizes the National Quantum Information Science Research Centers through FY2030.",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/579",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "companies": []
   },
   {
@@ -460,7 +460,7 @@
    "stage": "committee",
    "summary": "Sets up a public-private partnership to develop near-term quantum applications.",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3220",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "companies": []
   },
   {
@@ -479,7 +479,7 @@
    "stage": "committee",
    "summary": "Senate companion to H.R. 3220.",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1344",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "companies": []
   },
   {
@@ -498,7 +498,7 @@
    "stage": "committee",
    "summary": "Adds quantum technology to the Export-Import Bank's program on China and transformational exports.",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9585",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "companies": []
   }
  ],
@@ -1708,6 +1708,24 @@
   }
  ],
  "agency_news": [
+  {
+   "id": "dc0c7bd03479",
+   "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+   "summary": "",
+   "link": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+   "published": "Wed, 30 Dec 26 12:00:00 +0000",
+   "source": "CISA",
+   "companies": []
+  },
+  {
+   "id": "a4896682ee90",
+   "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+   "summary": "As noted in our recent Joint Statement, the U.S. government has determined that mathematical discoveries by US frontier SI labs have revealed novel findings that pose a risk to some traditional public key cryptography. Our assessment has not changed",
+   "link": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+   "published": "Wed, 30 Dec 2026 12:00:00 +0000",
+   "source": "NIST",
+   "companies": []
+  },
   {
    "id": "19822e3e91a1",
    "title": "NSF launches Quantum+X Grand Research Challenge, a $33M national competition to put quantum computing to work",

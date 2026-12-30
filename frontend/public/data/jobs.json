@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-29T18:32:55+00:00",
+ "generated_at": "2026-12-30T23:12:29+00:00",
  "boards": [
   {
    "company": "ionq",
    "ats": "greenhouse",
    "careers_url": "https://ionq.com/careers",
    "open_roles": 117,
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "company": "quantinuum",
    "ats": "lever",
    "careers_url": "https://www.quantinuum.com/careers",
-   "open_roles": 120,
-   "checked": "2026-12-29"
+   "open_roles": 122,
+   "checked": "2026-12-30"
   },
   {
    "company": "rigetti",
    "ats": "lever",
    "careers_url": "https://www.rigetti.com/careers",
    "open_roles": 10,
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "company": "d-wave",
@@ -34,7 +34,7 @@
    "ats": "greenhouse",
    "careers_url": "https://www.psiquantum.com/careers",
    "open_roles": 95,
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "company": "xanadu",
@@ -48,7 +48,7 @@
    "ats": "greenhouse",
    "careers_url": "https://www.quera.com/careers",
    "open_roles": 89,
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "company": "pasqal",
@@ -62,7 +62,7 @@
    "ats": "lever",
    "careers_url": "https://atom-computing.com/careers/",
    "open_roles": 58,
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "company": "infleqtion",
@@ -83,7 +83,7 @@
    "ats": "lever",
    "careers_url": "https://alice-bob.com/careers/",
    "open_roles": 33,
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "company": "oqc",
@@ -132,7 +132,7 @@
    "ats": "greenhouse",
    "careers_url": "https://sqc.com/careers",
    "open_roles": 14,
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "company": "quantum-motion",
@@ -167,14 +167,14 @@
    "ats": "lever",
    "careers_url": "https://q-ctrl.com/careers",
    "open_roles": 25,
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "company": "riverlane",
    "ats": "greenhouse",
    "careers_url": "https://www.riverlane.com/careers",
    "open_roles": 30,
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "company": "phasecraft",
@@ -202,7 +202,7 @@
    "ats": "ashby",
    "careers_url": "https://www.sandboxaq.com/careers",
    "open_roles": 26,
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "company": "horizon-quantum",
@@ -244,14 +244,14 @@
    "ats": "lever",
    "careers_url": "https://www.zhinst.com/en/company/careers/",
    "open_roles": 13,
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "company": "pqshield",
    "ats": "greenhouse",
    "careers_url": "https://pqshield.com/careers/",
    "open_roles": 5,
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "company": "qunnect",
@@ -283,6 +283,17 @@
   }
  ],
  "jobs": [
+  {
+   "id": "lever:quantinuum:25335e2c-a134-4918-a514-deee0aa0021f",
+   "company": "quantinuum",
+   "title": "Manufacturing Manager - 1212",
+   "location": "US Broomfield, CO",
+   "department": "Hardware Manufacturing",
+   "remote": false,
+   "url": "https://jobs.eu.lever.co/quantinuum/25335e2c-a134-4918-a514-deee0aa0021f",
+   "posted": "2026-12-29",
+   "source": "lever"
+  },
   {
    "id": "lever:alice-and-bob:c98085a6-0045-4bad-971d-e668d97513c3",
    "company": "alice-and-bob",
@@ -1109,17 +1120,6 @@
    "source": "greenhouse"
   },
   {
-   "id": "lever:quantinuum:ba413eb9-6a9e-46db-8c72-726534ce4b08",
-   "company": "quantinuum",
-   "title": "Sr. Quality Inspector - Quantum Hardware - 1029",
-   "location": "US Broomfield, CO",
-   "department": "Hardware Manufacturing",
-   "remote": false,
-   "url": "https://jobs.eu.lever.co/quantinuum/ba413eb9-6a9e-46db-8c72-726534ce4b08",
-   "posted": "2026-12-11",
-   "source": "lever"
-  },
-  {
    "id": "lever:quantinuum:a9d404de-c942-47ac-b38a-4d4e5646f176",
    "company": "quantinuum",
    "title": "Experimental Quantum Physicist - PL",
@@ -1318,6 +1318,17 @@
    "source": "lever"
   },
   {
+   "id": "lever:quantinuum:9812a4b8-cd80-4c62-b8a4-83cf2f14e9a9",
+   "company": "quantinuum",
+   "title": "Quantum Algorithms Researcher – Correlated Materials & Embedding Methods - 1176",
+   "location": "US Broomfield, CO",
+   "department": "Quantum Algorithms and Machine Learning",
+   "remote": false,
+   "url": "https://jobs.eu.lever.co/quantinuum/9812a4b8-cd80-4c62-b8a4-83cf2f14e9a9",
+   "posted": "2026-12-09",
+   "source": "lever"
+  },
+  {
    "id": "lever:quantinuum:387c8732-d07d-47a5-bb1e-64932ad952b1",
    "company": "quantinuum",
    "title": "Quick-Turn System Leader - 1185",
@@ -1325,6 +1336,17 @@
    "department": "Quantum Computing Hardware",
    "remote": false,
    "url": "https://jobs.eu.lever.co/quantinuum/387c8732-d07d-47a5-bb1e-64932ad952b1",
+   "posted": "2026-12-09",
+   "source": "lever"
+  },
+  {
+   "id": "lever:quantinuum:21f90e3b-1f66-4efb-8a4b-fd3bbe366d92",
+   "company": "quantinuum",
+   "title": "Quantum Algorithms Researcher – Nuclear Dynamics & Scientific Computing - 1177",
+   "location": "US Broomfield, CO",
+   "department": "Quantum Algorithms and Machine Learning",
+   "remote": false,
+   "url": "https://jobs.eu.lever.co/quantinuum/21f90e3b-1f66-4efb-8a4b-fd3bbe366d92",
    "posted": "2026-12-09",
    "source": "lever"
   },

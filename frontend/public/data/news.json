@@ -1,12 +1,82 @@
 [
  {
+  "title": "The Quantum Insider’s Seven Predictions for 2027",
+  "summary": "Uncertainty is at the very heart of quantum mechanics. The more precisely we know a particle’s position, the less precisely we can know its momentum. And vice versa. It’s a pretty good analogy for trying to predict future trends in the quantum industry. We can see trends — the momentum of the industry — but […]",
+  "link": "https://thequantuminsider.com/2026/12/30/the-quantum-insiders-seven-predictions-for-2027/",
+  "published": "Wed, 30 Dec 2026 13:14:38 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1798672333.064415,
+  "id": "9bd3c11383a8"
+ },
+ {
+  "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+  "summary": "",
+  "link": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+  "published": "Wed, 30 Dec 26 12:00:00 +0000",
+  "source": "CISA",
+  "category": "Government",
+  "fetched_at": 1798672333.064415,
+  "id": "dc0c7bd03479"
+ },
+ {
+  "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+  "summary": "As noted in our recent Joint Statement, the U.S. government has determined that mathematical discoveries by US frontier SI labs have revealed novel findings that pose a risk to some traditional public key cryptography. Our assessment has not changed",
+  "link": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+  "published": "Wed, 30 Dec 2026 12:00:00 +0000",
+  "source": "NIST",
+  "category": "Government",
+  "fetched_at": 1798672333.064415,
+  "id": "a4896682ee90"
+ },
+ {
+  "title": "European Commission Awards €25 Million Contract to Test Quantum Key Distribution in Space",
+  "summary": "Insider Brief The European Commission awarded a €25 million contract to a Thales Alenia Space-led consortium to test quantum key distribution (QKD) technology aboard a microsatellite. The 42-month pilot mission is part of the EU’s IRIS² secure connectivity program and aims to lay the groundwork for future quantum communications networks. The five-company consortium includes partners […]",
+  "link": "https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space/",
+  "published": "Wed, 30 Dec 2026 09:53:55 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1798672333.064415,
+  "id": "bf8181efb7f6"
+ },
+ {
+  "title": "UC San Diego to Lead $6 Million Statewide Quantum Computing Initiative",
+  "summary": "Insider Brief UC San Diego received $6 million to establish the Quantum California Innovation Center as part of California’s $30 million statewide investment in quantum science and technology. Based at UC San Diego’s Qualcomm Institute, the center will expand access to quantum computing systems, software and training while supporting research integrating quantum computing, high-performance computing […]",
+  "link": "https://thequantuminsider.com/2026/12/30/uc-san-diego-to-lead-6-million-statewide-quantum-computing-initiative/",
+  "published": "Wed, 30 Dec 2026 09:30:12 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1798672333.064415,
+  "id": "9f7d261925bd"
+ },
+ {
+  "title": "Rigetti 108-Qubit Cepheus-Class System Passes Customer Acceptance at India’s C-DAC",
+  "summary": "Rigetti Computing has successfully installed and passed customer acceptance for its 108-qubit Cepheus-class quantum computer at India's C-DAC in Bengaluru. Valued at $8.4 million, this modular system is currently the largest operational quantum computer deployed in India. Source",
+  "link": "https://quantumcomputingreport.com/rigetti-108-qubit-cepheus-class-system-passes-customer-acceptance-at-indias-c-dac/",
+  "published": "Tue, 29 Dec 2026 23:20:12 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1798672333.064415,
+  "id": "bf34867e2943"
+ },
+ {
+  "title": "Israel Innovation Authority and Bank of Israel Launch Quantum Financial Regulatory Sandbox",
+  "summary": "The Israel Innovation Authority and the Bank of Israel have announced the launch of a joint Regulatory Sandbox designed to let Israeli technology companies pilot quantum technologies within a controlled, operational financial environment. Companies can apply to conduct pilots along two primary tracks: Quantum-Safe Security and Quantum Financial Optimization. Source",
+  "link": "https://quantumcomputingreport.com/israel-innovation-authority-and-bank-of-israel-launch-quantum-financial-regulatory-sandbox/",
+  "published": "Tue, 29 Dec 2026 21:33:34 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1798672333.064415,
+  "id": "42892558cf94"
+ },
+ {
   "title": "Quantum computer errors are down to five in a million. Will they ever reach zero?",
   "summary": "Insider brief In October, Quantinuum reported about five errors per million on its Helios quantum computer. For the long calculations companies are planning, that’s still far too many. Some errors come from outside the machine: cosmic rays hit one set of test qubits about every ten minutes. Better error correction also changes when quantum computers […]",
   "link": "https://thequantuminsider.com/2026/12/29/quantum-computer-errors-are-down-to-five-in-a-million-will-they-ever-reach-zero/",
   "published": "Tue, 29 Dec 2026 17:44:02 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798569146.7946546,
+  "fetched_at": 1798672333.064415,
   "id": "2d70d86872ab"
  },
  {
@@ -16,7 +86,7 @@
   "published": "Tue, 29 Dec 2026 12:33:47 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798569146.7946546,
+  "fetched_at": 1798672333.064415,
   "id": "92dc95afe579"
  },
  {
@@ -26,7 +96,7 @@
   "published": "Tue, 29 Dec 2026 09:22:55 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798569146.7946546,
+  "fetched_at": 1798672333.064415,
   "id": "8eb72ad81e93"
  },
  {
@@ -36,7 +106,7 @@
   "published": "Mon, 28 Dec 2026 20:18:38 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798569146.7946546,
+  "fetched_at": 1798672333.064415,
   "id": "52332c06727b"
  },
  {
@@ -46,7 +116,7 @@
   "published": "Mon, 28 Dec 2026 18:56:58 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798569146.7946546,
+  "fetched_at": 1798672333.064415,
   "id": "3c4e8c23280f"
  },
  {
@@ -56,7 +126,7 @@
   "published": "Mon, 28 Dec 2026 09:12:11 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798569146.7946546,
+  "fetched_at": 1798672333.064415,
   "id": "524fcda5d3f2"
  },
  {
@@ -66,7 +136,7 @@
   "published": "Mon, 28 Dec 2026 08:57:07 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798569146.7946546,
+  "fetched_at": 1798672333.064415,
   "id": "5559b2b9e617"
  },
  {
@@ -76,7 +146,7 @@
   "published": "Mon, 28 Dec 2026 08:00:00 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798569146.7946546,
+  "fetched_at": 1798672333.064415,
   "id": "bc3d98150dc1"
  },
  {
@@ -86,7 +156,7 @@
   "published": "Sun, 27 Dec 2026 01:16:24 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798569146.7946546,
+  "fetched_at": 1798672333.064415,
   "id": "42745f09af99"
  },
  {
@@ -96,7 +166,7 @@
   "published": "Sun, 27 Dec 2026 01:03:31 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798569146.7946546,
+  "fetched_at": 1798672333.064415,
   "id": "78b9b62494bb"
  },
  {
@@ -106,7 +176,7 @@
   "published": "Sun, 27 Dec 2026 00:16:22 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798569146.7946546,
+  "fetched_at": 1798672333.064415,
   "id": "8de62309178d"
  },
  {
@@ -116,7 +186,7 @@
   "published": "Sat, 26 Dec 2026 23:53:06 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798569146.7946546,
+  "fetched_at": 1798672333.064415,
   "id": "db3f354e7884"
  },
  {
@@ -126,7 +196,7 @@
   "published": "Sat, 26 Dec 2026 13:04:10 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798569146.7946546,
+  "fetched_at": 1798672333.064415,
   "id": "fadb5932e2f3"
  },
  {
@@ -186,7 +256,7 @@
   "published": "Tue, 22 Dec 2026 23:27:05 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798569146.7946546,
+  "fetched_at": 1798672333.064415,
   "id": "6fe23efb3e66"
  },
  {
@@ -196,7 +266,7 @@
   "published": "Tue, 22 Dec 2026 23:26:37 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798569146.7946546,
+  "fetched_at": 1798672333.064415,
   "id": "9b246cd0e6b4"
  },
  {
@@ -616,7 +686,7 @@
   "published": "Sat, 19 Dec 2026 09:11:11 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1798569146.7946546,
+  "fetched_at": 1798672333.064415,
   "id": "4147fbfba0fb"
  },
  {
@@ -1928,75 +1998,5 @@
   "category": "Research",
   "fetched_at": 1797047935.6702752,
   "id": "2cdc84d3d1dd"
- },
- {
-  "title": "Measurement-order dependence of spin-1/2 dephasing under Brownian noise in a single noise realization",
-  "summary": "arXiv:2612.16220v1 Announce Type: new Abstract: Non-stationary noises are widely encountered in both natural and engineered systems. In quantum systems, decoherence caused by such noises is difficult to characterize and control, due to the divergence of the noise spectra at the low-frequency limit. In this work, we focus on an important class of non-stationary noise, namely, Brownian noise, which arises from Brownian motion and has a power spectrum scaling as $1/f^2$. We numerically simulate the",
-  "link": "https://arxiv.org/abs/2612.16220",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1797047935.6702752,
-  "id": "50fcb188a573"
- },
- {
-  "title": "A simple route to Heisenberg-limited sensing beyond weak static signals",
-  "summary": "arXiv:2612.16230v1 Announce Type: new Abstract: Spin squeezing is a powerful resource for quantum-enhanced metrology, but its high sensitivity to small, static signals is usually viewed as incompatible with more general sensing tasks involving a large dynamic range, or truly broadband, time-dependent signals. Here we propose a continuous sensing protocol that extends cavity-based dissipative spin squeezing to address these more challenging regimes. Rather than the usual approach of separating sq",
-  "link": "https://arxiv.org/abs/2612.16230",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1797047935.6702752,
-  "id": "6c533c4b3fd2"
- },
- {
-  "title": "A superlinear quantum query lower bound for four-cycle detection",
-  "summary": "arXiv:2612.16258v1 Announce Type: new Abstract: We investigate how many quantum queries are needed to determine if a graph has a four-cycle in the adjacency-matrix model. In this model, one query reveals whether two vertices of the unknown $N$-vertex graph are adjacent. Childs and Kothari gave an algorithm with $\\tilde{O}(N^{5/4})$ queries. The best lower bound was the $\\Omega(N)$ bound from unstructured search. We prove that every bounded-error algorithm needs $\\Omega(N^{19/18})$ queries, even ",
-  "link": "https://arxiv.org/abs/2612.16258",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1797047935.6702752,
-  "id": "0335b026fe1b"
- },
- {
-  "title": "Quantum Algorithms for Matrix Multiplication Verification under Sparsity Assumptions",
-  "summary": "arXiv:2612.16272v1 Announce Type: new Abstract: We study quantum algorithms for matrix multiplication verification in two input models. In the first model, $A,B,C$ are $n\\times n$ integer matrices with binary-string entries, and each query reads one bit of an entry. We verify $AB=C$ when every row of $A$ or every column of $B$ has at most a constant number of nonzero entries. The nonzero positions are not supplied. Let $d$ be the maximum magnitude bit length in $A,B$, with $\\log n=O(d)$. For $AB",
-  "link": "https://arxiv.org/abs/2612.16272",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1797047935.6702752,
-  "id": "bb96f343a12a"
- },
- {
-  "title": "Streaming Neural Decoding of Quantum LDPC Codes with Delayed Erasures Information",
-  "summary": "arXiv:2612.16311v1 Announce Type: new Abstract: Atom loss provides a valuable source of error information for fault-tolerant neutral-atom quantum computing. In practice, however, loss is often detected only at readout, leaving its occurrence time and associated error propagation uncertain. Here we introduce \\texttt{LA-CNN}, a loss-aware neural decoder that directly infers logical errors from syndromes and delayed erasure heralds, eliminating the need for shot-dependent error-model reconstruction",
-  "link": "https://arxiv.org/abs/2612.16311",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1797047935.6702752,
-  "id": "c80ffb656d96"
- },
- {
-  "title": "Structure theorem and angle bound for transversal gates of quantum codes",
-  "summary": "arXiv:2612.16341v1 Announce Type: new Abstract: For every quantum code on a finite-dimensional Hilbert space, we show that the group of logical actions of the transversal diagonal gates is the Pontryagin dual of a quotient of two integer lattices determined by the code projector. The logical actions of all transversal gates form a finite group exactly when every sum of single-qudit Hermitian operators preserving the code is detectable, which strengthens the Eastin-Knill theorem. We derive a tigh",
-  "link": "https://arxiv.org/abs/2612.16341",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1797047935.6702752,
-  "id": "75fae21a3a7b"
- },
- {
-  "title": "Freezing unified $(\\alpha,\\beta)$-relative entropy of imaginarity with real quantum channels",
-  "summary": "arXiv:2612.16373v1 Announce Type: new Abstract: Quantum imaginarity is one of the core quantum resources in quantum information science. In this work, we investigate the freezing behavior of the imaginarity monotone induced by the unified $(\\alpha,\\beta)$-relative entropy under real quantum channels. For qubit systems, we derive the closed-form expression of this monotone via the Bloch vector representation and establish the necessary and sufficient condition for its freezing. We prove that any ",
-  "link": "https://arxiv.org/abs/2612.16373",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1797047935.6702752,
-  "id": "19dbfb61f781"
  }
 ]

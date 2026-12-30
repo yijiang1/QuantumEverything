@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-29T18:32:55+00:00",
+ "generated_at": "2026-12-30T23:12:29+00:00",
  "counts": {
-  "papers": 1357,
+  "papers": 1409,
   "papers_scored": 0,
   "news": 200,
   "companies": 68,
@@ -9,7 +9,7 @@
   "policy_programs": 21,
   "policy_us_actions": 11,
   "federal_register": 83,
-  "agency_news": 9,
+  "agency_news": 11,
   "facilities": 40,
   "deals": 79,
   "machines": 43,
@@ -17,11 +17,11 @@
   "learn": 70,
   "trend_points": 144,
   "applications": 29,
-  "jobs": 635
+  "jobs": 637
  },
  "last_run": {
-  "arxiv_new": 49,
-  "openalex_new": 8,
+  "arxiv_new": 39,
+  "openalex_new": 13,
   "papers_hidden": {
    "off_topic": 0,
    "future_date": 0
@@ -33,18 +33,18 @@
    "Quantum Computing Report": 10,
    "The Quantum Insider": 10,
    "ScienceDaily": 47,
-   "CISA": 0,
-   "NIST": 6,
+   "CISA": 1,
+   "NIST": 7,
    "NSF": 1,
    "DARPA": 0
   },
-  "news_fetched": 74,
+  "news_fetched": 76,
   "policy": {
    "bills_refreshed": 6,
    "bills_failed": [],
    "federal_register_fetched": 3,
    "federal_register_error": null,
-   "agency_news": 9
+   "agency_news": 11
   },
   "jobs": {
    "boards_fetched": 13,
