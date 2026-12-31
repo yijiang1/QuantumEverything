@@ -1,12 +1,122 @@
 [
  {
+  "title": "EigenQ Enters Nasdaq as EIGQ Backed by $22.2M Secured Debt, Facing Pre-Revenue Commercialization Hurdles",
+  "summary": "EigenQ Holdings completed its SPAC merger and began trading on Nasdaq under EIGQ, securing $22.2 million in senior secured debt rather than traditional equity. Despite partnerships for federal server pilots, the pre-revenue cybersecurity firm faces heavy debt-servicing hurdles and significant warrant overhang. Source",
+  "link": "https://quantumcomputingreport.com/eigenq-enters-nasdaq-as-eigq-backed-by-22-2m-secured-debt-facing-pre-revenue-commercialization-hurdles/",
+  "published": "Thu, 31 Dec 2026 12:35:26 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1798741571.776099,
+  "id": "77816f0f786c"
+ },
+ {
+  "title": "Canton Network and Zcash Activate Post-Quantum Digital Signatures on Mainnet",
+  "summary": "In December 2026, Canton Network and Zcash became the first major blockchain networks to activate post-quantum digital signatures on their mainnets to defend against future quantum computing threats. Canton integrated NIST-standardized ML-DSA-65 keys via a Logical Synchronizer Upgrade, while Zcash introduced custom Bonsai hash-based signatures through its NU8 upgrade. Both networks plan further cryptographic milestones through 2027 to achieve comprehensive post-quantum resilience. Source",
+  "link": "https://quantumcomputingreport.com/canton-network-and-zcash-activate-post-quantum-digital-signatures-on-mainnet/",
+  "published": "Thu, 31 Dec 2026 12:14:47 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1798741571.776099,
+  "id": "696e08fc0e7a"
+ },
+ {
+  "title": "Taiwan’s AhP-Tech Receives NIST SP 800-90B Validation for Photonic Quantum Entropy Source",
+  "summary": "Taiwan-based AhP-Tech received NIST SP 800-90B validation for its photonic quantum entropy source, complementing its earlier cryptographic algorithm validation for post-quantum standards. These component validations support the company's cloud-delivered platform, which also incorporates optimized 30-qubit classical GPU simulations for molecular energy calculations. Source",
+  "link": "https://quantumcomputingreport.com/taiwans-ahp-tech-receives-nist-sp-800-90b-validation-for-photonic-quantum-entropy-source/",
+  "published": "Thu, 31 Dec 2026 12:04:47 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1798741571.776099,
+  "id": "632d2a8e6487"
+ },
+ {
+  "title": "California Announces $30 Million Quantum Infrastructure Package Under Quantum California",
+  "summary": "California announced a $30 million quantum infrastructure package to mark the first anniversary of the Quantum California initiative, allocating $23.5 million across all 10 UC campuses and $6.5 million to GO-Biz for ecosystem expansion. This funding brings the state's cumulative quantum investment to nearly $250 million, supporting shared research facilities, workforce development, and quantum testbeds. Source",
+  "link": "https://quantumcomputingreport.com/california-announces-30-million-quantum-infrastructure-package-under-quantum-california/",
+  "published": "Thu, 31 Dec 2026 11:50:52 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1798741571.776099,
+  "id": "62f61a5b7c7c"
+ },
+ {
+  "title": "IBM Collaborates with California on $5 Million Quantum FAST Challenge Awards Across 28 Campuses",
+  "summary": "California has awarded $5 million across 28 campuses through its Quantum FAST Challenge to fund 17 quantum education and workforce projects beginning in February 2027. IBM is participating as a partner in projects led by UCLA and CSU Long Beach to expand cloud-based quantum software and fault-tolerant compilation training. The initiative targets nearly 4,000 students and 170 faculty across 10 regions to build a regional quantum workforce. Source",
+  "link": "https://quantumcomputingreport.com/ibm-collaborates-with-california-on-5-million-quantum-fast-challenge-awards-across-28-campuses/",
+  "published": "Thu, 31 Dec 2026 11:49:40 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1798741571.776099,
+  "id": "0acd42755ef2"
+ },
+ {
+  "title": "Ojanvu Quantum Labs Opens Cloud Access to 336-Qubit Room-Temperature Photonic System Planck 2",
+  "summary": "Ojanvu Quantum Labs launched cloud access to Planck 2, a 336-qubit room-temperature photonic processor operating without cryogenics. While developers can use standard SDKs and Qiskit integration, independent audits note 0% quantum advantage over classical solvers. Deterministic non-Gaussian entanglement is targeted for the Planck 3 roadmap in late 2027. Source",
+  "link": "https://quantumcomputingreport.com/ojanvu-quantum-labs-opens-cloud-access-to-336-qubit-room-temperature-photonic-system-planck-2/",
+  "published": "Thu, 31 Dec 2026 10:32:31 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1798741571.776099,
+  "id": "4df77109d315"
+ },
+ {
+  "title": "French National Quantum Update: December 2026",
+  "summary": "Executive Summary France’s quantum sector closed 2026 on a strong note, with French companies announcing €163 million in new financing in December and the government committing another €108 million to the development of quantum computers. The month also saw France raise its ambitions for domestic quantum computing capabilities and French companies expand their manufacturing and […]",
+  "link": "https://thequantuminsider.com/2026/12/31/french-national-quantum-update-december-2026/",
+  "published": "Thu, 31 Dec 2026 10:01:14 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1798741571.776099,
+  "id": "7b0a0daf7426"
+ },
+ {
+  "title": "Hong Kong PolyU Establishes 150-Kilometer Quantum Encryption Network",
+  "summary": "Insider Brief Hong Kong Polytechnic University (PolyU) established a 150-kilometer quantum chip-based encryption network spanning eastern and western Hong Kong in collaboration with China Mobile Hong Kong and Hong Kong Broadband Network. Powered by 6.7 GHz quantum chips, the network integrates quantum key distribution (QKD), post-quantum cryptography (PQC) and Advanced Encryption Standard (AES) encryption over […]",
+  "link": "https://thequantuminsider.com/2026/12/31/hong-kong-polyu-establishes-150-kilometer-quantum-encryption-network/",
+  "published": "Thu, 31 Dec 2026 09:48:45 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1798741571.776099,
+  "id": "52d9b594444c"
+ },
+ {
+  "title": "U.S. Government Offers Join Follow-Up Statement on Post-Quantum Cryptography",
+  "summary": "Insider Brief The U.S. government issued updated guidance urging the private sector to accelerate migration to post-quantum cryptography (PQC) following mathematical discoveries at U.S. frontier SI labs that threaten some traditional public-key encryption methods. Officials identified DSA, deprecated Diffie-Hellman groups and pairing-based cryptography as the most vulnerable algorithms requiring immediate mitigation, while calling for a […]",
+  "link": "https://thequantuminsider.com/2026/12/31/u-s-government-offers-join-follow-up-statement-on-post-quantum-cryptography/",
+  "published": "Thu, 31 Dec 2026 09:36:35 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1798741571.776099,
+  "id": "7f3d9c681bcb"
+ },
+ {
+  "title": "U.S. Government Issues Accelerated PQC Migration Timelines and Specific Algorithm Warnings Following Frontier SI Lab Disclosures",
+  "summary": "A coalition of U.S. federal agencies and the National Institute of Standards and Technology (NIST) have released detailed implementation guidance and newly accelerated deprecation timelines for traditional public-key cryptography. Source",
+  "link": "https://quantumcomputingreport.com/u-s-government-issues-accelerated-pqc-migration-timelines-and-specific-algorithm-warnings-following-frontier-si-lab-disclosures/",
+  "published": "Thu, 31 Dec 2026 01:12:07 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1798741571.776099,
+  "id": "0eee8983994f"
+ },
+ {
+  "title": "What Does It Take to Get a Quantum Application into Commercial Production?",
+  "summary": "Recently, the United States Air Force 448th Supply Chain Management Wing at Tinker Air Force Base announced that it is using a quantum computing solution called \"Q-AIM\" to improve inventory part allocations and guide buy/repair decisions. This article describes some of the steps that were taking to move this application from idea to operational production. Source",
+  "link": "https://quantumcomputingreport.com/what-does-it-take-to-get-a-quantum-application-into-commercial-production/",
+  "published": "Wed, 30 Dec 2026 23:46:44 +0000",
+  "source": "Quantum Computing Report",
+  "category": "Industry",
+  "fetched_at": 1798741571.776099,
+  "id": "086d68ecb9ec"
+ },
+ {
   "title": "The Quantum Insider’s Seven Predictions for 2027",
   "summary": "Uncertainty is at the very heart of quantum mechanics. The more precisely we know a particle’s position, the less precisely we can know its momentum. And vice versa. It’s a pretty good analogy for trying to predict future trends in the quantum industry. We can see trends — the momentum of the industry — but […]",
   "link": "https://thequantuminsider.com/2026/12/30/the-quantum-insiders-seven-predictions-for-2027/",
   "published": "Wed, 30 Dec 2026 13:14:38 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798672333.064415,
+  "fetched_at": 1798741571.776099,
   "id": "9bd3c11383a8"
  },
  {
@@ -16,7 +126,7 @@
   "published": "Wed, 30 Dec 26 12:00:00 +0000",
   "source": "CISA",
   "category": "Government",
-  "fetched_at": 1798672333.064415,
+  "fetched_at": 1798741571.776099,
   "id": "dc0c7bd03479"
  },
  {
@@ -26,7 +136,7 @@
   "published": "Wed, 30 Dec 2026 12:00:00 +0000",
   "source": "NIST",
   "category": "Government",
-  "fetched_at": 1798672333.064415,
+  "fetched_at": 1798741571.776099,
   "id": "a4896682ee90"
  },
  {
@@ -36,7 +146,7 @@
   "published": "Wed, 30 Dec 2026 09:53:55 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798672333.064415,
+  "fetched_at": 1798741571.776099,
   "id": "bf8181efb7f6"
  },
  {
@@ -46,7 +156,7 @@
   "published": "Wed, 30 Dec 2026 09:30:12 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798672333.064415,
+  "fetched_at": 1798741571.776099,
   "id": "9f7d261925bd"
  },
  {
@@ -56,7 +166,7 @@
   "published": "Tue, 29 Dec 2026 23:20:12 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798672333.064415,
+  "fetched_at": 1798741571.776099,
   "id": "bf34867e2943"
  },
  {
@@ -66,7 +176,7 @@
   "published": "Tue, 29 Dec 2026 21:33:34 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798672333.064415,
+  "fetched_at": 1798741571.776099,
   "id": "42892558cf94"
  },
  {
@@ -76,7 +186,7 @@
   "published": "Tue, 29 Dec 2026 17:44:02 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798672333.064415,
+  "fetched_at": 1798741571.776099,
   "id": "2d70d86872ab"
  },
  {
@@ -86,7 +196,7 @@
   "published": "Tue, 29 Dec 2026 12:33:47 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798672333.064415,
+  "fetched_at": 1798741571.776099,
   "id": "92dc95afe579"
  },
  {
@@ -96,7 +206,7 @@
   "published": "Tue, 29 Dec 2026 09:22:55 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798672333.064415,
+  "fetched_at": 1798741571.776099,
   "id": "8eb72ad81e93"
  },
  {
@@ -126,7 +236,7 @@
   "published": "Mon, 28 Dec 2026 09:12:11 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798672333.064415,
+  "fetched_at": 1798741571.776099,
   "id": "524fcda5d3f2"
  },
  {
@@ -686,7 +796,7 @@
   "published": "Sat, 19 Dec 2026 09:11:11 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1798672333.064415,
+  "fetched_at": 1798741571.776099,
   "id": "4147fbfba0fb"
  },
  {
@@ -1888,115 +1998,5 @@
   "category": "Research",
   "fetched_at": 1797047935.6702752,
   "id": "db458ea313f5"
- },
- {
-  "title": "QuantumBenchPhase: A quantum simulation and benchmarking library for generating phase diagrams",
-  "summary": "arXiv:2612.15933v1 Announce Type: new Abstract: Application-oriented quantum benchmarking increasingly centers on Hamiltonians rather than hardware metrics, but a Hamiltonian alone is not a benchmark: it must be mapped, swept across a parameter family, executed, and reduced to an observable. We argue that phase diagrams organize this workflow, asking whether a method reproduces the shape of an entire parameterized family, including any boundary where behavior changes, rather than a single circui",
-  "link": "https://arxiv.org/abs/2612.15933",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1797047935.6702752,
-  "id": "088f237b6bfd"
- },
- {
-  "title": "Quantum computation of $NN$ scattering in 1+1D \\`a la RESOs",
-  "summary": "arXiv:2612.15940v1 Announce Type: new Abstract: We present a detailed account of the first implementation of real-time estimators for scattering observables (RESOs) on quantum hardware, whose results were previously presented in Ref. arXiv:2609.31889. We study a one-dimensional analog of the pionless effective field theory of nucleons, tuned to introduce a bound deuteron state. The theory is placed in a discretized periodic finite volume, allowing for an efficient representation of the Hamiltoni",
-  "link": "https://arxiv.org/abs/2612.15940",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1797047935.6702752,
-  "id": "9470970f28f1"
- },
- {
-  "title": "Calibration-Based Noisy Simulators versus Real Quantum Hardware Across Sessions",
-  "summary": "arXiv:2612.15947v1 Announce Type: new Abstract: Calibration-based noisy simulators are a common way to predict how a circuit will run on quantum hardware. We test that prediction on two IBM Heron processors and IQM Garnet, running twelve circuits from four families (GHZ, Bernstein-Vazirani, Grover, QFT round trip) in seven sessions over five weeks and simulating every job with the calibration captured at submission. The simulator over-predicts fidelity on all three devices, by 0.085 to 0.114 on ",
-  "link": "https://arxiv.org/abs/2612.15947",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1797047935.6702752,
-  "id": "5c307393014b"
- },
- {
-  "title": "Ultrafast wireless charging and high ergotropy in Maxwell fish-eye quantum batteries",
-  "summary": "arXiv:2612.15948v1 Announce Type: new Abstract: We propose and theoretically demonstrate a novel quantum battery designed to achieve ultrafast wireless charging and high ergotropy. The system integrates a charger and a battery with a two-dimensional (2D) Maxwell fish-eye lens. By strongly coupling the charger and the battery to cavity fields that utilize multimode interference, a directional flying photon wave packet is synthesized. The mechanism enables long-distance energy transfer without dir",
-  "link": "https://arxiv.org/abs/2612.15948",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1797047935.6702752,
-  "id": "d6b8f5aa92a1"
- },
- {
-  "title": "Kibble-Zurek Scaling at Phase Transitions That Preserve Multipartite Entanglement",
-  "summary": "arXiv:2612.15959v1 Announce Type: new Abstract: In quantum error correction, logical information is encoded across qubits, and repeated syndrome measurements track errors over time. A quantum-disordered state can carry entanglement even when its spatial order has vanished. We ask which of these properties survive a driven transition in a spin array coupled to a common environment. We give a sufficient criterion for genuine multipartite entanglement throughout the evolution and certify entangleme",
-  "link": "https://arxiv.org/abs/2612.15959",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1797047935.6702752,
-  "id": "f75170c24c18"
- },
- {
-  "title": "Reservoir-Dependent Gibbs Thermalization and Liouvillian Spectral Analysis of a Two-Atom System",
-  "summary": "arXiv:2612.15969v1 Announce Type: new Abstract: Gibbs thermalization is not universally guaranteed in open quantum systems, even when the system is coupled to a thermal reservoir. Here, we investigate how the system-reservoir coupling configuration governs thermalization in a pair of coherently coupled two-level atoms. Using the nonsecular Redfield master equation, we examine three representative configurations: two independent reservoirs, a single local reservoir, and a common reservoir. We fin",
-  "link": "https://arxiv.org/abs/2612.15969",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1797047935.6702752,
-  "id": "7022c2716ecf"
- },
- {
-  "title": "Complementarity relations and nonlocal advantages of Kirkwood-Dirac nonclassicality in high-dimensional systems",
-  "summary": "arXiv:2612.16013v1 Announce Type: new Abstract: The Kirkwood-Dirac (KD) nonclassicality of quantum states serves as a valuable resource in quantum information processing. We first establish a state-dependent complementarity bound for the $\\ell_1$-norm measure of KD nonclassicality in terms of the $\\ell_1$-norm of quantum coherence, valid for arbitrary states and any set of mutually unbiased bases (MUBs) in any dimension. Then two state-independent complementarity relations for the \\(\\ell_1\\)-nor",
-  "link": "https://arxiv.org/abs/2612.16013",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1797047935.6702752,
-  "id": "dbac6ff69e7d"
- },
- {
-  "title": "Benchmarking Quantum Algorithms for the Burgers' Equation based on the Lattice Boltzmann Method and the Cole-Hopf Linearization",
-  "summary": "arXiv:2612.16047v1 Announce Type: new Abstract: Quantum computing for solving partial differential equations at utility scale, either independently or as an assist to classical solvers, is an emerging field whose utility has not yet been fully demonstrated. Existing algorithms which suggest an advantage may not obtain practical utility until the advent of fault tolerant quantum computing. Until then, studies can begin to compare implementations using scalable cases and identify usefulness in a f",
-  "link": "https://arxiv.org/abs/2612.16047",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1797047935.6702752,
-  "id": "5ec714136e4b"
- },
- {
-  "title": "Practical Streaming Decoding of Surface Codes on a Single CPU",
-  "summary": "arXiv:2612.16049v1 Announce Type: new Abstract: When a gate depends on a logical measurement, the controller must wait for the decoded outcome. We study this delay for two streaming decoders built on the Beyond Blossom matching engine. Exact fusion can revise earlier matches to recover a global minimum-weight correction. A sliding window commits corrections after one block of lookahead. On a single CPU, we decode $X$- and $Z$-check syndromes from rotated surface-code $X$-memory circuits at dista",
-  "link": "https://arxiv.org/abs/2612.16049",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1797047935.6702752,
-  "id": "0509db5206b4"
- },
- {
-  "title": "Signatures of vortex dynamics in Bi$_2$Sr$_2$CaCu$_2$O$_{8+x}$ revealed by multimodal quantum sensing",
-  "summary": "arXiv:2612.16119v1 Announce Type: new Abstract: Cuprate superconductors exhibit high superconducting critical temperatures and rich phase diagrams, which have motivated intensive study since their discovery. Despite this long history, a full picture of the nature of superconductivity in these systems remains elusive. In particular, the dynamics in cuprates comprise multiple coexisting physical phenomena that contribute overlapping observational signatures. In this work, we perform spatially reso",
-  "link": "https://arxiv.org/abs/2612.16119",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1797047935.6702752,
-  "id": "7f85538d36b0"
- },
- {
-  "title": "Optimizing Quantum Error Correction Codes for Biased Noise with Spatial Non-Uniformity and Correlations",
-  "summary": "arXiv:2612.16200v1 Announce Type: new Abstract: Quantum error correction (QEC) codes are often designed and evaluated using independent and identically distributed noise. In physical devices, however, the noise is often biased toward one Pauli error, varies across the device, and can be correlated between qubits. We introduce a framework that tailors QEC codes to such noise in both the code-capacity and circuit-level settings. It combines three approaches of increasing cost: patch Clifford defor",
-  "link": "https://arxiv.org/abs/2612.16200",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1797047935.6702752,
-  "id": "2cdc84d3d1dd"
  }
 ]

@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-30T23:12:29+00:00",
+ "generated_at": "2026-12-31T18:26:25+00:00",
  "counts": {
-  "papers": 1409,
+  "papers": 1466,
   "papers_scored": 0,
   "news": 200,
   "companies": 68,
@@ -17,10 +17,10 @@
   "learn": 70,
   "trend_points": 144,
   "applications": 29,
-  "jobs": 637
+  "jobs": 636
  },
  "last_run": {
-  "arxiv_new": 39,
+  "arxiv_new": 44,
   "openalex_new": 13,
   "papers_hidden": {
    "off_topic": 0,

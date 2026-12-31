@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-30T23:12:29+00:00",
+ "generated_at": "2026-12-31T18:26:25+00:00",
  "boards": [
   {
    "company": "ionq",
    "ats": "greenhouse",
    "careers_url": "https://ionq.com/careers",
    "open_roles": 117,
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   {
    "company": "quantinuum",
    "ats": "lever",
    "careers_url": "https://www.quantinuum.com/careers",
-   "open_roles": 122,
-   "checked": "2026-12-30"
+   "open_roles": 121,
+   "checked": "2026-12-31"
   },
   {
    "company": "rigetti",
    "ats": "lever",
    "careers_url": "https://www.rigetti.com/careers",
    "open_roles": 10,
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   {
    "company": "d-wave",
@@ -34,7 +34,7 @@
    "ats": "greenhouse",
    "careers_url": "https://www.psiquantum.com/careers",
    "open_roles": 95,
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   {
    "company": "xanadu",
@@ -48,7 +48,7 @@
    "ats": "greenhouse",
    "careers_url": "https://www.quera.com/careers",
    "open_roles": 89,
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   {
    "company": "pasqal",
@@ -62,7 +62,7 @@
    "ats": "lever",
    "careers_url": "https://atom-computing.com/careers/",
    "open_roles": 58,
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   {
    "company": "infleqtion",
@@ -83,7 +83,7 @@
    "ats": "lever",
    "careers_url": "https://alice-bob.com/careers/",
    "open_roles": 33,
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   {
    "company": "oqc",
@@ -132,7 +132,7 @@
    "ats": "greenhouse",
    "careers_url": "https://sqc.com/careers",
    "open_roles": 14,
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   {
    "company": "quantum-motion",
@@ -167,14 +167,14 @@
    "ats": "lever",
    "careers_url": "https://q-ctrl.com/careers",
    "open_roles": 25,
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   {
    "company": "riverlane",
    "ats": "greenhouse",
    "careers_url": "https://www.riverlane.com/careers",
    "open_roles": 30,
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   {
    "company": "phasecraft",
@@ -202,7 +202,7 @@
    "ats": "ashby",
    "careers_url": "https://www.sandboxaq.com/careers",
    "open_roles": 26,
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   {
    "company": "horizon-quantum",
@@ -244,14 +244,14 @@
    "ats": "lever",
    "careers_url": "https://www.zhinst.com/en/company/careers/",
    "open_roles": 13,
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   {
    "company": "pqshield",
    "ats": "greenhouse",
    "careers_url": "https://pqshield.com/careers/",
    "open_roles": 5,
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   {
    "company": "qunnect",
@@ -2183,17 +2183,6 @@
    "department": "IT Support Services",
    "remote": false,
    "url": "https://jobs.eu.lever.co/quantinuum/708c09ae-22f5-4656-bbe4-b9d2d4b19768",
-   "posted": "2026-11-23",
-   "source": "lever"
-  },
-  {
-   "id": "lever:quantinuum:69fbca78-e6d1-40d7-82a8-314257dfe523",
-   "company": "quantinuum",
-   "title": "Offering Management Lead, Academic Programs - 1154",
-   "location": "US Broomfield, CO",
-   "department": "Hardware Manufacturing",
-   "remote": false,
-   "url": "https://jobs.eu.lever.co/quantinuum/69fbca78-e6d1-40d7-82a8-314257dfe523",
    "posted": "2026-11-23",
    "source": "lever"
   },
