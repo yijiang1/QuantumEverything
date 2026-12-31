@@ -5,6 +5,7 @@ import NavBar from './components/NavBar'
 import Overview from './pages/Overview'
 import Papers from './pages/Papers'
 import News from './pages/News'
+import Videos from './pages/Videos'
 import Companies from './pages/Companies'
 import CompanyDetail from './pages/CompanyDetail'
 import Stocks from './pages/Stocks'
@@ -62,6 +63,7 @@ export default function App() {
             <Route path="/course/review" element={<CourseReview />} />
             <Route path="/course/:lessonId" element={<CourseLesson />} />
             <Route path="/news" element={<News />} />
+            <Route path="/videos" element={<Videos />} />
             <Route path="/analyses" element={<AnalysesList />} />
             <Route path="/analyses/:slug" element={<AnalysisDetail />} />
             <Route path="/reading-list" element={<ReadingList />} />
@@ -71,7 +73,7 @@ export default function App() {
         </main>
 
         <footer className="relative z-[1] max-w-[88rem] mx-auto px-4 sm:px-6 pb-8 text-xs text-gray-400">
-          Papers from arXiv and OpenAlex. News from public RSS feeds. Policy from govinfo.gov and the Federal Register. Jobs from companies' public job boards. Applications, deals, hardware, events, learning resources and historical trends are curated with sources. Company profiles are a curated list and may be incomplete. Stock quotes link to Yahoo Finance and are not investment advice.
+          Papers from arXiv and OpenAlex. News from public RSS feeds. Videos from YouTube, summarized by Google Gemini. Policy from govinfo.gov and the Federal Register. Jobs from companies' public job boards. Applications, deals, hardware, events, learning resources and historical trends are curated with sources. Company profiles are a curated list and may be incomplete. Stock quotes link to Yahoo Finance and are not investment advice.
         </footer>
       </div>
     </HashRouter>

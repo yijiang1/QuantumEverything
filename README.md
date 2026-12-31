@@ -22,6 +22,7 @@ It is a static site hosted on GitHub Pages. A scheduled GitHub Actions workflow 
 | Learn | Free courses, lecture videos, notes and tutorials from beginner to advanced, filterable by level, format and topic | `backend/app/learn/resources.json` (curated links to providers' own pages; nothing is re-hosted) |
 | Events & jobs | Upcoming quantum conferences, and open roles at quantum companies | `backend/app/events/events.json` (curated); jobs from Greenhouse, Lever and Ashby public job-board APIs (free, no key), set up in `backend/app/jobs/job_boards.json` |
 | News | Headlines from quantum industry and research feeds | RSS feeds listed in `backend/app/news/tracker.py` |
+| Videos | YouTube videos from the past weeks about quantum computing and technology, each with a short summary of what is said in it | YouTube Data API search, then Google's Gemini API watches and summarizes each one (both free, each needs a key) |
 | Analyses | Research reports on quantum opportunities in a field | The Claude research agent, run on request |
 | Reading list | Hand-picked papers | `frontend/public/data/reading_list.json` (edit by hand) |
 
@@ -39,7 +40,7 @@ frontend/ (React + Vite)          built to static files, deployed to Pages
 
 Two workflows in `.github/workflows/`:
 
-- **Refresh data and deploy site** (`deploy.yml`) runs daily and on every push to `main`. On the daily run it fetches new papers, news, share prices, bill status and Federal Register documents, scores up to 60 new papers with Claude Haiku, commits the updated JSON, then builds and deploys the site.
+- **Refresh data and deploy site** (`deploy.yml`) runs daily and on every push to `main`. On the daily run it fetches new papers, news, share prices, bill status and Federal Register documents, scores up to 60 new papers with Claude Haiku, summarizes up to 6 new YouTube videos with Gemini, commits the updated JSON, then builds and deploys the site.
 - **Analyze a topic** (`analyze-topic.yml`) is started by hand from the Actions tab. Enter a topic and it runs the research agent, saves the report under `frontend/public/data/analyses/`, and redeploys.
 
 ### What changed from the local app
@@ -57,6 +58,15 @@ The FastAPI server in `backend/app` still runs, but the site no longer uses it. 
 
 The site doesn't host share prices. Yahoo Finance refuses requests from GitHub's servers, Stooq now needs an API key, and the free plans of other price feeds don't allow their data on a public website. The Stocks page lists every company in the directory that has a `ticker` and links each one to its live quote on Yahoo Finance. Opening a row loads TradingView's free Symbol Overview widget in the visitor's browser, so the site itself stores no prices. TradingView allows free embedding as long as its attribution stays as designed, so keep the credit line under each chart. Its free widgets carry delayed NYSE and NASDAQ prices but not the LSE, so LSE companies keep only the quote link. None of it is investment advice.
 
+### Videos
+
+`backend/pipeline/videos.py` runs inside the daily refresh. It makes four YouTube searches for the past week's videos, drops Shorts, live streams and anything over 40 minutes, and has Gemini watch up to six new ones. Only videos Gemini finds to be mainly about real quantum science or technology are shown, with its summary. It needs two repository secrets:
+
+- `YOUTUBE_API_KEY`: a key from a Google Cloud project with the **YouTube Data API v3** enabled, restricted to that API. The default quota is 100 searches a day.
+- `GEMINI_API_KEY`: a **Gemini API** key from Google AI Studio. Keys made there only work for Gemini, which is why there are two. The free tier takes up to 8 hours of YouTube video a day. Use a project with no billing account, so it can't cost anything.
+
+If a key is missing, a quota runs out or Google is down, the rest of the refresh carries on and the reason appears under `last_run.videos` in `frontend/public/data/meta.json`. YouTube only allows its video details to be kept for 30 days without a refresh, so each run looks the listed videos up again and removes any that were deleted or made private. Gemini's reading of YouTube links is a preview feature, and Google says its price and limits may change.
+
 ### Look and theme
 
 The site opens in a warm light theme (cream background, cyan and violet accents), with a dark "quantum" theme one tap away in the header; the choice is remembered in the browser. Every color class reads from CSS variables in `frontend/src/index.css`, wired up in `frontend/tailwind.config.js`, so both themes share the same markup. The logo and the home page's animated Bloch sphere (one qubit's state drawn as an arrow on a sphere) are in `frontend/src/components/Quantum.tsx`; the sphere holds still when the system asks for reduced motion.
@@ -66,7 +76,8 @@ The site opens in a warm light theme (cream background, cyan and violet accents)
 1. Pages needs a public repository on a free GitHub plan (private repositories need GitHub Pro or a paid organization plan).
 2. In **Settings → Pages**, set **Source** to **GitHub Actions**.
 3. Optional: in **Settings → Secrets and variables → Actions**, add an `ANTHROPIC_API_KEY` secret. Without it, papers are fetched but not scored, and the Analyze workflow won't run.
-4. Run **Refresh data and deploy site** from the Actions tab. The site appears at `https://<user>.github.io/QuantumEverything/`.
+4. Optional: for the Videos page, add two more secrets there, `YOUTUBE_API_KEY` and `GEMINI_API_KEY` (see [Videos](#videos)). Without both, no videos are added.
+5. Run **Refresh data and deploy site** from the Actions tab. The site appears at `https://<user>.github.io/QuantumEverything/`.
 
 ## Running locally
 
@@ -111,4 +122,5 @@ python -m pipeline.analyze_topic "drug molecule simulation"
 - **Quantum path:** the outline is `frontend/src/course/outline.ts`; each written lesson is a file in `frontend/src/course/lessons/` added to `lessons/index.ts`. Tag every question with the concepts it uses, so review and later lessons can reuse it. The design is in `docs/course-plan.md`.
 - **Reading list:** edit `frontend/public/data/reading_list.json`.
 - **News feeds:** edit `RSS_FEEDS` in `backend/app/news/tracker.py`.
+- **Videos:** edit `QUERIES` and the limits at the top of `backend/pipeline/videos.py`. To take a video off the site, delete it from `videos` in `frontend/public/data/videos.json` and add its id under `skipped` as `{"reason": "removed", "attempts": 3, "date": "YYYY-MM-DD"}`.
 - **Paper searches:** edit `QUANTUM_QUERIES` in `backend/app/knowledge_base/arxiv_fetcher.py` and `QUANTUM_KEYWORDS` in `backend/app/knowledge_base/openalex_fetcher.py`.

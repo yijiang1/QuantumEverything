@@ -301,6 +301,25 @@ export interface ReadingListItem {
   notes?: string
 }
 
+export type VideoKind = 'news' | 'explainer' | 'lecture' | 'interview' | 'demo' | 'other'
+
+/** A recent YouTube video, with a summary written by Google's Gemini (see backend/pipeline/videos.py) */
+export interface Video {
+  id: string               // YouTube video id
+  title: string
+  channel: string
+  published: string
+  seconds: number
+  thumbnail: string
+  kind: VideoKind
+  summary: string
+  key_points: string[]
+}
+
+export function loadVideos(): Promise<Video[]> {
+  return loadData<{ videos: Video[] }>('videos.json').then(d => d.videos ?? []).catch(() => [])
+}
+
 const cache = new Map<string, Promise<unknown>>()
 
 export function loadData<T>(path: string): Promise<T> {

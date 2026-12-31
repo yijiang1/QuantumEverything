@@ -23,6 +23,7 @@ company matching, then writes JSON back for the site:
     trends.json     historical series for the Trends page (curated)
     applications.json  real uses, forecasts and resource estimates (curated)
     jobs.json       open roles from public job-board APIs (see jobs.py)
+    videos.json     recent YouTube videos with Gemini summaries (see videos.py)
     meta.json       when the data was built and what each source returned
 
 A GitHub Actions workflow runs this on a schedule and commits the changes.
@@ -54,7 +55,7 @@ from app.knowledge_base.arxiv_fetcher import QUANTUM_QUERIES, fetch_arxiv_papers
 from app.knowledge_base.openalex_fetcher import QUANTUM_KEYWORDS, fetch_openalex_papers  # noqa: E402
 from app.knowledge_base.relevance import looks_quantum  # noqa: E402
 import app.news.tracker as tracker  # noqa: E402
-from pipeline import curated, jobs, policy  # noqa: E402
+from pipeline import curated, jobs, policy, videos  # noqa: E402
 
 MAX_PAPERS = 2000      # visible papers kept on the site, newest first
 MAX_NEWS = 200
@@ -281,6 +282,11 @@ async def main(offline: bool) -> None:
     trends = curated.export_trends()
     applications = curated.export_applications(companies)
     job_data, status["jobs"] = jobs.refresh(companies, _read("jobs.json", {}), offline)
+    video_data = _read("videos.json", {})
+    try:
+        video_data, status["videos"] = videos.refresh(video_data, offline)
+    except Exception as e:  # videos are an extra: never lose the rest of the refresh over them
+        status["videos"] = {"errors": [type(e).__name__]}
 
     visible = [p for p in papers if p["status"] != "skipped"]
     meta = {
@@ -303,6 +309,7 @@ async def main(offline: bool) -> None:
             "trend_points": len(trends),
             "applications": len(applications),
             "jobs": len(job_data["jobs"]),
+            "videos": len(video_data.get("videos", [])),
         },
         "last_run": status,
     }
@@ -319,6 +326,7 @@ async def main(offline: bool) -> None:
     _write("trends.json", trends)
     _write("applications.json", applications)
     _write("jobs.json", job_data)
+    _write("videos.json", video_data)
     _write("meta.json", meta)
     print(json.dumps(meta, indent=1))
 

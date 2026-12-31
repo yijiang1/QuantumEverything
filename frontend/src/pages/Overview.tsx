@@ -2,8 +2,9 @@ import { Link } from 'react-router-dom'
 import { ArrowRight, FileText, Building2, Newspaper, Atom, TrendingUp } from 'lucide-react'
 import PaperCard from '../components/PaperCard'
 import { NewsList } from './News'
+import { VideoList } from './Videos'
 import {
-  loadData, loadPapers, loadPolicy, useData, formatDate, billLabel,
+  loadData, loadPapers, loadPolicy, loadVideos, useData, formatDate, billLabel,
   type CompanyRecord, type NewsItem, type Meta, type AnalysisSummary, type Deal, type EventItem,
   formatMonthOrDay,
 } from '../lib/data'
@@ -47,10 +48,11 @@ export default function Overview() {
     loadPolicy(),
     loadData<Deal[]>('deals.json').catch(() => [] as Deal[]),
     loadData<EventItem[]>('events.json').catch(() => [] as EventItem[]),
+    loadVideos(),
   ]))
 
   if (!data) return <p className="text-center text-gray-500 py-12">Loading…</p>
-  const [meta, papers, news, companies, analyses, policy, deals, events] = data
+  const [meta, papers, news, companies, analyses, policy, deals, events, videos] = data
   const dealNames = new Map(companies.map(c => [c.slug, c.name]))
   const policyItems = [
     ...policy.us_actions.map(a => ({
@@ -169,6 +171,12 @@ export default function Overview() {
           ? <p className="text-sm text-gray-500">Headlines appear after the first scheduled data refresh.</p>
           : <NewsList items={news.slice(0, 5)} />}
       </Section>
+
+      {videos.length > 0 && (
+        <Section title="Latest videos" to="/videos">
+          <VideoList videos={videos.slice(0, 3)} />
+        </Section>
+      )}
 
       {analyses.length > 0 && (
         <Section title="Opportunity analyses" to="/analyses">
