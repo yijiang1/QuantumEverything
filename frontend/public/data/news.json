@@ -1,12 +1,22 @@
 [
  {
+  "title": "Hybrid Quantum Sensor Improves Detection of Magnetic Field Strength And Direction",
+  "summary": "Insider Brief Hebrew University of Jerusalem researchers developed a hybrid sensor combining diamond defects and rubidium vapor to improve measurements of magnetic field strength and direction. Laboratory tests showed the hybrid system roughly doubled sensitivity to magnetic field strength and tripled sensitivity to field direction compared with the diamond sensor alone. Simulations predicted a more […]",
+  "link": "https://thequantuminsider.com/2027/01/01/hybrid-quantum-sensor-improves-detection-of-magnetic-field-strength-and-direction/",
+  "published": "Fri, 01 Jan 2027 20:09:00 +0000",
+  "source": "The Quantum Insider",
+  "category": "Industry",
+  "fetched_at": 1798910142.3339546,
+  "id": "53aae74c8ccf"
+ },
+ {
   "title": "EigenQ Enters Nasdaq as EIGQ Backed by $22.2M Secured Debt, Facing Pre-Revenue Commercialization Hurdles",
   "summary": "EigenQ Holdings completed its SPAC merger and began trading on Nasdaq under EIGQ, securing $22.2 million in senior secured debt rather than traditional equity. Despite partnerships for federal server pilots, the pre-revenue cybersecurity firm faces heavy debt-servicing hurdles and significant warrant overhang. Source",
   "link": "https://quantumcomputingreport.com/eigenq-enters-nasdaq-as-eigq-backed-by-22-2m-secured-debt-facing-pre-revenue-commercialization-hurdles/",
   "published": "Thu, 31 Dec 2026 12:35:26 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798829076.84196,
+  "fetched_at": 1798910142.3339546,
   "id": "77816f0f786c"
  },
  {
@@ -16,7 +26,7 @@
   "published": "Thu, 31 Dec 2026 12:14:47 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798829076.84196,
+  "fetched_at": 1798910142.3339546,
   "id": "696e08fc0e7a"
  },
  {
@@ -26,7 +36,7 @@
   "published": "Thu, 31 Dec 2026 12:04:47 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798829076.84196,
+  "fetched_at": 1798910142.3339546,
   "id": "632d2a8e6487"
  },
  {
@@ -36,7 +46,7 @@
   "published": "Thu, 31 Dec 2026 11:50:52 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798829076.84196,
+  "fetched_at": 1798910142.3339546,
   "id": "62f61a5b7c7c"
  },
  {
@@ -46,7 +56,7 @@
   "published": "Thu, 31 Dec 2026 11:49:40 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798829076.84196,
+  "fetched_at": 1798910142.3339546,
   "id": "0acd42755ef2"
  },
  {
@@ -56,7 +66,7 @@
   "published": "Thu, 31 Dec 2026 10:32:31 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798829076.84196,
+  "fetched_at": 1798910142.3339546,
   "id": "4df77109d315"
  },
  {
@@ -66,7 +76,7 @@
   "published": "Thu, 31 Dec 2026 10:01:14 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798829076.84196,
+  "fetched_at": 1798910142.3339546,
   "id": "7b0a0daf7426"
  },
  {
@@ -76,7 +86,7 @@
   "published": "Thu, 31 Dec 2026 09:48:45 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798829076.84196,
+  "fetched_at": 1798910142.3339546,
   "id": "52d9b594444c"
  },
  {
@@ -86,7 +96,7 @@
   "published": "Thu, 31 Dec 2026 09:36:35 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798829076.84196,
+  "fetched_at": 1798910142.3339546,
   "id": "7f3d9c681bcb"
  },
  {
@@ -96,7 +106,7 @@
   "published": "Thu, 31 Dec 2026 01:12:07 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798829076.84196,
+  "fetched_at": 1798910142.3339546,
   "id": "0eee8983994f"
  },
  {
@@ -106,7 +116,7 @@
   "published": "Wed, 30 Dec 2026 23:46:44 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798829076.84196,
+  "fetched_at": 1798910142.3339546,
   "id": "086d68ecb9ec"
  },
  {
@@ -116,7 +126,7 @@
   "published": "Wed, 30 Dec 2026 13:14:38 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798829076.84196,
+  "fetched_at": 1798910142.3339546,
   "id": "9bd3c11383a8"
  },
  {
@@ -126,7 +136,7 @@
   "published": "Wed, 30 Dec 26 12:00:00 +0000",
   "source": "CISA",
   "category": "Government",
-  "fetched_at": 1798829076.84196,
+  "fetched_at": 1798910142.3339546,
   "id": "dc0c7bd03479"
  },
  {
@@ -136,7 +146,7 @@
   "published": "Wed, 30 Dec 2026 12:00:00 +0000",
   "source": "NIST",
   "category": "Government",
-  "fetched_at": 1798829076.84196,
+  "fetched_at": 1798910142.3339546,
   "id": "a4896682ee90"
  },
  {
@@ -146,7 +156,7 @@
   "published": "Wed, 30 Dec 2026 09:53:55 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798829076.84196,
+  "fetched_at": 1798910142.3339546,
   "id": "bf8181efb7f6"
  },
  {
@@ -156,7 +166,7 @@
   "published": "Wed, 30 Dec 2026 09:30:12 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798829076.84196,
+  "fetched_at": 1798910142.3339546,
   "id": "9f7d261925bd"
  },
  {
@@ -166,7 +176,7 @@
   "published": "Tue, 29 Dec 2026 23:20:12 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798829076.84196,
+  "fetched_at": 1798910142.3339546,
   "id": "bf34867e2943"
  },
  {
@@ -176,7 +186,7 @@
   "published": "Tue, 29 Dec 2026 21:33:34 +0000",
   "source": "Quantum Computing Report",
   "category": "Industry",
-  "fetched_at": 1798829076.84196,
+  "fetched_at": 1798910142.3339546,
   "id": "42892558cf94"
  },
  {
@@ -186,7 +196,7 @@
   "published": "Tue, 29 Dec 2026 17:44:02 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798829076.84196,
+  "fetched_at": 1798910142.3339546,
   "id": "2d70d86872ab"
  },
  {
@@ -196,7 +206,7 @@
   "published": "Tue, 29 Dec 2026 12:33:47 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798829076.84196,
+  "fetched_at": 1798910142.3339546,
   "id": "92dc95afe579"
  },
  {
@@ -206,7 +216,7 @@
   "published": "Tue, 29 Dec 2026 09:22:55 +0000",
   "source": "The Quantum Insider",
   "category": "Industry",
-  "fetched_at": 1798829076.84196,
+  "fetched_at": 1798910142.3339546,
   "id": "8eb72ad81e93"
  },
  {
@@ -796,7 +806,7 @@
   "published": "Sat, 19 Dec 2026 09:11:11 EST",
   "source": "ScienceDaily",
   "category": "Research",
-  "fetched_at": 1798829076.84196,
+  "fetched_at": 1798910142.3339546,
   "id": "4147fbfba0fb"
  },
  {
@@ -1988,15 +1998,5 @@
   "category": "Research",
   "fetched_at": 1797047935.6702752,
   "id": "e625b8c63340"
- },
- {
-  "title": "Benchmarking Boundary-Driven Open-System Simulation with Optimized Circuits and Time Steps",
-  "summary": "arXiv:2612.15922v1 Announce Type: new Abstract: Open quantum systems govern dissipation, relaxation, and nonequilibrium transport, making their simulations a key computational primitive in quantum computing. Although quantum processors avoid exponential classical density-matrix scaling by realizing dissipation via ancilla coupling and reset, practical steady-state preparation is limited by entangling-gate overhead, circuit depth, ancilla control routing, and statistical sampling costs. Here, we ",
-  "link": "https://arxiv.org/abs/2612.15922",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "source": "arXiv quant-ph",
-  "category": "Research",
-  "fetched_at": 1797047935.6702752,
-  "id": "db458ea313f5"
  }
 ]
